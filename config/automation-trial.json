@@ -1,8 +1,11 @@
 {
-  "purpose": "Completed one-time tests; normal scheduled checks use update.yml",
-  "expiresAt": "2026-12-05T14:52:10.142485+00:00",
-  "mode": "full",
-  "series": [],
+  "purpose": "One-time post-transfer DeepSeek and publication check (CoRL/CVPR)",
+  "expiresAt": "2026-12-05T13:54:00+00:00",
+  "mode": "check",
+  "series": [
+    "corl",
+    "cvpr"
+  ],
   "rounds": 1,
-  "enabled": false
+  "enabled": true
 }
