@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": null,
+  "lastAttemptAt": "2026-12-05T12:24:25.525566+00:00",
   "lastSuccessfulCheckAt": null,
-  "outcome": "not-run",
+  "outcome": "review-required",
   "confirmedEditions": 0,
-  "recentRuns": []
+  "recentRuns": [
+    {
+      "at": "2026-12-05T12:24:25.525566+00:00",
+      "mode": "trial",
+      "confirmedEditions": 0,
+      "calls": 2
+    },
+    {
+      "at": "2026-12-05T12:19:20.866864+00:00",
+      "mode": "trial",
+      "confirmedEditions": 0,
+      "calls": 2
+    }
+  ],
+  "lastMode": "trial",
+  "checkedSeries": [
+    "cvpr",
+    "corl"
+  ],
+  "pendingReviewCount": 1,
+  "usage": {
+    "calls": 2,
+    "inputTokens": 6879,
+    "outputTokens": 398,
+    "reservedTokenBudget": 45769,
+    "requestedModel": "deepseek-flash",
+    "returnedModel": "deepseek-flash"
+  },
+  "reviewRun": "https://github.com/guoyuanhao-git/embodied-ai-conferences/actions/runs/47519002658"
 }
