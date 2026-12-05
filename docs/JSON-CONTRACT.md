@@ -1,5 +1,7 @@
 # Public JSON and PaperPilot compatibility
 
+Canonical feed: `https://ipplab.github.io/embodied-ai-conferences/data/catalog.json`. Other feeds share this site base. JSON links are omitted from the visitor-facing navigation and footer; files and schemas remain available to readers. Migration does not automatically change any PaperPilot account configuration.
+
 The published `data/catalog.json` retains `schemaVersion: 2` and the existing series/edition structure. Revision 3 contains 24 conference series. Existing 13-series deadlines and editions are preserved. This work does not modify PaperPilot, access accounts or automatically import the public feed into it.
 
 ## Existing fields

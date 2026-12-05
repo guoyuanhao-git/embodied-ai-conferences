@@ -96,7 +96,7 @@ attempted conferences, reconfirmed facts, review candidates, source/extraction f
 and budget deferrals. Finishing a job never means every date was verified.
 
 
-## Release to iPPLab
+## iPPLab deployment
 
 The active scheduler is `.github/workflows/update.yml`; `.github/workflows/sources.yml`
 is a manual-only collector. Scheduled checks can be paused by setting the Actions variable
@@ -104,25 +104,21 @@ is a manual-only collector. Scheduled checks can be paused by setting the Action
 explicitly disabled in `config/automation-trial.json`; normal schedules do not consult that
 switch. Actions cron is UTC, runs on the default branch, and can be delayed by GitHub.
 
-Recommended destination: `iPPLab/embodied-ai-conferences`, with Pages URL
-`https://ipplab.github.io/embodied-ai-conferences/`. Transfer the existing public repository
-to preserve Git history, workflow configuration, and repository Secrets. GitHub documents
-that Secrets stay associated with a transferred repository; they cannot be read back by
-this agent. See https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository .
+Repository: `https://github.com/iPPLab/embodied-ai-conferences` (transferred on 2026-12-05).
+Pages: `https://ipplab.github.io/embodied-ai-conferences/`.
+The footer Star link targets this canonical repository, including local previews and custom domains.
+Developer profile links remain personal profile links. Historical Actions run links use the new
+repository path while retaining original run IDs and recorded usage.
 
-Transfer requires admin access to the personal repository and permission to create a
-repository in iPPLab. The GitHub connector cannot transfer/create repositories or change
-Pages settings. After transfer:
-1. Check the GitHub App has access to the transferred repository under iPPLab.
-2. Verify Actions is enabled, `DEEPSEEK_API_KEY` remains configured, and Pages Source is
-   GitHub Actions. Organization policies may restrict runners/actions or require approval.
-3. Run Publish conference schedule, then a manual two-conference check before resuming
-   normal schedules if the organization disabled them during transfer.
-4. Verify the new homepage, bilingual details, JSON endpoints, developer links and cost
-   history. The footer repository link follows the GitHub Pages hostname automatically.
-5. Update README and local remotes to the verified new address. Git repository URLs
-   redirect after transfer, but GitHub Pages URLs do not; update any PaperPilot feed URL
-   only as a separately authorized PaperPilot change.
+Deployment checks after transfer:
+1. Confirm the GitHub App has access and Actions remains enabled under iPPLab.
+2. Keep Pages Source set to GitHub Actions; verify the publication workflow succeeds.
+3. Keep `DEEPSEEK_API_KEY` in repository Actions Secrets; organization policies can affect jobs.
+4. Verify bilingual pages, mobile layout and JSON endpoints on the new Pages URL.
+5. Old Git repository links redirect, but old Pages URLs do not. PaperPilot account settings
+   are not changed by this repository; update a configured feed separately when authorized.
+
+JSON feeds remain public and compatible, but are not linked in the visitor-facing UI.
 
 Current quality boundary: the first full scan attempted 24/24 conferences; four dates
 were reconfirmed, three results require review, and 17 did not pass evidence validation.

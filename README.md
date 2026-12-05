@@ -1,6 +1,6 @@
 # 具身智能与大模型会议日程 · AI Conferences
 
-独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 已发布：[查看网站](https://guoyuanhao-git.github.io/embodied-ai-conferences/?lang=zh)。
+独立的 iPPLab 会议日程。公开仓库：[iPPLab/embodied-ai-conferences](https://github.com/iPPLab/embodied-ai-conferences)；GitHub Pages 已发布：[查看网站](https://ipplab.github.io/embodied-ai-conferences/?lang=zh)。
 
 ## 本地运行
 
@@ -54,11 +54,13 @@ python3 -m pipeline.apply work/reviewed.json
 
 采集只输出 `work/check.json`，不会将“抓取成功”标为“日期已核实”。`pipeline.apply` 校验审阅后的候选，输出 `work/catalog.candidate.json`；核对差异后才替换公开目录。成功日期的证据与失败尝试独立保存，失败不会清空旧日期。`pipeline.research` 只更新两个指定官方 2025 目录，失败保留旧索引。
 
-`.github/workflows/check.yml` 执行验证并上传预览构建产物。`sources.yml` 支持手动采集；定时采集默认关闭，仓库变量 SOURCE_CHECK_ENABLED=true 后每周日启用。不会自动调用模型。启用模型需要独立授权，不能借用 PaperPilot 账户配置。
+`.github/workflows/check.yml` 执行验证并上传预览构建产物。`sources.yml` 仅支持手动采集；`update.yml` 管理已授权的 DeepSeek 定时核查：每日全量日期、临近截稿每六小时、每周官方入口与论文索引、每月统计与研究侧重。密钥仅从本仓库 Actions Secrets 读取；设置 `AUTO_UPDATE_ENABLED=false` 可暂停定时核查。详见 [维护说明](docs/MAINTENANCE.md)。
 
 ## 发布与迁移
 
-`docs/pages-workflow.yml.example` 保留早期发布模板。已启用 `.github/workflows/pages.yml`；Pages 来源设为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
+`docs/pages-workflow.yml.example` 保留早期发布模板。已启用 `.github/workflows/pages.yml`；Pages 来源设为 GitHub Actions。静态资源均使用相对路径。仓库已转移至 iPPLab，网站及数据接口统一使用 `https://ipplab.github.io/embodied-ai-conferences/`；旧 Pages 地址不会自动重定向。界面不展示 JSON 下载入口，公开数据接口保留，兼容格式见 [JSON 合约](docs/JSON-CONTRACT.md)。
+
+觉得有帮助，欢迎在 [GitHub 给项目点个 Star](https://github.com/iPPLab/embodied-ai-conferences)，帮助更多研究者发现它。
 
 ## 来源与贡献
 
