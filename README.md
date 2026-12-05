@@ -1,33 +1,40 @@
-# iPPLab · 具身智能与大模型会议日程
+# iPPLab · AI Conference Schedule
 
-面向具身智能与大模型研究者的会议日程网站，集中查看投稿截止时间、会议分级、历届录用统计与研究侧重，帮助你安排投稿计划。
+**English** | [简体中文](README.zh-CN.md)
 
-**[在线使用](https://ipplab.github.io/embodied-ai-conferences/?lang=zh)** · [English](https://ipplab.github.io/embodied-ai-conferences/?lang=en) · [反馈与建议](https://github.com/iPPLab/embodied-ai-conferences/issues)
+**Website: [https://ipplab.github.io/embodied-ai-conferences/](https://ipplab.github.io/embodied-ai-conferences/?lang=en)**
 
-## 可以做什么
+Submission deadlines, acceptance trends, and research themes for embodied AI and foundation model researchers—all in one place.
 
-- **快速找到相关会议**：按具身智能、大模型筛选，进一步选择机器人、视觉与多模态、学习与决策、自然语言处理等方向，也可直接搜索会议或研究关键词。
-- **掌握投稿进度**：顶部展示接下来截止的两场会议，同时呈现摘要与全文日期；摘要截止后，仍可查看后续全文提交窗口及资格要求。
-- **比较历届录用情况**：首页展示近五届录用率趋势，详情页提供投稿数、录用数及统计来源。
-- **了解会议研究侧重**：查看近三届录用内容的方向概括，辅助选择适合的会议。
-- **按自己的习惯浏览**：支持中英文、明暗主题、时区切换与手机访问；已截止会议可收起，筛选结果可通过链接分享。
+- **Find relevant conferences:** filter by field and subfield, or search topics such as robotics, reinforcement learning, agents, multimodal learning, and NLP.
+- **Plan submissions:** see the next two upcoming conferences, with abstract and full-paper deadlines shown together and follow-up eligibility clearly marked.
+- **Explore conference history:** compare acceptance rates across the last five editions, inspect submission and acceptance counts, and browse research themes from the last three editions.
+- **Browse your way:** English and Chinese, light and dark themes, time-zone switching, mobile layouts, and shareable filters.
 
-CCF 与 TH 分级并列展示，便于参考。会议涵盖 CoRL、RSS、ICRA、IROS、CVPR、NeurIPS、ICML、ICLR、ACL 等研究社区。
+Includes CoRL, RSS, ICRA, IROS, CVPR, NeurIPS, ICML, ICLR, ACL, and more, with CCF and TH classifications shown side by side.
 
-## 数据与更新
+## A quick look
 
-网站定期核查会议官方来源，并在详情页提供参考链接。日期、录用统计尚未确认时会明确标注；投稿前请以会议官网的最新通知为准。研究侧重是对录用内容的概括，不代表审稿标准。
+**Conference overview** — upcoming deadlines, research filters, and acceptance-rate trends. This example shows the robotics filter.
 
-## 参与贡献
+[![Conference overview with upcoming deadlines, robotics filters, and acceptance-rate charts](docs/images/overview-en.jpg)](https://ipplab.github.io/embodied-ai-conferences/?lang=en&domain=embodied&category=robotics)
 
-欢迎通过 [Issue](https://github.com/iPPLab/embodied-ai-conferences/issues) 或 Pull Request 补充会议、修正日期、完善统计及翻译。提交数据修正时，请附上会议名称、届次和来源链接。
+**Conference details** — submission stages, recent research themes, and historical statistics with sources.
 
-如果这个网站对你有帮助，欢迎 **[给项目点个 Star ☆](https://github.com/iPPLab/embodied-ai-conferences)**，也欢迎分享给同学和同行。
+[![CVPR details with submission dates, research themes, and acceptance statistics](docs/images/detail-en.jpg)](https://ipplab.github.io/embodied-ai-conferences/conference.html?id=cvpr&lang=en)
+
+*Screenshots are examples; visit the website for current dates and data.*
+
+## Sources and contributions
+
+The site regularly checks official conference sources and links to them in the details. Unconfirmed dates and statistics are labeled. Always confirm submission requirements on the conference website; research themes summarize accepted work, not review criteria.
+
+Have a correction or a conference to suggest? Open an [issue](https://github.com/iPPLab/embodied-ai-conferences/issues) or a pull request with the conference name, edition, and source link. Translations and usability improvements are welcome too.
+
+If you find it useful, **[give the project a Star ☆](https://github.com/iPPLab/embodied-ai-conferences)** and share it with your research community.
 
 <details>
-<summary>本地运行与开发</summary>
-
-克隆仓库后，在项目目录启动静态服务器：
+<summary>Local preview and development</summary>
 
 ```sh
 git clone https://github.com/iPPLab/embodied-ai-conferences.git
@@ -35,9 +42,9 @@ cd embodied-ai-conferences
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-打开 <http://127.0.0.1:4173/> 即可预览，浏览页面无需配置模型 API。
+Open <http://127.0.0.1:4173/>. No model API configuration is needed to browse the site.
 
-开发环境：Python 3.11+、Node.js 20+。
+Development requires Python 3.11+ and Node.js 20+.
 
 ```sh
 npm test
@@ -46,10 +53,10 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 npm run build
 ```
 
-自动更新与部署配置见 [维护文档](docs/MAINTENANCE.md)。
+See the [maintenance guide](docs/MAINTENANCE.md) for automated updates and deployment.
 
 </details>
 
 ---
 
-由 [iPPLab](https://github.com/iPPLab) 维护 · Developer: [YuanhaoGuo](https://github.com/guoyuanhao-git), [HejunZhang](https://github.com/codeofwhite), [WeihaoYu](https://github.com/yuweihao)
+Maintained by [iPPLab](https://github.com/iPPLab) · Developers: [YuanhaoGuo](https://github.com/guoyuanhao-git), [HejunZhang](https://github.com/codeofwhite), [WeihaoYu](https://github.com/yuweihao)
