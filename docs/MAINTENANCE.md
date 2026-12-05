@@ -79,3 +79,14 @@ This is not an account invoice or balance read. The model name/provider and pric
 are stored so a model switch or future price change cannot silently reuse a false price.
 Update the versioned price table after checking official prices. Failed requests without
 usage are excluded and make the estimate incomplete. No automatic exchange-rate guesses.
+
+
+### Explicit full scan
+
+A short-lived config mode `full` runs one fresh daily-scope scan of every registered
+conference, bypassing extraction cache. It has a separate 48-call / 2,000,000 reserved
+UTF-8-byte-token budget, allowing one extraction and at most one repair per conference.
+Regular scheduled budgets remain unchanged. This test covers submission dates/rules;
+monthly statistics work is not mixed into its measured cost. Coverage reports separate
+attempted conferences, reconfirmed facts, review candidates, source/extraction failures
+and budget deferrals. Finishing a job never means every date was verified.

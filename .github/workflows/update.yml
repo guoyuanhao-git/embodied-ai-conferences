@@ -69,9 +69,14 @@ jobs:
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
           MODE: ${{ steps.plan.outputs.mode }}
           SERIES: ${{ steps.plan.outputs.series }}
+          FULL_SCAN: ${{ steps.plan.outputs.fullScan }}
           AUTOMATION_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          python3 -m pipeline.automation --mode "$MODE" --series "$SERIES" --max-calls 12 --max-tokens 240000
+          if [ "$FULL_SCAN" = true ]; then
+            python3 -u -m pipeline.automation --mode daily --full-scan --force --max-calls 48 --max-tokens 2000000
+          else
+            python3 -u -m pipeline.automation --mode "$MODE" --series "$SERIES" --max-calls 12 --max-tokens 240000
+          fi
           cp work/automation-review.json work/round-1.json
       - name: Wait five minutes for the second trial round
         if: steps.plan.outputs.mode == 'trial'

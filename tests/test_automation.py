@@ -3,7 +3,7 @@ from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
-from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates,extract_dates)
+from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates,extract_dates,coverage)
 from pipeline.model import Client,ModelError,BudgetExceeded
 from pipeline.plan import plan
 
@@ -35,6 +35,15 @@ class AutomationTests(unittest.TestCase):
    def ask(self,*a,**k):self.calls+=1;return {'editions':[bad if self.calls==1 else good]}
   model=Sequence({});rows=extract_dates(model,[self.page],self.series,'2026-12-05')
   self.assertEqual(model.calls,2);self.assertEqual(rows[0]['entryKey'],'abstract')
+ def test_full_scan_selects_all_and_does_not_change_scheduled_limits(self):
+  config={'mode':'full','expiresAt':(NOW+timedelta(hours=1)).isoformat()}
+  p=plan('push','','','',config,NOW)
+  self.assertEqual(p['series'],'');self.assertEqual(p['mode'],'daily');self.assertEqual(p['fullScan'],'true')
+  self.assertEqual(plan('schedule','17 2 * * *','','',config,NOW)['fullScan'],'false')
+ def test_coverage_distinguishes_complete_attempt_from_verified_data(self):
+  c=coverage(['a','b','c'],[{'id':'a','outcome':'reconfirmed'},{'id':'b','outcome':'review-required'},{'id':'c','outcome':'model-or-evidence-failed'}])
+  self.assertTrue(c['allAttempted']);self.assertFalse(c['allVerified']);self.assertEqual(c['failed'],1)
+  self.assertFalse(coverage(['a','b'],[{'id':'a','outcome':'reconfirmed'}])['allAttempted'])
  def test_trial_expires_and_is_limited(self):
   config={'expiresAt':(NOW+timedelta(hours=1)).isoformat()}
   self.assertEqual(plan('push','','','',config,NOW)['series'],'corl,cvpr')

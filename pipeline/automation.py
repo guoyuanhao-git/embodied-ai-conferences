@@ -193,7 +193,7 @@ def stats_candidates(value,pages,expected_years):
         result.append({**row,'proofs':proofs,'publication':'review-required'})
     return result
 
-def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path('.'), force=False):
+def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path('.'), force=False, full_scan=False):
     now=now or now_utc(); root=Path(root)
     catalog=read(root/'data/catalog.json');before=copy.deepcopy(catalog)
     registry=read(root/'data/registry.json')
@@ -202,7 +202,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     status_path=root/'data/automation-status.json'
     previous=read(status_path) if status_path.exists() else {}
     report={'startedAt':stamp(now),'mode':mode,'checks':[],'candidates':[],'discovery':[],
-            'runUrl':os.environ.get('AUTOMATION_RUN_URL'),
+            'runUrl':os.environ.get('AUTOMATION_RUN_URL'),'fullScan':full_scan,
             'publicationPolicy':'review-changes; automatically reconfirm identical verified facts only'}
     monthly_pending=set(cache.get('_monthlyPending',[]))
     ids=set(series_ids or [])
@@ -214,9 +214,10 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     report['selectedSeries']=[r['id'] for r in selected]
     if mode=='monthly':monthly_pending.update(r['id'] for r in selected)
     any_failed=False;confirmed=0
-    for r in selected:
+    for position,r in enumerate(selected,1):
+        print(json.dumps({'progress':position,'total':len(selected),'conference':r['id']},ensure_ascii=False),flush=True)
         sid=r['id'];s=next(s for s in catalog['series'] if s['id']==sid)
-        if mode=='monthly' or (mode=='daily' and sid in monthly_pending):
+        if mode=='monthly' or (mode=='daily' and sid in monthly_pending and not full_scan):
             complete=refresh_research(root,r,report,cache,model,fetcher,now,monthly=True)
             if complete:monthly_pending.discard(sid)
             if mode=='monthly':
@@ -238,6 +239,8 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
             try:
                 editions=extract_dates(model,supplied,s,now.date().isoformat())
                 if editions:cache[key]={'hash':fingerprint,'editions':editions}
+            except BudgetExceeded:
+                report['checks'].append({'id':sid,'outcome':'budget-deferred'});any_failed=True
             except (ModelError,ValueError,TypeError,KeyError) as exc:
                 report['checks'].append({'id':sid,'outcome':'model-or-evidence-failed','reason':str(exc)[:200]});any_failed=True
         else:
@@ -260,6 +263,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
             'checks':[c for c in report['checks'] if c['outcome']=='reconfirmed']},*catalog['updates']][:60]
         validate(catalog,before);write(root/'data/catalog.json',catalog)
     any_failed=any_failed or any(c['outcome'] in ('fetch-failed','model-or-evidence-failed','source-needs-review') for c in report['checks'])
+    report['coverage']=coverage(report['selectedSeries'],report['checks'])
     report.update(finishedAt=stamp(now_utc()),confirmedEditions=confirmed,usage=model.usage() if model else {'calls':0})
     cache['_monthlyPending']=sorted(monthly_pending)
     report['deferredMonthlySeries']=sorted(monthly_pending)
@@ -268,14 +272,14 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     status={**previous,'schemaVersion':1,'lastAttemptAt':stamp(now),'lastMode':mode,
             'lastSuccessfulCheckAt':stamp(now) if confirmed else previous.get('lastSuccessfulCheckAt'),
             'outcome':'partial' if any_failed and (confirmed or report['candidates']) else 'reconfirmed' if confirmed else 'review-required' if report['candidates'] else 'checked' if mode=='monthly' and not monthly_pending and not any_failed else 'failed',
-            'checkedSeries':[r['id'] for r in selected],'confirmedEditions':confirmed,
+            'checkedSeries':[r['id'] for r in selected],'confirmedEditions':confirmed,'coverage':report['coverage'],
             'pendingReviewCount':len(report['candidates']),'deferredMonthlySeries':sorted(monthly_pending), 'usage':report['usage'],
             'reviewRun':os.environ.get('AUTOMATION_RUN_URL'),
             'recentRuns':([{'at':stamp(now),'mode':mode,'confirmedEditions':confirmed,'calls':report['usage']['calls']}]+previous.get('recentRuns',[]))[:12]}
     write(status_path,status)
     from .costs import record
     record(root,report,len(registry))
-    print(json.dumps({'mode':mode,'confirmedEditions':confirmed,'reviewItems':len(report['candidates']),'outcome':status['outcome'],'usage':report['usage']},ensure_ascii=False))
+    print(json.dumps({'mode':mode,'confirmedEditions':confirmed,'reviewItems':len(report['candidates']),'outcome':status['outcome'],'coverage':report['coverage'],'usage':report['usage']},ensure_ascii=False))
     return report
 
 # Historical sources outside the conference host require an explicitly maintained list.
@@ -329,14 +333,26 @@ def refresh_research(root,registry,report,cache,model,fetcher,now,*,monthly):
         elif kind=='statistics':complete=False
     return complete
 
+def coverage(selected,checks):
+    terminal={'reconfirmed','review-required','no-source','no-verifiable-edition','model-or-evidence-failed','fetched-without-model','budget-deferred'}
+    rows={c['id']:c['outcome'] for c in checks if c.get('outcome') in terminal and not c.get('kind')}
+    counts={k:sum(v==k for v in rows.values()) for k in terminal}
+    return {'requested':len(selected),'processed':len(rows),'reconfirmed':counts['reconfirmed'],
+            'reviewRequired':counts['review-required'],'budgetDeferred':counts['budget-deferred'],
+            'failed':sum(counts[k] for k in ('no-source','no-verifiable-edition','model-or-evidence-failed','fetched-without-model')),
+            'allAttempted':set(selected)==set(rows),'allVerified':bool(selected) and counts['reconfirmed']==len(selected)}
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('--mode',choices=['daily','near','weekly','monthly','trial'],default='daily')
     p.add_argument('--series',default='');p.add_argument('--fetch-only',action='store_true');p.add_argument('--force',action='store_true')
+    p.add_argument('--full-scan',action='store_true')
     p.add_argument('--max-calls',type=int,default=12);p.add_argument('--max-tokens',type=int,default=120000)
     a=p.parse_args()
-    if not 1<=a.max_calls<=30 or not 1000<=a.max_tokens<=300000:p.error('Budget outside supported limits')
+    if a.full_scan and (a.mode!='daily' or a.series):p.error('Full scan requires daily mode and every conference')
+    max_calls,max_tokens=(48,2000000) if a.full_scan else (30,300000)
+    if not 1<=a.max_calls<=max_calls or not 1000<=a.max_tokens<=max_tokens:p.error('Budget outside supported limits')
     model=None if a.fetch_only else Client(max_calls=a.max_calls,max_tokens=a.max_tokens)
-    run(a.mode,series_ids=[x.strip() for x in a.series.split(',') if x.strip()],model=model,force=a.force)
+    run(a.mode,series_ids=[x.strip() for x in a.series.split(',') if x.strip()],model=model,force=a.force,full_scan=a.full_scan)
 
 if __name__=='__main__':
     try:main()

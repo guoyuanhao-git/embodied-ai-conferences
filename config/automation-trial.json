@@ -1,11 +1,7 @@
 {
-  "purpose": "One real post-fix check of CoRL and CVPR; the five-minute two-round trial is complete",
-  "expiresAt": "2026-12-05T15:29:04.241898+00:00",
-  "series": [
-    "corl",
-    "cvpr"
-  ],
-  "rounds": 1,
-  "intervalSeconds": 300,
-  "mode": "check"
+  "purpose": "User-authorized full fresh scan of every conference submission schedule and rules",
+  "expiresAt": "2026-12-05T14:52:10.142485+00:00",
+  "mode": "full",
+  "series": [],
+  "rounds": 1
 }

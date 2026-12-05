@@ -39,7 +39,7 @@ def record(root,report,total_series):
         entry={'at':r['startedAt'],'mode':r['mode'],'seriesCount':len(ids),
                'allConferencesRequested':len(ids)==total_series,'incompleteChecks':len(issues),
                'fullAnalysisComplete':len(ids)==total_series and not issues,
-               'confirmedEditions':r['confirmedEditions'],'usage':r['usage'],
+               'confirmedEditions':r['confirmedEditions'],'coverage':r.get('coverage'),'usage':r['usage'],
                'connectivityProbe':probe if r==rows[0] else None,
                'runUrl':r.get('runUrl')}
         costs=[r['usage'].get('estimatedCost',{})]

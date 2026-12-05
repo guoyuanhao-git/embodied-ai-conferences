@@ -8,13 +8,14 @@ def plan(event,schedule,mode,series,trial,now):
     if event=='push':
         expires=datetime.fromisoformat(trial['expiresAt'])
         if now>=expires:return {'enabled':'false','mode':'disabled','series':''}
-        mode='daily' if trial.get('mode')=='check' else 'trial';series='corl,cvpr'
+        mode='daily' if trial.get('mode') in ('check','full') else 'trial'
+        series='' if trial.get('mode')=='full' else 'corl,cvpr'
     elif event=='schedule':mode=choose_mode(schedule);series=''
     else:mode=mode or 'daily'
     if mode not in ['daily','near','weekly','monthly','trial']:raise ValueError('Invalid mode')
     if mode=='trial':series='corl,cvpr'
     if series and not re.fullmatch(r'[a-z0-9,-]+',series):raise ValueError('Invalid series selector')
-    return {'enabled':'true','mode':mode,'series':series}
+    return {'enabled':'true','mode':mode,'series':series,'fullScan':'true' if event=='push' and trial.get('mode')=='full' else 'false'}
 
 def main():
     trial=json.loads(Path('config/automation-trial.json').read_text())
