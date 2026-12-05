@@ -8,7 +8,8 @@
     "start_year": 2027,
     "sources": [
       "https://cvpr.thecvf.com/",
-      "https://cvpr.thecvf.com/Conferences/2027/Dates"
+      "https://cvpr.thecvf.com/Conferences/2027/Dates",
+      "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
     ],
     "domains": [
       "cvpr.thecvf.com"
@@ -23,7 +24,8 @@
     "start_year": 2027,
     "sources": [
       "https://icml.cc/",
-      "https://icml.cc/Conferences/FutureMeetings"
+      "https://icml.cc/Conferences/FutureMeetings",
+      "https://icml.cc/Conferences/2027/CallForPapers"
     ],
     "domains": [
       "icml.cc"
@@ -68,7 +70,8 @@
     "start_year": 2027,
     "sources": [
       "https://aaai.org/",
-      "https://aaai.org/conference/aaai/aaai-27/"
+      "https://aaai.org/conference/aaai/aaai-27/",
+      "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
     ],
     "domains": [
       "aaai.org"
@@ -97,7 +100,8 @@
     "rank": "A",
     "start_year": 2027,
     "sources": [
-      "https://www.acmmm.org/"
+      "https://www.acmmm.org/",
+      "https://2027.acmmm.org/"
     ],
     "domains": [
       "acmmm.org"
@@ -127,7 +131,8 @@
     "start_year": 2027,
     "sources": [
       "https://2027.ijcai.org/",
-      "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
+      "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+      "https://2027.ijcai.org/ijcai-2027-submission-process/"
     ],
     "domains": [
       "ijcai.org"
@@ -142,7 +147,8 @@
     "start_year": 2026,
     "sources": [
       "https://www.corl.org/",
-      "https://www.corl.org/contributions/instruction-for-authors"
+      "https://www.corl.org/contributions/instruction-for-authors",
+      "https://www.corl.org/contributions/call-for-papers"
     ],
     "domains": [
       "corl.org"

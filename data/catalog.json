@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 1,
-  "updatedAt": "2026-12-05T06:15:15.872123+00:00",
-  "lastRunAt": "2026-12-05T06:15:15.872123+00:00",
+  "revision": 2,
+  "updatedAt": "2026-12-05T06:58:42.913364+00:00",
+  "lastRunAt": "2026-12-05T06:58:42.913364+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -47,8 +47,9 @@
               "quote": "Paper Enrollment Deadline* Nov 10, 2026"
             }
           ],
-          "evidence": "2026-12-05 读取官方 CFP，注册与全文日期已核实；页面未明确截止钟点，因此保留日期精度。",
-          "note": ""
+          "evidence": "重新读取官方 CFP，注册与全文日期与已保存记录一致；未明确截止钟点，继续保留日期精度。",
+          "note": "",
+          "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained."
         }
       ]
     },
@@ -61,21 +62,48 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://icml.cc/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
-          "abstract": null,
-          "paper": null,
+          "source": "https://icml.cc/Conferences/2027/CallForPapers",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2027-01-14T23:59:00-12:00",
+          "paper": "2027-01-22T23:59:00-12:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://icml.cc/Conferences/2027/CallForPapers",
+              "field": "edition",
+              "quote": "ICML 2027"
+            },
+            {
+              "url": "https://icml.cc/Conferences/2027/CallForPapers",
+              "field": "abstract",
+              "quote": "January 14, 2027"
+            },
+            {
+              "url": "https://icml.cc/Conferences/2027/CallForPapers",
+              "field": "paper",
+              "quote": "January 22, 2027"
+            },
+            {
+              "url": "https://icml.cc/Conferences/2027/CallForPapers",
+              "field": "timezone",
+              "quote": "11:59 PM AOE"
+            },
+            {
+              "url": "https://icml.cc/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "complete abstract in the submission form"
+            }
+          ],
+          "evidence": "摘要必须包含完整题名、作者与摘要。账号注册建议日期不是投稿截止；全文仅面向按时登记的论文。",
+          "note": "",
+          "evidenceEn": "A complete title, author list and abstract are required first. The suggested account-creation date is not the submission deadline."
         }
       ]
     },
@@ -88,10 +116,10 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://neurips.cc/",
-          "announcement": "unverified",
+          "source": "https://neurips.cc/Conferences/FutureMeetings",
+          "announcement": "meeting",
           "verification": "notlisted",
-          "checked": null,
+          "checked": "2026-12-05",
           "entryKey": null,
           "paperAudience": "all",
           "zone": "UTC",
@@ -100,9 +128,17 @@
           "paper": null,
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://neurips.cc/Conferences/FutureMeetings",
+              "field": "edition",
+              "quote": "2027 -- Europe 2028 -- Western United States BEWARE of Predatory NeurIPS conferences."
+            }
+          ],
+          "evidence": "未来会议页仅列出 2027 年在欧洲；当前首页仍为 2026 届。本次未取得 2027 主会投稿日期，不以会期公告推算。",
+          "note": "",
+          "evidenceEn": "Future Meetings lists Europe for 2027 while the homepage remains on 2026. No 2027 main-paper deadline evidence was obtained.",
+          "location": "Europe"
         }
       ]
     },
@@ -115,21 +151,43 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://iclr.cc/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
+          "source": "https://iclr.cc/Conferences/2027/CallForPapers",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
           "abstract": null,
           "paper": null,
-          "abstractDay": null,
-          "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "abstractDay": "2026-09-18",
+          "paperDay": "2026-09-25",
+          "sourceProofs": [
+            {
+              "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+              "field": "edition",
+              "quote": "ICLR 2027"
+            },
+            {
+              "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+              "field": "abstract",
+              "quote": "Sep 18, 2026"
+            },
+            {
+              "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+              "field": "paper",
+              "quote": "Sep 25, 2026"
+            },
+            {
+              "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "Abstract deadline"
+            }
+          ],
+          "evidence": "官方 CFP 公布摘要与全文日期及 AoE，但所读取日期表未列具体钟点，因此保留日期精度。",
+          "note": "",
+          "evidenceEn": "The CFP gives abstract and paper dates in AoE without an explicit clock time in the retrieved table; dates remain day precision."
         }
       ]
     },
@@ -142,21 +200,48 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://aaai.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
-          "abstract": null,
-          "paper": null,
+          "source": "https://aaai.org/conference/aaai/aaai-27/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2026-07-21T23:59:00-12:00",
+          "paper": "2026-07-28T23:59:00-12:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://aaai.org/conference/aaai/aaai-27/",
+              "field": "edition",
+              "quote": "2027 AAAI-27 Conference"
+            },
+            {
+              "url": "https://aaai.org/conference/aaai/aaai-27/",
+              "field": "abstract",
+              "quote": "July 21, 2026"
+            },
+            {
+              "url": "https://aaai.org/conference/aaai/aaai-27/",
+              "field": "paper",
+              "quote": "July 28, 2026"
+            },
+            {
+              "url": "https://aaai.org/conference/aaai/aaai-27/",
+              "field": "timezone",
+              "quote": "11:59 PM UTC-12"
+            },
+            {
+              "url": "https://aaai.org/conference/aaai/aaai-27/",
+              "field": "rules",
+              "quote": "Abstracts due"
+            }
+          ],
+          "evidence": "已核对主技术赛道摘要与全文截止，均已过去；终稿及其他赛道不作为新的主会投稿入口。",
+          "note": "",
+          "evidenceEn": "Main Technical Track abstract and paper deadlines are verified and past. Camera-ready and other tracks are not new main-track opportunities."
         }
       ]
     },
@@ -170,9 +255,9 @@
         {
           "year": 2027,
           "source": "https://iccv.thecvf.com/",
-          "announcement": "unverified",
+          "announcement": "meeting",
           "verification": "notlisted",
-          "checked": null,
+          "checked": "2026-12-05",
           "entryKey": null,
           "paperAudience": "all",
           "zone": "UTC",
@@ -181,9 +266,16 @@
           "paper": null,
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://iccv.thecvf.com/",
+              "field": "edition",
+              "quote": "ICCV 2027"
+            }
+          ],
+          "evidence": "官网与日期页可访问，目前读取到会期、workshop 和 demo 信息，未取得主会论文截止依据；官网两处会期范围不一致，不填写推算日期。",
+          "note": "",
+          "evidenceEn": "The retrieved pages contain meeting, workshop and demo information, but no main-paper deadline evidence. Conflicting meeting ranges are not resolved by inference."
         }
       ]
     },
@@ -196,10 +288,10 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://www.acmmm.org/",
-          "announcement": "unverified",
+          "source": "https://2027.acmmm.org/",
+          "announcement": "meeting",
           "verification": "notlisted",
-          "checked": null,
+          "checked": "2026-12-05",
           "entryKey": null,
           "paperAudience": "all",
           "zone": "UTC",
@@ -208,9 +300,18 @@
           "paper": null,
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://2027.acmmm.org/",
+              "field": "edition",
+              "quote": "ACM Multimedia 2027"
+            }
+          ],
+          "evidence": "已读取 2027 届官网，目前可确认会期与地点；本次读取页面未取得主会论文投稿日期。",
+          "note": "",
+          "evidenceEn": "The 2027 website confirms the meeting and venue; the retrieved page provides no main-paper submission dates.",
+          "meetingDates": "2027-11-08 – 2027-11-12",
+          "location": "Hong Kong SAR, China"
         }
       ]
     },
@@ -223,21 +324,52 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://roboticsconference.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
-          "abstract": null,
-          "paper": null,
+          "source": "https://roboticsconference.org/information/cfp/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "invited",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2026-12-04T23:59:00-12:00",
+          "paper": "2027-04-16T23:59:00-12:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://roboticsconference.org/information/cfp/",
+              "field": "edition",
+              "quote": "RSS 2027"
+            },
+            {
+              "url": "https://roboticsconference.org/",
+              "field": "abstract",
+              "quote": "December 4, 2026"
+            },
+            {
+              "url": "https://roboticsconference.org/",
+              "field": "paper",
+              "quote": "April 16, 2027"
+            },
+            {
+              "url": "https://roboticsconference.org/",
+              "field": "timezone",
+              "quote": "11:59pm AoE"
+            },
+            {
+              "url": "https://roboticsconference.org/information/cfp/",
+              "field": "rules",
+              "quote": "invited to proceed to Stage 2"
+            }
+          ],
+          "evidence": "首次投稿为 6 页扩展摘要；4 月全文仅面向获邀进入第二阶段的作者，不是新的开放投稿机会。",
+          "note": "",
+          "evidenceEn": "The first submission is a six-page extended abstract. April full papers are restricted to authors invited to Stage 2.",
+          "abstractLabel": {
+            "zh": "扩展摘要",
+            "en": "Extended abstract"
+          }
         }
       ]
     },
@@ -250,21 +382,48 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://2027.ijcai.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
-          "abstract": null,
-          "paper": null,
+          "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2027-01-04T23:59:00-12:00",
+          "paper": "2027-01-11T23:59:00-12:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+              "field": "edition",
+              "quote": "IJCAI 2027"
+            },
+            {
+              "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+              "field": "abstract",
+              "quote": "January 4, 2027"
+            },
+            {
+              "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+              "field": "paper",
+              "quote": "January 11, 2027"
+            },
+            {
+              "url": "https://2027.ijcai.org/",
+              "field": "timezone",
+              "quote": "23:59 AoE"
+            },
+            {
+              "url": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+              "field": "rules",
+              "quote": "Mandatory Abstract Submission"
+            }
+          ],
+          "evidence": "主会强制先提交摘要；1 月 11 日全文是已登记论文的后续阶段。",
+          "note": "",
+          "evidenceEn": "Main-track abstract submission is mandatory; the January 11 full-paper stage is for registered submissions."
         }
       ]
     },
@@ -277,21 +436,38 @@
       "editions": [
         {
           "year": 2026,
-          "source": "https://www.corl.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
+          "source": "https://www.corl.org/contributions/instruction-for-authors",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
           "entryKey": null,
-          "paperAudience": "all",
+          "paperAudience": "registered",
           "zone": "UTC",
           "zoneLabel": "",
           "abstract": null,
           "paper": null,
           "abstractDay": null,
-          "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "paperDay": "2026-05-28",
+          "sourceProofs": [
+            {
+              "url": "https://www.corl.org/contributions/instruction-for-authors",
+              "field": "edition",
+              "quote": "CoRL 2026"
+            },
+            {
+              "url": "https://www.corl.org/contributions/instruction-for-authors",
+              "field": "paper",
+              "quote": "Thursday (5/28) EOD"
+            },
+            {
+              "url": "https://www.corl.org/contributions/instruction-for-authors",
+              "field": "rules",
+              "quote": "missing the abstract deadline"
+            }
+          ],
+          "evidence": "作者说明确认全文为 5 月 28 日 EOD，并要求先登记摘要；所读取网页未获得摘要日期与明确时区，首次投稿截止仍待补核。",
+          "note": "",
+          "evidenceEn": "Author instructions confirm May 28 EOD for papers and require prior abstracts. The retrieved pages lack the abstract date and an explicit time zone; the first-entry cutoff remains unverified."
         }
       ]
     },
@@ -304,21 +480,43 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://2027.ieee-icra.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
+          "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
           "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
+          "zone": "Etc/GMT+8",
+          "zoneLabel": "PST (UTC−8)",
           "abstract": null,
-          "paper": null,
+          "paper": "2026-09-16T23:59:00-08:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+              "field": "edition",
+              "quote": "ICRA 2027"
+            },
+            {
+              "url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+              "field": "paper",
+              "quote": "September 16, 2026"
+            },
+            {
+              "url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+              "field": "timezone",
+              "quote": "23:59 PST"
+            },
+            {
+              "url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+              "field": "rules",
+              "quote": "Paper submission deadline"
+            }
+          ],
+          "evidence": "主会论文截止已延至 9 月 16 日。按官网字面 PST（UTC−8）记录；12 月的期刊转投不是新的主会投稿机会。",
+          "note": "",
+          "evidenceEn": "The main-paper deadline was extended to September 16. PST is recorded literally as UTC−8; December journal transfers are not new main-track submissions."
         }
       ]
     },
@@ -331,21 +529,38 @@
       "editions": [
         {
           "year": 2027,
-          "source": "https://www.ieee-ras.org/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
+          "source": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
           "paperAudience": "all",
           "zone": "UTC",
           "zoneLabel": "",
           "abstract": null,
           "paper": null,
           "abstractDay": null,
-          "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "paperDay": "2027-03-01",
+          "sourceProofs": [
+            {
+              "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
+              "field": "edition",
+              "quote": "IROS: 2027"
+            },
+            {
+              "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
+              "field": "paper",
+              "quote": "March 1, 2027"
+            },
+            {
+              "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
+              "field": "rules",
+              "quote": "Paper submission deadline"
+            }
+          ],
+          "evidence": "IEEE RAS 官方日历列明主会论文截止为 3 月 1 日；未给出截止钟点和时区。详情链接此次返回空正文，保留日历来源与日期精度。",
+          "note": "",
+          "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source."
         }
       ]
     },
@@ -358,26 +573,152 @@
       "editions": [
         {
           "year": 2026,
-          "source": "https://eccv.ecva.net/",
-          "announcement": "unverified",
-          "verification": "notlisted",
-          "checked": null,
-          "entryKey": null,
-          "paperAudience": "all",
-          "zone": "UTC",
-          "zoneLabel": "",
-          "abstract": null,
-          "paper": null,
+          "source": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Europe/Paris",
+          "zoneLabel": "CET",
+          "abstract": "2026-02-26T23:00:00+01:00",
+          "paper": "2026-03-05T23:00:00+01:00",
           "abstractDay": null,
           "paperDay": null,
-          "sourceProofs": [],
-          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
-          "note": ""
+          "sourceProofs": [
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+              "field": "edition",
+              "quote": "ECCV 2026"
+            },
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+              "field": "abstract",
+              "quote": "Feb 26, 2026"
+            },
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+              "field": "paper",
+              "quote": "Mar 05, 2026"
+            },
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+              "field": "timezone",
+              "quote": "11:00 PM CET"
+            },
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+              "field": "rules",
+              "quote": "registered in OpenReview"
+            }
+          ],
+          "evidence": "论文注册与全文截止按官方 CFP 对应列核实。后续补齐 OpenReview 账号资料的延期不是论文注册延期。",
+          "note": "",
+          "evidenceEn": "Registration and paper deadlines were matched to the official CFP columns. Later profile-completion extensions do not extend paper registration."
         }
       ]
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-05T06:58:42.913364+00:00",
+      "kind": "reviewed-check",
+      "summary": "核查 13 场会议：10 场取得投稿日期依据（CoRL 首次入口仍待补核），3 场仅确认会议信息。",
+      "checks": [
+        {
+          "id": "rss",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "首次投稿为 6 页扩展摘要；4 月全文仅面向获邀进入第二阶段的作者，不是新的开放投稿机会。",
+          "summaryEn": "The first submission is a six-page extended abstract. April full papers are restricted to authors invited to Stage 2."
+        },
+        {
+          "id": "icml",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "摘要必须包含完整题名、作者与摘要。账号注册建议日期不是投稿截止；全文仅面向按时登记的论文。",
+          "summaryEn": "A complete title, author list and abstract are required first. The suggested account-creation date is not the submission deadline."
+        },
+        {
+          "id": "ijcai",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "主会强制先提交摘要；1 月 11 日全文是已登记论文的后续阶段。",
+          "summaryEn": "Main-track abstract submission is mandatory; the January 11 full-paper stage is for registered submissions."
+        },
+        {
+          "id": "aaai",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "已核对主技术赛道摘要与全文截止，均已过去；终稿及其他赛道不作为新的主会投稿入口。",
+          "summaryEn": "Main Technical Track abstract and paper deadlines are verified and past. Camera-ready and other tracks are not new main-track opportunities."
+        },
+        {
+          "id": "iclr",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "官方 CFP 公布摘要与全文日期及 AoE，但所读取日期表未列具体钟点，因此保留日期精度。",
+          "summaryEn": "The CFP gives abstract and paper dates in AoE without an explicit clock time in the retrieved table; dates remain day precision."
+        },
+        {
+          "id": "icra",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "主会论文截止已延至 9 月 16 日。按官网字面 PST（UTC−8）记录；12 月的期刊转投不是新的主会投稿机会。",
+          "summaryEn": "The main-paper deadline was extended to September 16. PST is recorded literally as UTC−8; December journal transfers are not new main-track submissions."
+        },
+        {
+          "id": "iros",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "IEEE RAS 官方日历列明主会论文截止为 3 月 1 日；未给出截止钟点和时区。详情链接此次返回空正文，保留日历来源与日期精度。",
+          "summaryEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source."
+        },
+        {
+          "id": "corl",
+          "year": 2026,
+          "outcome": "verified",
+          "summary": "作者说明确认全文为 5 月 28 日 EOD，并要求先登记摘要；所读取网页未获得摘要日期与明确时区，首次投稿截止仍待补核。",
+          "summaryEn": "Author instructions confirm May 28 EOD for papers and require prior abstracts. The retrieved pages lack the abstract date and an explicit time zone; the first-entry cutoff remains unverified."
+        },
+        {
+          "id": "eccv",
+          "year": 2026,
+          "outcome": "verified",
+          "summary": "论文注册与全文截止按官方 CFP 对应列核实。后续补齐 OpenReview 账号资料的延期不是论文注册延期。",
+          "summaryEn": "Registration and paper deadlines were matched to the official CFP columns. Later profile-completion extensions do not extend paper registration."
+        },
+        {
+          "id": "iccv",
+          "year": 2027,
+          "outcome": "notlisted",
+          "summary": "官网与日期页可访问，目前读取到会期、workshop 和 demo 信息，未取得主会论文截止依据；官网两处会期范围不一致，不填写推算日期。",
+          "summaryEn": "The retrieved pages contain meeting, workshop and demo information, but no main-paper deadline evidence. Conflicting meeting ranges are not resolved by inference."
+        },
+        {
+          "id": "mm",
+          "year": 2027,
+          "outcome": "notlisted",
+          "summary": "已读取 2027 届官网，目前可确认会期与地点；本次读取页面未取得主会论文投稿日期。",
+          "summaryEn": "The 2027 website confirms the meeting and venue; the retrieved page provides no main-paper submission dates."
+        },
+        {
+          "id": "neurips",
+          "year": 2027,
+          "outcome": "notlisted",
+          "summary": "未来会议页仅列出 2027 年在欧洲；当前首页仍为 2026 届。本次未取得 2027 主会投稿日期，不以会期公告推算。",
+          "summaryEn": "Future Meetings lists Europe for 2027 while the homepage remains on 2026. No 2027 main-paper deadline evidence was obtained."
+        },
+        {
+          "id": "cvpr",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "重新读取官方 CFP，注册与全文日期与已保存记录一致；未明确截止钟点，继续保留日期精度。",
+          "summaryEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained."
+        }
+      ],
+      "summaryEn": "Reviewed 13 conferences: deadline evidence for 10 (CoRL first-entry cutoff incomplete); meeting information only for 3."
+    },
     {
       "at": "2026-12-05T06:15:15.872123+00:00",
       "kind": "reviewed-check",
