@@ -3,7 +3,7 @@ from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
-from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates,extract_dates,coverage)
+from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates,extract_dates,coverage,budget_limits)
 from pipeline.model import Client,ModelError,BudgetExceeded
 from pipeline.plan import plan
 
@@ -40,6 +40,13 @@ class AutomationTests(unittest.TestCase):
   p=plan('push','','','',config,NOW)
   self.assertEqual(p['series'],'');self.assertEqual(p['mode'],'daily');self.assertEqual(p['fullScan'],'true')
   self.assertEqual(plan('schedule','17 2 * * *','','',config,NOW)['fullScan'],'false')
+ def test_scheduled_date_budget_covers_full_scan_and_trial_can_be_disabled(self):
+  config={'enabled':False,'mode':'full','expiresAt':(NOW+timedelta(hours=1)).isoformat()}
+  self.assertEqual(plan('push','','','',config,NOW)['enabled'],'false')
+  for cron in ['17 2 * * *','17 8,14,20 * * *','37 3 * * 0']:
+   p=plan('schedule',cron,'','',config,NOW)
+   self.assertEqual(p['enabled'],'true');self.assertEqual(p['maxCalls'],'48');self.assertEqual(p['maxTokens'],'2000000');self.assertEqual(p['fullScan'],'false')
+  self.assertEqual(budget_limits('monthly'),(12,240000));self.assertEqual(budget_limits('trial'),(4,240000))
  def test_coverage_distinguishes_complete_attempt_from_verified_data(self):
   c=coverage(['a','b','c'],[{'id':'a','outcome':'reconfirmed'},{'id':'b','outcome':'review-required'},{'id':'c','outcome':'model-or-evidence-failed'}])
   self.assertTrue(c['allAttempted']);self.assertFalse(c['allVerified']);self.assertEqual(c['failed'],1)

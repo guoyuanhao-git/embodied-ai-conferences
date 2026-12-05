@@ -27,6 +27,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: ${{ github.event_name != 'schedule' || vars.AUTO_UPDATE_ENABLED != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     outputs:
@@ -70,12 +71,14 @@ jobs:
           MODE: ${{ steps.plan.outputs.mode }}
           SERIES: ${{ steps.plan.outputs.series }}
           FULL_SCAN: ${{ steps.plan.outputs.fullScan }}
+          MAX_CALLS: ${{ steps.plan.outputs.maxCalls }}
+          MAX_TOKENS: ${{ steps.plan.outputs.maxTokens }}
           AUTOMATION_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ "$FULL_SCAN" = true ]; then
-            python3 -u -m pipeline.automation --mode daily --full-scan --force --max-calls 48 --max-tokens 2000000
+            python3 -u -m pipeline.automation --mode daily --full-scan --force --max-calls "$MAX_CALLS" --max-tokens "$MAX_TOKENS"
           else
-            python3 -u -m pipeline.automation --mode "$MODE" --series "$SERIES" --max-calls 12 --max-tokens 240000
+            python3 -u -m pipeline.automation --mode "$MODE" --series "$SERIES" --max-calls "$MAX_CALLS" --max-tokens "$MAX_TOKENS"
           fi
           cp work/automation-review.json work/round-1.json
       - name: Wait five minutes for the second trial round

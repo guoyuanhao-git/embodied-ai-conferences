@@ -1,7 +1,8 @@
 {
-  "purpose": "User-authorized full fresh scan of every conference submission schedule and rules",
+  "purpose": "Completed one-time tests; normal scheduled checks use update.yml",
   "expiresAt": "2026-12-05T14:52:10.142485+00:00",
   "mode": "full",
   "series": [],
-  "rounds": 1
+  "rounds": 1,
+  "enabled": false
 }

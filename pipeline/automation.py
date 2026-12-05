@@ -217,7 +217,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     for position,r in enumerate(selected,1):
         print(json.dumps({'progress':position,'total':len(selected),'conference':r['id']},ensure_ascii=False),flush=True)
         sid=r['id'];s=next(s for s in catalog['series'] if s['id']==sid)
-        if mode=='monthly' or (mode=='daily' and sid in monthly_pending and not full_scan):
+        if mode=='monthly':
             complete=refresh_research(root,r,report,cache,model,fetcher,now,monthly=True)
             if complete:monthly_pending.discard(sid)
             if mode=='monthly':
@@ -255,6 +255,11 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
         if mode=='weekly':
             refresh_research(root,r,report,cache,model,fetcher,now,monthly=False)
         cache[sid+':'+mode]={'completedAt':stamp(now)}
+    # Dates get first use of the budget; monthly backlog follows the complete date pass.
+    if mode=='daily' and not full_scan:
+        for r in selected:
+            if r['id'] in monthly_pending and refresh_research(root,r,report,cache,model,fetcher,now,monthly=True):
+                monthly_pending.discard(r['id'])
     if catalog!=before:
         catalog.update(revision=before['revision']+1,updatedAt=stamp(now),lastRunAt=stamp(now))
         catalog['updates']=[{'at':stamp(now),'kind':'automated-source-check',
@@ -342,14 +347,21 @@ def coverage(selected,checks):
             'failed':sum(counts[k] for k in ('no-source','no-verifiable-edition','model-or-evidence-failed','fetched-without-model')),
             'allAttempted':set(selected)==set(rows),'allVerified':bool(selected) and counts['reconfirmed']==len(selected)}
 
+def budget_limits(mode,full_scan=False):
+    if full_scan or mode in ('daily','near','weekly'):return (48,2000000)
+    if mode=='trial':return (4,240000)
+    return (12,240000)
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('--mode',choices=['daily','near','weekly','monthly','trial'],default='daily')
     p.add_argument('--series',default='');p.add_argument('--fetch-only',action='store_true');p.add_argument('--force',action='store_true')
     p.add_argument('--full-scan',action='store_true')
-    p.add_argument('--max-calls',type=int,default=12);p.add_argument('--max-tokens',type=int,default=120000)
+    p.add_argument('--max-calls',type=int);p.add_argument('--max-tokens',type=int)
     a=p.parse_args()
     if a.full_scan and (a.mode!='daily' or a.series):p.error('Full scan requires daily mode and every conference')
-    max_calls,max_tokens=(48,2000000) if a.full_scan else (30,300000)
+    max_calls,max_tokens=budget_limits(a.mode,a.full_scan)
+    if a.max_calls is None:a.max_calls=max_calls
+    if a.max_tokens is None:a.max_tokens=max_tokens
     if not 1<=a.max_calls<=max_calls or not 1000<=a.max_tokens<=max_tokens:p.error('Budget outside supported limits')
     model=None if a.fetch_only else Client(max_calls=a.max_calls,max_tokens=a.max_tokens)
     run(a.mode,series_ids=[x.strip() for x in a.series.split(',') if x.strip()],model=model,force=a.force,full_scan=a.full_scan)
