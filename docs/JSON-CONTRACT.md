@@ -51,3 +51,10 @@ Status values: `verified` (source checked in this audit), `snapshot` (previous p
 `data/preferences.json` is an additive read-only feed. `series[id]` contains the three most recent actual editions, independent of the selected submission year. Each row has `year`, `status` (`derived` or `pending`), and `topics` (keys in the bilingual `topics` dictionary). Derived rows include `source`, `sampleSize`, `sourceSha256`, `scope`, `basis`, `checked` and `complete:false`. `sampleSize` counts parsed unique titles, **not** accepted submissions or a rate denominator. Pending rows have no themes.
 
 `method.zh/en` describes the title-keyword method and its limits. These themes are not reviewer preferences, a prediction of acceptance, or a comparable year-on-year distribution. Consumers must retain source scope and pending states. See `docs/RESEARCH-THEMES.md` and the audit file for collection details. Existing catalog, acceptance and research-index schemas are unchanged.
+
+
+## Public two-conference schedule
+
+The homepage shows at most two distinct series ordered by the next verified abstract or full-paper cutoff. After a mandatory abstract deadline, the later full-paper stage remains eligible for this schedule, explicitly labeled `registered` or `invited`; it is not a renewed first-submission opportunity. Both known dates remain visible. Closed-card collapsing applies after submission stages end, not when the abstract alone closes. Camera-ready, rebuttal, ARR commitment and rolling-journal eligibility dates do not enter this queue.
+
+`assets/public.mjs` implements this presentation in `submissionStage`, `upcomingConferences`, `schedulePhase` and `selectedSchedule`. The original `entryKey` / first-entry helpers remain unchanged, so PaperPilot consumers can continue distinguishing new submission opportunities from conditional follow-ups. No popularity score or personal follow state affects ordering.
