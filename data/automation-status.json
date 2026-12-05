@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-05T12:24:25.525566+00:00",
+  "lastAttemptAt": "2026-12-05T12:30:44.444922+00:00",
   "lastSuccessfulCheckAt": null,
-  "outcome": "review-required",
+  "outcome": "partial",
   "confirmedEditions": 0,
   "recentRuns": [
+    {
+      "at": "2026-12-05T12:30:44.444922+00:00",
+      "mode": "daily",
+      "confirmedEditions": 0,
+      "calls": 3
+    },
     {
       "at": "2026-12-05T12:24:25.525566+00:00",
       "mode": "trial",
@@ -18,19 +24,34 @@
       "calls": 2
     }
   ],
-  "lastMode": "trial",
+  "lastMode": "daily",
   "checkedSeries": [
     "cvpr",
     "corl"
   ],
   "pendingReviewCount": 1,
   "usage": {
-    "calls": 2,
-    "inputTokens": 6879,
-    "outputTokens": 398,
-    "reservedTokenBudget": 45769,
+    "calls": 3,
+    "inputTokens": 11442,
+    "outputTokens": 812,
+    "reservedTokenBudget": 71684,
     "requestedModel": "deepseek-flash",
-    "returnedModel": "deepseek-flash"
+    "returnedModel": "deepseek-flash",
+    "reportedUsageCalls": 3,
+    "cacheHitTokens": 3712,
+    "cacheBreakdownComplete": true,
+    "estimatedCost": {
+      "available": true,
+      "currency": "CNY",
+      "minimum": 0.01105224,
+      "maximum": 0.02210448,
+      "priceCheckedAt": "2026-12-05",
+      "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "usageComplete": true,
+      "basis": "Reported token usage, official peak/off-peak price range; not account billing. Failed requests without usage are excluded.",
+      "cacheBreakdownComplete": true
+    }
   },
-  "reviewRun": "https://github.com/guoyuanhao-git/embodied-ai-conferences/actions/runs/47519002658"
+  "reviewRun": "https://github.com/guoyuanhao-git/embodied-ai-conferences/actions/runs/47520021732",
+  "deferredMonthlySeries": []
 }
