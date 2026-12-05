@@ -5,35 +5,70 @@
       "rate": 25.3,
       "submitted": 8161,
       "accepted": 2064,
-      "source": "https://cvpr2022.thecvf.com/sites/default/files/CVPR2022-ChairsOpeningMessages.pdf#page=18"
+      "source": "https://cvpr2022.thecvf.com/sites/default/files/CVPR2022-ChairsOpeningMessages.pdf#page=18",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
       "rate": 25.8,
       "submitted": 9155,
       "accepted": 2359,
-      "source": "https://cvpr.thecvf.com/Conferences/2023/BlogPaperSubmissions"
+      "source": "https://cvpr.thecvf.com/Conferences/2023/BlogPaperSubmissions",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
       "rate": 23.6,
       "submitted": 11532,
       "accepted": 2719,
-      "source": "https://cvpr.thecvf.com/Conferences/2024/News/Oral_Papers"
+      "source": "https://cvpr.thecvf.com/Conferences/2024/News/Oral_Papers",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 22,
       "submitted": 13008,
       "accepted": 2872,
-      "source": "https://cvpr.thecvf.com/Conferences/2025/News/Technical_Program"
+      "source": "https://cvpr.thecvf.com/Conferences/2025/News/Technical_Program",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
       "rate": null,
       "submitted": 16092,
       "accepted": 4089,
-      "source": "https://cvpr.thecvf.com/Conferences/2026/News/Technical_Program"
+      "source": "https://cvpr.thecvf.com/Conferences/2026/News/Technical_Program",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "eccv": [
@@ -42,35 +77,70 @@
       "rate": null,
       "submitted": 2439,
       "accepted": 776,
-      "source": "https://link.springer.com/book/10.1007/978-3-030-01267-0"
+      "source": "https://link.springer.com/book/10.1007/978-3-030-01267-0",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2020,
       "rate": null,
       "submitted": 5025,
       "accepted": 1360,
-      "source": "https://link.springer.com/book/10.1007/978-3-030-58555-6"
+      "source": "https://link.springer.com/book/10.1007/978-3-030-58555-6",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2022,
       "rate": null,
       "submitted": 5804,
       "accepted": 1645,
-      "source": "https://link.springer.com/book/10.1007/978-3-031-20056-4"
+      "source": "https://link.springer.com/book/10.1007/978-3-031-20056-4",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
       "rate": null,
       "submitted": 8585,
       "accepted": 2387,
-      "source": "https://link.springer.com/book/10.1007/978-3-031-72684-2"
+      "source": "https://link.springer.com/book/10.1007/978-3-031-72684-2",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
       "rate": null,
       "submitted": 10473,
       "accepted": 2834,
-      "source": "https://link.springer.com/book/10.1007/978-3-032-36984-0"
+      "source": "https://link.springer.com/book/10.1007/978-3-032-36984-0",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "mm": [
@@ -79,35 +149,70 @@
       "rate": 27.95,
       "submitted": 2472,
       "accepted": 691,
-      "source": "https://www.acmmm.org/index.html"
+      "source": "https://www.acmmm.org/index.html",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
       "rate": 29.36,
       "submitted": 3072,
       "accepted": 902,
-      "source": "https://www.acmmm.org/index.html"
+      "source": "https://www.acmmm.org/index.html",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
       "rate": 26.2,
       "submitted": 4385,
       "accepted": 1150,
-      "source": "https://www.acmmm.org/index.html"
+      "source": "https://www.acmmm.org/index.html",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 23.45,
       "submitted": 5330,
       "accepted": 1250,
-      "source": "https://www.acmmm.org/index.html"
+      "source": "https://www.acmmm.org/index.html",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
       "rate": 23.98,
       "submitted": 7103,
       "accepted": 1703,
-      "source": "https://www.acmmm.org/index.html"
+      "source": "https://www.acmmm.org/index.html",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "rss": [
@@ -116,14 +221,28 @@
       "rate": 31.8,
       "submitted": 232,
       "accepted": 74,
-      "source": "https://roboticsfoundation.org/conferences/"
+      "source": "https://roboticsfoundation.org/conferences/",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
       "rate": 33.6,
       "submitted": 333,
       "accepted": 112,
-      "source": "https://roboticsfoundation.org/conferences/"
+      "source": "https://roboticsfoundation.org/conferences/",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
@@ -131,7 +250,16 @@
       "submitted": 423,
       "accepted": 135,
       "source": "https://roboticsfoundation.org/conferences/",
-      "checked": "2026-12-04"
+      "checked": "2026-12-05",
+      "status": "conflicting",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source",
+      "note": "基金会同时公布的篇数与百分比不一致；表中按篇数计算，并保留原公布百分比供核对。",
+      "noteEn": "Foundation counts and published percentage disagree. The table shows the count-based calculation alongside the reported percentage."
     },
     {
       "year": 2025,
@@ -139,7 +267,16 @@
       "submitted": 594,
       "accepted": 163,
       "source": "https://roboticsfoundation.org/conferences/",
-      "checked": "2026-12-04"
+      "checked": "2026-12-05",
+      "status": "conflicting",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source",
+      "note": "基金会同时公布的篇数与百分比不一致；表中按篇数计算，并保留原公布百分比供核对。",
+      "noteEn": "Foundation counts and published percentage disagree. The table shows the count-based calculation alongside the reported percentage."
     },
     {
       "year": 2026,
@@ -148,7 +285,15 @@
       "accepted": null,
       "source": "https://roboticsconference.org/2026/",
       "checked": "2026-12-04",
-      "note": "尚未核实与录用论文同口径的投稿总数。"
+      "note": "尚未核实与录用论文同口径的投稿总数。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     }
   ],
   "iccv": [
@@ -157,35 +302,70 @@
       "rate": 29,
       "submitted": 2143,
       "accepted": 621,
-      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1696406666.iccv2023.opening.slides.pdf#page=19"
+      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1696406666.iccv2023.opening.slides.pdf#page=19",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2019,
       "rate": 25,
       "submitted": 4303,
       "accepted": 1075,
-      "source": "https://iccv2019.thecvf.com/files/opening_slides.pdf#page=12"
+      "source": "https://iccv2019.thecvf.com/files/opening_slides.pdf#page=12",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2021,
       "rate": 26,
       "submitted": 6152,
       "accepted": 1612,
-      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1696406666.iccv2023.opening.slides.pdf#page=19"
+      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1696406666.iccv2023.opening.slides.pdf#page=19",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
       "rate": 26.2,
       "submitted": 8260,
       "accepted": 2161,
-      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1695875157.iccv.2023.main.conference.program.guide.pdf#page=3"
+      "source": "https://iccv2023.thecvf.com/telechargements/fichiers/1695875157.iccv.2023.main.conference.program.guide.pdf#page=3",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 24,
       "submitted": 11239,
       "accepted": 2701,
-      "source": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=3"
+      "source": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=3",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "iclr": [
@@ -194,35 +374,70 @@
       "rate": 32.26,
       "submitted": 3391,
       "accepted": 1095,
-      "source": "https://iclr.cc/media/Press/ICLR_2022_Fact_Sheet.pdf#page=3"
+      "source": "https://iclr.cc/media/Press/ICLR_2022_Fact_Sheet.pdf#page=3",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
       "rate": null,
       "submitted": 4938,
       "accepted": 1574,
-      "source": "https://iclr.cc/media/Press/ICLR_2023_Press_Release.pdf#page=1"
+      "source": "https://iclr.cc/media/Press/ICLR_2023_Press_Release.pdf#page=1",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
       "rate": 31,
       "submitted": 7262,
       "accepted": 2260,
-      "source": "https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf#page=2"
+      "source": "https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf#page=2",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 32,
       "submitted": 11603,
       "accepted": 3704,
-      "source": "https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf#page=1"
+      "source": "https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf#page=1",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
       "rate": 27.4,
       "submitted": 19525,
       "accepted": 5355,
-      "source": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/"
+      "source": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "icml": [
@@ -233,7 +448,15 @@
       "accepted": null,
       "source": "https://icml.cc/Conferences/2022",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2023,
@@ -243,21 +466,41 @@
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593569/",
       "checked": "2026-12-04",
       "sourceLabel": "会议评审研究原文",
-      "note": "投稿数来自该届评审研究，录用数尚待核实。"
+      "note": "投稿数来自该届评审研究，录用数尚待核实。",
+      "status": "partial",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2024,
       "rate": 27.5,
       "submitted": null,
       "accepted": null,
-      "source": "https://media.icml.cc/Conferences/ICML2024/ICML2024_Fact_Sheet.pdf"
+      "source": "https://media.icml.cc/Conferences/ICML2024/ICML2024_Fact_Sheet.pdf",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 27,
       "submitted": null,
       "accepted": 3260,
-      "source": "https://media.icml.cc/Conferences/ICML2025/ICML2025_Fact_Sheet.pdf"
+      "source": "https://media.icml.cc/Conferences/ICML2025/ICML2025_Fact_Sheet.pdf",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
@@ -265,7 +508,14 @@
       "submitted": 24661,
       "accepted": 6552,
       "source": "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "neurips": [
@@ -276,7 +526,14 @@
       "accepted": 2672,
       "source": "https://blog.neurips.cc/2022/11/22/getting-ready-for-neurips-3-2022-conference-highlights/",
       "checked": "2026-12-04",
-      "submittedSource": "https://blog.neurips.cc/2023/12/09/reflections-on-the-neurips-2023-ethics-review-process/"
+      "submittedSource": "https://blog.neurips.cc/2023/12/09/reflections-on-the-neurips-2023-ethics-review-process/",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
@@ -284,7 +541,14 @@
       "submitted": 12343,
       "accepted": 3218,
       "source": "https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf#page=2",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
@@ -292,35 +556,62 @@
       "submitted": 15671,
       "accepted": 4037,
       "source": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf#page=2",
-      "checked": "2026-12-04"
+      "checked": "2026-12-04",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
       "rate": 24.52,
       "submitted": 21575,
       "accepted": 5290,
-      "source": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/"
+      "source": "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://neurips.cc/Conferences/2026",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "rate": 25.7,
+      "submitted": 30709,
+      "accepted": 7899,
+      "source": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
+      "checked": "2026-12-05",
+      "note": "仅主轨有效投稿；不含 Evaluations & Datasets、Position Papers 和期刊展示。",
+      "noteEn": "Main-track valid submissions only; excludes Evaluations & Datasets, Position Papers and journal presentations.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
     }
   ],
   "aaai": [
     {
       "year": 2022,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
+      "rate": 15,
+      "submitted": 9020,
+      "accepted": 1349,
       "source": "https://faculty.xjtu.edu.cn/raoyuan/zh_CN/article/272301/content/9687.htm",
-      "checked": "2026-12-04",
-      "sourceLabel": "组委会通知（公开副本）",
-      "note": "主席通知合计投稿 9,251 篇、送审 9,020 篇、录用 1,349 篇，公布的总体录用率为 15%。通知未单列主轨。"
+      "checked": "2026-12-05",
+      "note": "主席通知公开副本：全部投稿 9,251，送审 9,020；合并总体统计，未单列主轨。",
+      "noteEn": "Public copy of the chairs’ notice: 9,251 initial submissions and 9,020 reviewed; combined tracks, not main-track-only.",
+      "status": "verified",
+      "track": {
+        "zh": "总体送审论文（未单列主轨）",
+        "en": "Combined reviewed papers (main track not separated)"
+      },
+      "sourceLabel": "组委会通知公开副本",
+      "sourceLabelEn": "Public copy of chairs’ notice"
     },
     {
       "year": 2023,
@@ -329,7 +620,15 @@
       "accepted": null,
       "source": "https://aaai-23.aaai.org/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2024,
@@ -338,7 +637,13 @@
       "accepted": 2332,
       "source": "https://aaai.org/wp-content/uploads/2024/02/AAAI-24_Main_2024-02-01.pdf",
       "checked": "2026-12-04",
-      "note": "按组委会主轨录用名单中的唯一论文编号统计，共 2,332 篇。"
+      "note": "按组委会主轨录用名单中的唯一论文编号统计，共 2,332 篇。",
+      "status": "partial",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2025,
@@ -347,7 +652,15 @@
       "accepted": null,
       "source": "https://aaai.org/conference/aaai/aaai-25/review-process/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2026,
@@ -355,7 +668,14 @@
       "submitted": null,
       "accepted": null,
       "source": "https://aaai.org/wp-content/uploads/2026/01/AAAI-26-Opening-Ceremony.pdf#page=44",
-      "approximate": true
+      "approximate": true,
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     }
   ],
   "ijcai": [
@@ -364,7 +684,14 @@
       "rate": 15,
       "submitted": 4537,
       "accepted": 679,
-      "source": "https://www.ijcai.org/proceedings/2022/preface.pdf#page=1"
+      "source": "https://www.ijcai.org/proceedings/2022/preface.pdf#page=1",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2023,
@@ -373,7 +700,15 @@
       "accepted": null,
       "source": "https://ijcai.org/proceedings/2023/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2024,
@@ -382,7 +717,15 @@
       "accepted": 791,
       "source": "https://2025.ijcai.org/wp-content/uploads/2024/12/IJCAI25-Sponsorship-Infographics.pdf",
       "checked": "2026-12-04",
-      "note": "大会按 5,650 篇送审稿件公布录用率，未给出全部投稿数。"
+      "note": "大会按 5,650 篇送审稿件公布录用率，未给出全部投稿数。",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2025,
@@ -392,7 +735,14 @@
       "source": "https://researchoutput.csu.edu.au/en/publications/all-roads-lead-to-rome-exploring-edge-distribution-shifts-for-het/",
       "checked": "2026-12-04",
       "sourceLabel": "组委会通知（公开副本）",
-      "note": "主席按 5,404 篇进入评审的稿件公布录用率，分母不含初审拒稿。"
+      "note": "主席按 5,404 篇进入评审的稿件公布录用率，分母不含初审拒稿。",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Previously checked source",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2026,
@@ -401,7 +751,15 @@
       "accepted": null,
       "source": "https://ijcai.org/proceedings/2026/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     }
   ],
   "icra": [
@@ -413,7 +771,14 @@
       "source": "https://staff.aist.go.jp/k.koide/evidence.html?id=icra2022",
       "checked": "2026-12-04",
       "sourceLabel": "组委会通知（公开副本）",
-      "note": "公开通知的录用数含期刊论文，无法与常规投稿数配对。"
+      "note": "公开通知的录用数含期刊论文，无法与常规投稿数配对。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2023,
@@ -422,14 +787,27 @@
       "accepted": 1345,
       "source": "https://staff.aist.go.jp/k.koide/evidence.html?id=icra2023",
       "checked": "2026-12-04",
-      "sourceLabel": "组委会通知（公开副本）"
+      "sourceLabel": "组委会通知（公开副本）",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
       "rate": 44.7,
       "submitted": 3937,
       "accepted": 1760,
-      "source": "https://www.ieee-ras.org/images/AdCom_Meeting_Minutes/2024/APPROVED_AdCom_Meeting_Minutes__ICRA_2024_05172024pdf_1.pdf#page=2"
+      "source": "https://www.ieee-ras.org/images/AdCom_Meeting_Minutes/2024/APPROVED_AdCom_Meeting_Minutes__ICRA_2024_05172024pdf_1.pdf#page=2",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2025,
@@ -438,7 +816,15 @@
       "accepted": 1606,
       "source": "https://2025.ieee-icra.org/announcements/",
       "checked": "2026-12-04",
-      "note": "大会另列 503 篇期刊转入论文。"
+      "note": "大会另列 503 篇期刊转入论文。",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2026,
@@ -447,7 +833,15 @@
       "accepted": null,
       "source": "https://2026.ieee-icra.org/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     }
   ],
   "iros": [
@@ -458,7 +852,13 @@
       "accepted": null,
       "source": "https://iros2022.org/",
       "checked": "2026-12-04",
-      "note": "大会将常规论文和 RA-L 合并公布录用数，未能拆分。"
+      "note": "大会将常规论文和 RA-L 合并公布录用数，未能拆分。",
+      "status": "partial",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2023,
@@ -467,7 +867,13 @@
       "accepted": 1196,
       "source": "https://staff.aist.go.jp/k.koide/evidence.html?id=iros2023",
       "checked": "2026-12-04",
-      "sourceLabel": "组委会通知（公开副本）"
+      "sourceLabel": "组委会通知（公开副本）",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2024,
@@ -477,14 +883,28 @@
       "source": "https://cckaixin.github.io/myWebsite/data/LF3PM_reviews.pdf#page=2",
       "checked": "2026-12-04",
       "sourceLabel": "组委会通知（公开副本）",
-      "note": "主会投稿不含 301 篇期刊转入论文。"
+      "note": "主会投稿不含 301 篇期刊转入论文。",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Previously checked source",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2025,
       "rate": 46,
       "submitted": 4306,
       "accepted": 1991,
-      "source": "https://www.iros25.org/templates/iros2025/doc/IROS2025-Digest.pdf#page=3"
+      "source": "https://www.iros25.org/templates/iros2025/doc/IROS2025-Digest.pdf#page=3",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
     },
     {
       "year": 2026,
@@ -493,7 +913,15 @@
       "accepted": null,
       "source": "https://www.ieee-ras.org/ieee-ras-events-at-iros/",
       "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。"
+      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     }
   ],
   "corl": [
@@ -506,7 +934,14 @@
       "checked": "2026-12-04",
       "note": "公告给出了录用篇数和取整的录用率，未列出确切投稿数。",
       "approximate": true,
-      "sourceLabel": "Ken Goldberg 公告（公开副本）"
+      "sourceLabel": "Ken Goldberg 公告（公开副本）",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabelEn": "Previously checked source",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2023,
@@ -516,7 +951,13 @@
       "source": "https://www.corl2023.org/papers",
       "checked": "2026-12-04",
       "note": "按大会名单的 OpenReview 论文编号去重，口头报告与海报中的同一篇只计一次。确切投稿数待核实。",
-      "sourceLabel": "大会论文名单"
+      "sourceLabel": "大会论文名单",
+      "status": "partial",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2024,
@@ -525,7 +966,13 @@
       "accepted": null,
       "source": "https://2024.corl.org/home",
       "checked": "2026-12-04",
-      "note": "官网列出 671 篇投稿。会议日程列有 265 个不同题名，正式论文集收录 264 篇，尚未核实作出录用决定时的总数。"
+      "note": "官网列出 671 篇投稿。会议日程列有 265 个不同题名，正式论文集收录 264 篇，尚未核实作出录用决定时的总数。",
+      "status": "partial",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2025,
@@ -534,14 +981,870 @@
       "accepted": null,
       "source": "https://2025.corl.org/",
       "checked": "2026-12-04",
-      "note": "组委会公布了逐篇决定，本轮未取得完整清单以核算总数。"
+      "note": "组委会公布了逐篇决定，本轮未取得完整清单以核算总数。",
+      "status": "unverified",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
     },
     {
       "year": 2026,
       "rate": null,
       "submitted": 2094,
       "accepted": 687,
-      "source": "https://www.cs.utexas.edu/news/2026/ut-computer-science-puts-austin-center-global-robotics-corl-2026"
+      "source": "https://www.cs.utexas.edu/news/2026/ut-computer-science-puts-austin-center-global-robotics-corl-2026",
+      "status": "snapshot",
+      "track": {
+        "zh": "主会论文（具体口径见来源）",
+        "en": "Main-conference papers (see source for scope)"
+      },
+      "sourceLabel": "历史核查记录",
+      "sourceLabelEn": "Previously checked source"
+    }
+  ],
+  "acl": [
+    {
+      "year": 2022,
+      "rate": 20.75,
+      "submitted": 3378,
+      "accepted": 701,
+      "source": "https://aclanthology.org/2022.acl-long.0.pdf#page=8",
+      "checked": "2026-12-05",
+      "note": "分母为 ARR 意向与提交论文的官方去重口径；不是 1,918 篇 commitment。",
+      "noteEn": "Main long and short papers only; excludes Findings and journal presentations. Uses the program chairs’ stated ARR/direct-submission denominator, not only committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2023,
+      "rate": 22.08,
+      "submitted": 4864,
+      "accepted": 1074,
+      "source": "https://aclanthology.org/2023.acl-long.0.pdf#page=10",
+      "checked": "2026-12-05",
+      "note": "含直接投稿与 ARR commitment；录用含长短论文，不含 Findings 和期刊展示。",
+      "noteEn": "Main long and short papers only; excludes Findings and journal presentations. Uses the program chairs’ stated ARR/direct-submission denominator, not only committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2024,
+      "rate": 21.3,
+      "submitted": 4407,
+      "accepted": 940,
+      "source": "https://aclanthology.org/2024.acl-long.0.pdf#page=9",
+      "checked": "2026-12-05",
+      "note": "ARR 官方分母排除早期撤稿和初审拒稿；不使用 2,931 篇 commitment 作为分母。",
+      "noteEn": "Main long and short papers only; excludes Findings and journal presentations. Uses the program chairs’ stated ARR/direct-submission denominator, not only committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2025,
+      "rate": 20.3,
+      "submitted": 8360,
+      "accepted": 1699,
+      "source": "https://aclanthology.org/2025.acl-long.0.pdf#page=8",
+      "checked": "2026-12-05",
+      "note": "按程序主席统计：ARR 两轮去重投稿；不含 Findings。总主席的 1,700 为概述口径。",
+      "noteEn": "Main long and short papers only; excludes Findings and journal presentations. Uses the program chairs’ stated ARR/direct-submission denominator, not only committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2026,
+      "rate": 18.9,
+      "submitted": 12148,
+      "accepted": 2296,
+      "source": "https://aclanthology.org/2026.acl-long.0.pdf#page=7",
+      "checked": "2026-12-05",
+      "note": "ARR 2025-10 与 2026-01 两轮去重投稿；不含 Findings。",
+      "noteEn": "Main long and short papers only; excludes Findings and journal presentations. Uses the program chairs’ stated ARR/direct-submission denominator, not only committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    }
+  ],
+  "emnlp": [
+    {
+      "year": 2022,
+      "rate": null,
+      "submitted": 4190,
+      "accepted": 829,
+      "source": "https://aclanthology.org/2022.emnlp-main.0.pdf#page=7",
+      "checked": "2026-12-05",
+      "note": "主会长短论文，不含 Findings。",
+      "noteEn": "Main long and short papers; excludes Findings.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2023,
+      "rate": 21.3,
+      "submitted": 4909,
+      "accepted": 1047,
+      "source": "https://aclanthology.org/2023.emnlp-main.0.pdf#page=7",
+      "checked": "2026-12-05",
+      "note": "含直接投稿和 ARR；不把 58 篇期刊展示计入录用。",
+      "noteEn": "Main long and short papers only, excluding Findings and journal presentations. The official denominator differs by year; 2024 excludes early withdrawals/desk rejections, while 2025 includes them.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2024,
+      "rate": 20.8,
+      "submitted": 6105,
+      "accepted": 1271,
+      "source": "https://aclanthology.org/2024.emnlp-main.0.pdf#page=8",
+      "checked": "2026-12-05",
+      "note": "分母按 ARR 官方规则剔除 70 篇早期撤稿与 220 篇初审拒稿；录用为决定时数量，出版后另有 3 篇撤回。",
+      "noteEn": "Main long and short papers only, excluding Findings and journal presentations. The official denominator differs by year; 2024 excludes early withdrawals/desk rejections, while 2025 includes them.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2025,
+      "rate": 22.16,
+      "submitted": 8174,
+      "accepted": 1811,
+      "source": "https://aclanthology.org/2025.emnlp-main.0.pdf#page=9",
+      "checked": "2026-12-05",
+      "note": "官方 ARR 分母包含 778 篇早期撤稿和 670 篇初审拒稿，与 2024 年口径不同。",
+      "noteEn": "Main long and short papers only, excluding Findings and journal presentations. The official denominator differs by year; 2024 excludes early withdrawals/desk rejections, while 2025 includes them.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://aclanthology.org/2026.emnlp-main.0.pdf",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    }
+  ],
+  "naacl": [
+    {
+      "year": 2019,
+      "rate": 24.4,
+      "submitted": 1733,
+      "accepted": 423,
+      "source": "https://aclanthology.org/N19-1000.pdf#page=7",
+      "checked": "2026-12-05",
+      "note": "分母为实际评审论文，不是初始 2,271 篇全文投稿；不含其他赛道和 TACL。",
+      "noteEn": "Denominator is reviewed papers, not the initial 2,271 full submissions; other tracks and TACL excluded.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2021,
+      "rate": 26,
+      "submitted": 1797,
+      "accepted": 477,
+      "source": "https://aclanthology.org/2021.naacl-main.0.pdf#page=6",
+      "checked": "2026-12-05",
+      "note": "长短论文合计，不含期刊展示。",
+      "noteEn": "Long and short papers combined, excluding journal presentations.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2022,
+      "rate": 21.96,
+      "submitted": null,
+      "accepted": 442,
+      "source": "https://aclanthology.org/2022.naacl-main.0.pdf#page=9",
+      "checked": "2026-12-05",
+      "note": "采用主席公布的 ARR 口径录用率；前言投稿数的加总与该百分比不一致，故不反推分母。",
+      "noteEn": "Reported ARR-based rate; the preface submission totals are inconsistent with the rate, so no denominator is inferred.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2024,
+      "rate": 23.2,
+      "submitted": 2434,
+      "accepted": 565,
+      "source": "https://aclanthology.org/2024.naacl-long.0.pdf#page=8",
+      "checked": "2026-12-05",
+      "note": "分母采用 ARR 官方规则；不含 Findings，不以 1,140 篇 commitment 为分母。",
+      "noteEn": "Official ARR denominator; excludes Findings and is not the 1,140 committed papers.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    },
+    {
+      "year": 2025,
+      "rate": 22,
+      "submitted": null,
+      "accepted": 719,
+      "source": "https://aclanthology.org/2025.naacl-long.0.pdf#page=7",
+      "checked": "2026-12-05",
+      "note": "主席估计的 ARR 主会录用率；不将 1,647 篇 commitment 当作此录用率的分母。",
+      "noteEn": "Chairs’ estimated ARR-based main-conference rate; 1,647 commitments are not its denominator.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "approximate": true
+    }
+  ],
+  "aamas": [
+    {
+      "year": 2022,
+      "rate": 27,
+      "submitted": 615,
+      "accepted": 166,
+      "source": "https://www.ifaamas.org/Proceedings/aamas2022/pdfs/welcome.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "分母为通知时仍在评审的论文；只计 full papers，不含 posters。",
+      "noteEn": "Main-track full papers only; extended abstracts and special tracks excluded. Uses the chairs’ stated rate when a matching denominator is unavailable.",
+      "status": "verified",
+      "track": {
+        "zh": "主轨 Full papers",
+        "en": "Main-track full papers"
+      }
+    },
+    {
+      "year": 2023,
+      "rate": 23.3,
+      "submitted": 1015,
+      "accepted": 237,
+      "source": "https://www.ifaamas.org/Proceedings/aamas2023/pdfs/welcome.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "分母为全部主轨投稿；只计 full papers，不含 extended abstracts。",
+      "noteEn": "Main-track full papers only; extended abstracts and special tracks excluded. Uses the chairs’ stated rate when a matching denominator is unavailable.",
+      "status": "verified",
+      "track": {
+        "zh": "主轨 Full papers",
+        "en": "Main-track full papers"
+      }
+    },
+    {
+      "year": 2024,
+      "rate": 20,
+      "submitted": 1113,
+      "accepted": 230,
+      "source": "https://www.ifaamas.org/Proceedings/aamas2024/pdfs/welcome.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "按主席列出的全部投稿数计算；公布百分比为整数概述；不含 extended abstracts。",
+      "noteEn": "Main-track full papers only; extended abstracts and special tracks excluded. Uses the chairs’ stated rate when a matching denominator is unavailable.",
+      "status": "verified",
+      "track": {
+        "zh": "主轨 Full papers",
+        "en": "Main-track full papers"
+      }
+    },
+    {
+      "year": 2025,
+      "rate": 24.5,
+      "submitted": null,
+      "accepted": 250,
+      "source": "https://www.ifaamas.org/Proceedings/aamas2025/pdfs/welcome.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "采用主席公布百分比；1,361 是摘要注册数，不能与全文录用数直接配对。",
+      "noteEn": "Main-track full papers only; extended abstracts and special tracks excluded. Uses the chairs’ stated rate when a matching denominator is unavailable.",
+      "status": "verified",
+      "track": {
+        "zh": "主轨 Full papers",
+        "en": "Main-track full papers"
+      }
+    },
+    {
+      "year": 2026,
+      "rate": 25.5,
+      "submitted": null,
+      "accepted": 338,
+      "source": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/welcome.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "采用主席公布百分比；文中 1,359 篇评审稿与百分比不完全对应，暂不配对计算。",
+      "noteEn": "Main-track full papers only; extended abstracts and special tracks excluded. Uses the chairs’ stated rate when a matching denominator is unavailable.",
+      "status": "verified",
+      "track": {
+        "zh": "主轨 Full papers",
+        "en": "Main-track full papers"
+      }
+    }
+  ],
+  "hri": [
+    {
+      "year": 2022,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://humanrobotinteraction.org/2022/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2023,
+      "rate": 25.2,
+      "submitted": 250,
+      "accepted": 63,
+      "source": "https://humanrobotinteraction.org/2023/wp-content/uploads/HRI-2023-Program-Booklet.pdf#page=5",
+      "checked": "2026-12-05",
+      "note": "",
+      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified.",
+      "status": "verified",
+      "track": {
+        "zh": "Full papers",
+        "en": "Full papers"
+      }
+    },
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://humanrobotinteraction.org/2024/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": 25,
+      "submitted": 400,
+      "accepted": 100,
+      "source": "https://humanrobotinteraction.org/2025/full-papers/",
+      "checked": "2026-12-05",
+      "note": "只计完整研究论文，不含短文、LBR、演示和 alt.HRI。",
+      "noteEn": "Full research papers only; short contributions, LBR, demonstrations and alt.HRI excluded.",
+      "status": "verified",
+      "track": {
+        "zh": "Full papers",
+        "en": "Full papers"
+      }
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://humanrobotinteraction.org/2026/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    }
+  ],
+  "siggraph": [
+    {
+      "year": 2022,
+      "rate": null,
+      "submitted": 610,
+      "accepted": 194,
+      "source": "https://www.siggraph.org/wp-content/uploads/2023/02/ACM-SIGGRAPH-Annual-Report-2021_2022.pdf#page=5",
+      "checked": "2026-12-05",
+      "note": "Technical Papers 共 133 篇 Journal 与 61 篇 Conference；合计录用率，不能解释为 TOG 单轨录用率。",
+      "noteEn": "Technical Papers: 133 journal plus 61 conference papers. Combined rate, not the TOG-only acceptance rate.",
+      "status": "verified",
+      "track": {
+        "zh": "Technical Papers · Journal + Conference",
+        "en": "Technical Papers · Journal + Conference"
+      }
+    },
+    {
+      "year": 2023,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://s2023.siggraph.org/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://s2024.siggraph.org/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://s2025.siggraph.org/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://s2026.siggraph.org/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    }
+  ],
+  "colm": [
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://colmweb.org/2024/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": 32,
+      "submitted": 1305,
+      "accepted": 418,
+      "source": "https://docs.google.com/presentation/d/1p4sHxA6eHjnKluMzvPkmryVJ9whjSyXTUI4M1zOvTVQ/htmlpresent",
+      "checked": "2026-12-05",
+      "note": "主席开场报告第 8 页。",
+      "noteEn": "Chairs’ opening presentation, slide 8.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "主席开场报告",
+      "sourceLabelEn": "Chairs’ opening remarks"
+    },
+    {
+      "year": 2026,
+      "rate": 29,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://gregdurrett.github.io/colm2026-blog/ai-papers.html",
+      "checked": "2026-12-05",
+      "note": "程序主席公布的初步总体录用率，非最终决定；未据此反推投稿数。",
+      "noteEn": "Preliminary overall rate published by the program chairs, not final decisions; no submission count inferred.",
+      "status": "preliminary",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "approximate": true,
+      "preliminary": true
+    }
+  ],
+  "mlsys": [
+    {
+      "year": 2022,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://mlsys.org/Conferences/2022",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2023,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://mlsys.org/Conferences/2023",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://mlsys.org/Conferences/2024",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://mlsys.org/Conferences/2025",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": 504,
+      "accepted": 135,
+      "source": "https://mlsys26.hotcrp.com/",
+      "checked": "2026-12-05",
+      "note": "官方投稿系统公开统计。",
+      "noteEn": "Public statistics on the official submission system.",
+      "status": "verified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      }
+    }
+  ],
+  "sigir": [
+    {
+      "year": 2022,
+      "rate": 20,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://sigir.org/wp-content/uploads/2023/01/p02.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "学会年会报告的整数概述；仅 full research papers。",
+      "noteEn": "Rounded rate in the society business meeting report; full research papers only.",
+      "status": "verified",
+      "track": {
+        "zh": "Full research papers",
+        "en": "Full research papers"
+      },
+      "approximate": true
+    },
+    {
+      "year": 2023,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://sigir.org/sigir2023/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://sigir.org/sigir2024/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://sigir.org/sigir2025/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": 1271,
+      "accepted": 234,
+      "source": "https://doi.org/10.1145/3805712.3808538",
+      "checked": "2026-12-05",
+      "note": "ACM Digital Library 公布的届次录用统计；不以出版后的论文数替换录用决定数。",
+      "noteEn": "Edition-level acceptance statistics published by ACM Digital Library, not the post-withdrawal proceedings count.",
+      "status": "verified",
+      "track": {
+        "zh": "Full research papers",
+        "en": "Full research papers"
+      }
+    }
+  ],
+  "rlc": [
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://rl-conference.cc/2024/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": 39,
+      "submitted": 295,
+      "accepted": 115,
+      "source": "https://aip.riken.jp/news/rlc2025/?lang=en",
+      "checked": "2026-12-05",
+      "note": "RIKEN AIP 的论文录用报道；尚未与组委会原始统计交叉核对。",
+      "noteEn": "RIKEN AIP’s report of its accepted papers; not yet cross-checked against organizer statistics.",
+      "status": "reported",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "RIKEN AIP 报道",
+      "sourceLabelEn": "RIKEN AIP report"
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://rl-conference.cc/2026/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    }
+  ],
+  "3dv": [
+    {
+      "year": 2021,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://3dvconf.github.io/2021/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2022,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://3dvconf.github.io/2022/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2024,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://3dvconf.github.io/2024/",
+      "checked": "2026-12-05",
+      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
+      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2025,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://3dvconf.github.io/2025/",
+      "checked": "2026-12-05",
+      "note": "官网链接的 Google Drive 会议手册访问失败；不能据此判断大会未公布统计。",
+      "noteEn": "The Google Drive program booklet linked by the official site could not be retrieved; this does not mean the organizers have not published statistics.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
+    },
+    {
+      "year": 2026,
+      "rate": null,
+      "submitted": null,
+      "accepted": null,
+      "source": "https://3dvconf.github.io/2026/",
+      "checked": "2026-12-05",
+      "note": "官网链接的 Google Drive 会议手册访问失败；不能据此判断大会未公布统计。",
+      "noteEn": "The Google Drive program booklet linked by the official site could not be retrieved; this does not mean the organizers have not published statistics.",
+      "status": "unverified",
+      "track": {
+        "zh": "主会研究论文",
+        "en": "Main-conference research papers"
+      },
+      "sourceLabel": "核查入口",
+      "sourceLabelEn": "Research entry point"
     }
   ]
 }

@@ -21,7 +21,7 @@ Each series now carries:
 
 `data/taxonomy.json` has its own `schemaVersion: 1`, bilingual labels, scope definitions, permitted domain/subfield combinations and search aliases. These are editorial relevance groupings, not academic rankings or a promise that every current track accepts every topic. The source registry's existing `domains` remains an HTTP source allowlist, distinct from `researchDomains`.
 
-Filtering is an intersection of domain, subfield and keyword query; conferences spanning domains are stored once. URL parameters are `domain`, `category`, `q`, `lang`; `hide=0` expands closed entries. Old `group` links map to the corresponding subfield. The hero follows the active filters and includes only verified open first submissions. There is no personal follow state.
+Filtering is an intersection of domain, subfield and keyword query; conferences spanning domains are stored once. URL parameters are `domain`, `category`, `q`, `lang`; closed entries are visible by default; `hide=1` collapses them (`hide=0` remains a compatible explicit show value). Old `group` links map to the corresponding subfield. The hero follows the active filters and includes only verified open first submissions. There is no personal follow state.
 
 ## ARR and rolling journal processes
 
@@ -33,6 +33,14 @@ These optional fields preserve the original schema-2 core. Existing PaperPilot r
 
 ## Other feeds and migration limits
 
-`data/research.json` remains the schema-2 title-index manifest for CoRL/CVPR, with coverage, paperCount and shards. No new conference paper index was inferred from adding schedule entries. Full legacy online history and new-conference acceptance statistics remain unimported.
+`data/research.json` remains the schema-2 title-index manifest for CoRL/CVPR, with coverage, paperCount and shards. No new conference paper index was inferred from adding schedule entries. Full legacy online schedule history remains unimported. Acceptance statistics are maintained independently below.
 
 Before importing into a populated PaperPilot account, explicitly reconcile source identity and revision ownership; two independently maintained revision numbers do not establish which source is newer. Existing series, editions and confirmed dates must remain protected.
+
+## Acceptance feed
+
+`data/acceptance.json` retains the object-of-arrays shape (`seriesId -> edition rows`) and the legacy `year`, `submitted`, `accepted`, `rate`, `source` fields. Added fields: bilingual `track`, `note`/`noteEn`, `checked`, `sourceLabel`/`sourceLabelEn`, `status`, `approximate`, and `preliminary`. Missing values remain null, never zero. Rates are percentages (0–100). Matching integer counts take precedence for display, rounded to one decimal; a different published `rate` is shown alongside, and conflicts are labeled. Consumers must retain these scope and status annotations, not import every percentage as a final official figure.
+
+Status values: `verified` (source checked in this audit), `snapshot` (previous public-source record retained), `reported` (attributed institution report, organizer cross-check pending), `preliminary` (not a final decision), `conflicting` (source figures disagree), `partial` (some counts only), `unverified` (no rate verified). `checked` records an attempt, not proof of verification. A link on an unverified row is a research entry point.
+
+`data/acceptance-coverage.json` records the audit date and the actual edition years for each series. Never synthesize five consecutive years: ICCV/ECCV are biennial, NAACL and 3DV have gaps, and COLM/RLC have only three editions through 2026. The site renders at most five rows per series. Build-time validation prevents missing conferences, duplicate editions, invalid counts and mislabeled preliminary results. See [audit coverage](ACCEPTANCE-AUDIT.md).
