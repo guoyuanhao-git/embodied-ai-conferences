@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "updatedAt": "2026-12-05T06:15:15.872123+00:00",
+  "lastRunAt": "2026-12-05T06:15:15.872123+00:00",
+  "series": [
+    {
+      "id": "cvpr",
+      "name": "CVPR",
+      "rank": "A",
+      "topics": "视觉基础模型 · 空间感知",
+      "group": "视觉与多模态",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": "2026-11-10",
+          "paperDay": "2026-11-16",
+          "sourceProofs": [
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "edition",
+              "quote": "CVPR 2027 Call for Papers"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "abstract",
+              "quote": "Paper Enrollment Deadline* Nov 10, 2026"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "paper",
+              "quote": "Submission Deadline* Nov 16, 2026"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "Paper Enrollment Deadline* Nov 10, 2026"
+            }
+          ],
+          "evidence": "2026-12-05 读取官方 CFP，注册与全文日期已核实；页面未明确截止钟点，因此保留日期精度。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "icml",
+      "name": "ICML",
+      "rank": "A",
+      "topics": "强化学习 · 世界模型",
+      "group": "学习与决策",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://icml.cc/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "neurips",
+      "name": "NeurIPS",
+      "rank": "A",
+      "topics": "基础模型 · 决策与学习",
+      "group": "学习与决策",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://neurips.cc/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "iclr",
+      "name": "ICLR",
+      "rank": "A",
+      "topics": "表示学习 · 生成模型",
+      "group": "学习与决策",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://iclr.cc/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "aaai",
+      "name": "AAAI",
+      "rank": "A",
+      "topics": "智能体 · 推理与规划",
+      "group": "学习与决策",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://aaai.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "iccv",
+      "name": "ICCV",
+      "rank": "A",
+      "topics": "三维理解 · 视觉语言模型",
+      "group": "视觉与多模态",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://iccv.thecvf.com/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "mm",
+      "name": "ACM MM",
+      "rank": "A",
+      "topics": "多模态模型 · 具身媒体",
+      "group": "视觉与多模态",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://www.acmmm.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "rss",
+      "name": "RSS",
+      "rank": "N",
+      "topics": "机器人学习 · 操作与控制",
+      "group": "机器人",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://roboticsconference.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ijcai",
+      "name": "IJCAI",
+      "rank": "B",
+      "topics": "推理与规划 · 智能体",
+      "group": "学习与决策",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://2027.ijcai.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "corl",
+      "name": "CoRL",
+      "rank": "N",
+      "topics": "机器人学习 · 模仿学习",
+      "group": "机器人",
+      "editions": [
+        {
+          "year": 2026,
+          "source": "https://www.corl.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "icra",
+      "name": "ICRA",
+      "rank": "B",
+      "topics": "机器人操作 · 控制与导航",
+      "group": "机器人",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://2027.ieee-icra.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "iros",
+      "name": "IROS",
+      "rank": "C",
+      "topics": "机器人系统 · 感知与导航",
+      "group": "机器人",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://www.ieee-ras.org/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "eccv",
+      "name": "ECCV",
+      "rank": "B",
+      "topics": "具身视觉 · 三维场景理解",
+      "group": "视觉与多模态",
+      "editions": [
+        {
+          "year": 2026,
+          "source": "https://eccv.ecva.net/",
+          "announcement": "unverified",
+          "verification": "notlisted",
+          "checked": null,
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [],
+          "evidence": "初始入口清单；本阶段未核查投稿日期，不代表官网尚未公布。",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "2026-12-05T06:15:15.872123+00:00",
+      "kind": "reviewed-check",
+      "summary": "Reviewed official evidence applied",
+      "checks": [
+        {
+          "id": "cvpr",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "2026-12-05 读取官方 CFP，注册与全文日期已核实；页面未明确截止钟点，因此保留日期精度。"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "kind": "mixed",
+    "liveCatalogImported": false,
+    "historyComplete": false,
+    "description": "Verified editions and explicitly unverified registry entries; historical import incomplete"
+  }
+}

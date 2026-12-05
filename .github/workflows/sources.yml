@@ -1,0 +1,34 @@
+name: Collect official sources for review
+on:
+  schedule:
+    - cron: '17 2 * * 0'
+  workflow_dispatch:
+    inputs:
+      series:
+        description: 'Conference ID; blank checks all'
+        type: string
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: official-source-check
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.SOURCE_CHECK_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fetch official sources without modifying published data
+        env:
+          SERIES: ${{ inputs.series }}
+        run: python3 -m pipeline.check --series "$SERIES"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-review
+          path: work/check.json
+          retention-days: 30

@@ -1,5 +1,61 @@
 # 具身智能会议日程 · Embodied AI Conferences
 
-独立会议日程开发项目，供 iPPLab 协作审阅。GitHub Pages 尚未启用；发布前需负责人确认。
+独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 尚未启用，发布前由项目负责人确认。
 
-首版实现正在整理，包括会议总览、届次详情、官方来源证据、CoRL/CVPR 论文检索和供 PaperPilot 读取的 JSON。
+## 本地运行
+
+需要 Python 3.11+、Node.js 20+，运行页面无需安装第三方依赖。
+
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1
+```
+
+打开 `http://127.0.0.1:4173/`。会议详情为 `conference.html?id=corl`，论文检索为 `research.html`。支持 `lang=zh/en`，会议筛选与论文筛选状态保存在 URL，重点关注和主题仅存当前浏览器。
+
+## 已实现
+
+- 13 个会议系列：首页筛选、唯一关注、按首次投稿截止排序、时区转换、未知日期与日期精度提示。
+- 独立详情页：届次选择、官方证据、投稿阶段、近五届主会录用统计。
+- CoRL / CVPR 近届题名索引：会议、年份、方向、关键词组合检索和分页；来源、标签方法与覆盖边界明确标示。
+- 中英文界面、明暗主题、手机布局、键盘焦点、可分享 URL。
+- schemaVersion=2 JSON 供 PaperPilot 读取；目录分类、统计、论文索引各自独立。
+- 官方域名受限采集、PaperPilot 原文证据校验、修订冲突检测、旧日期保护、静态构建和 CI。
+
+## 数据边界
+
+`data/catalog.json` 中尚无依据的条目仍为初始清单，不能解释为官网未公布。已核查条目有 checked 和 sourceProofs。旧站线上完整历史尚未迁入，源码 seed 仅保存在 `docs/legacy-seed.reference.json` 作为参考，不进入站点构建。
+
+分类与录用统计沿用 PaperPilot 已保存的公开来源快照，标出版本及来源，未在本阶段重新核查全部历史原文。分类不参与截止排序。题名索引的方向标签来自关键词规则；作者和摘要补全、完整性审核及近三届扩展尚待后续完成，不据此宣称方向热度。
+
+## 验证与构建
+
+```sh
+npm test
+npm run check
+python3 -m unittest discover -s tests -p 'test_*.py'
+npm run build
+```
+
+`dist/` 只包含可公开的页面、assets 和 data，不包含采集证据工作区、旧 seed、文档、测试或配置凭据。
+
+## 数据维护
+
+```sh
+python3 -m pipeline.check --series cvpr
+python3 -m pipeline.research
+python3 -m pipeline.apply work/reviewed.json
+```
+
+采集只输出 `work/check.json`，不会将“抓取成功”标为“日期已核实”。`pipeline.apply` 校验审阅后的候选，输出 `work/catalog.candidate.json`；核对差异后才替换公开目录。成功日期的证据与失败尝试独立保存，失败不会清空旧日期。`pipeline.research` 只更新两个指定官方 2025 目录，失败保留旧索引。
+
+`.github/workflows/check.yml` 执行验证并上传预览构建产物。`sources.yml` 支持手动采集；定时采集默认关闭，仓库变量 SOURCE_CHECK_ENABLED=true 后每周日启用。不会自动调用模型。启用模型需要独立授权，不能借用 PaperPilot 账户配置。
+
+## 发布与迁移
+
+`docs/pages-workflow.yml.example` 是未启用的发布工作流。确认后再移入 `.github/workflows/` 并设置 Pages 来源为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
+
+## 来源与贡献
+
+会议选择/排序规则、schema v2 校验、证据校验和历史统计来自用户自有 PaperPilot 模块。此次未修改 PaperPilot 或旧 embodied-deadlines 仓库，也未读取账户数据库。提交修正时请附官方链接和具体届次；不要提交个人数据、论文全文、密钥或模型登录配置。
+
+可选浏览器回归：安装开发依赖 `npm install`，启动本地服务器后执行 `mkdir -p work && npm run test:browser`。测试使用已安装的 Chrome 独立临时会话，不复用用户登录状态。页面语言仅切换界面与状态说明；会议名、论文题名和原文证据保留原文。

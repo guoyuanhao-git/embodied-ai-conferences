@@ -1,0 +1,155 @@
+{
+  "provenance": "PaperPilot 已核对目录快照，本阶段未重新核查原 PDF",
+  "directories": {
+    "ccf": {
+      "label": "CCF",
+      "name": "中国计算机学会推荐国际学术会议和期刊目录",
+      "version": "2026 · 第七版",
+      "checked": "2026-10-30",
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+      "document": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+      "documentLabel": "目录 PDF（公开副本）"
+    },
+    "th": {
+      "label": "TH",
+      "name": "清华大学计算机学科群推荐学术会议和期刊列表（TH-CPL）",
+      "version": "2019-08-13",
+      "checked": "2026-10-30",
+      "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+      "document": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+      "documentLabel": "清华目录 PDF"
+    }
+  },
+  "entries": {
+    "cvpr": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "iccv": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "icml": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "neurips": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "aaai": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "iclr": {
+      "ccf": {
+        "grade": "A",
+        "page": 57
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "eccv": {
+      "ccf": {
+        "grade": "B",
+        "page": 58
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "icra": {
+      "ccf": {
+        "grade": "B",
+        "page": 58
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "rss": {
+      "ccf": {
+        "grade": "N",
+        "page": null
+      },
+      "th": {
+        "grade": "A",
+        "page": 11
+      }
+    },
+    "ijcai": {
+      "ccf": {
+        "grade": "B",
+        "page": 58
+      },
+      "th": {
+        "grade": "B",
+        "page": 12
+      }
+    },
+    "iros": {
+      "ccf": {
+        "grade": "C",
+        "page": 59
+      },
+      "th": {
+        "grade": "B",
+        "page": 12
+      }
+    },
+    "mm": {
+      "ccf": {
+        "grade": "A",
+        "page": 47
+      },
+      "th": {
+        "grade": "A",
+        "page": 14
+      }
+    },
+    "corl": {
+      "ccf": {
+        "grade": "N",
+        "page": null
+      },
+      "th": {
+        "grade": "N",
+        "page": null
+      }
+    }
+  }
+}

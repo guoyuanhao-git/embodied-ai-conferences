@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "checked": "2026-12-05",
+  "coverage": [
+    {
+      "conference": "corl",
+      "year": 2025,
+      "status": "official-index-parsed",
+      "count": 263,
+      "source": "https://2025.corl.org/program/main-conference",
+      "complete": false,
+      "note": "Parsed entries; completeness requires comparison with official totals"
+    },
+    {
+      "conference": "cvpr",
+      "year": 2025,
+      "count": 2871,
+      "status": "official-index-parsed",
+      "source": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "complete": false
+    }
+  ],
+  "years": [
+    2025
+  ],
+  "note": "官方主会目录题名索引；完整性尚未逐项核对。方向标签为关键词检索标签，不代表研究趋势。",
+  "shards": [
+    "papers/index-000.json",
+    "papers/index-001.json",
+    "papers/index-002.json",
+    "papers/index-003.json",
+    "papers/index-004.json",
+    "papers/index-005.json",
+    "papers/index-006.json",
+    "papers/index-007.json",
+    "papers/index-008.json",
+    "papers/index-009.json",
+    "papers/index-010.json",
+    "papers/index-011.json",
+    "papers/index-012.json",
+    "papers/index-013.json",
+    "papers/index-014.json",
+    "papers/index-015.json",
+    "papers/index-016.json",
+    "papers/index-017.json",
+    "papers/index-018.json",
+    "papers/index-019.json",
+    "papers/index-020.json",
+    "papers/index-021.json",
+    "papers/index-022.json",
+    "papers/index-023.json",
+    "papers/index-024.json",
+    "papers/index-025.json",
+    "papers/index-026.json",
+    "papers/index-027.json",
+    "papers/index-028.json",
+    "papers/index-029.json",
+    "papers/index-030.json",
+    "papers/index-031.json",
+    "papers/index-032.json",
+    "papers/index-033.json",
+    "papers/index-034.json",
+    "papers/index-035.json",
+    "papers/index-036.json",
+    "papers/index-037.json",
+    "papers/index-038.json",
+    "papers/index-039.json"
+  ],
+  "paperCount": 3134
+}
