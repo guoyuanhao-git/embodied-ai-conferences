@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-05T13:24:47.620762+00:00",
+  "lastAttemptAt": "2026-12-05T21:53:36.787896+00:00",
   "lastSuccessfulCheckAt": "2026-12-05T13:24:47.620762+00:00",
-  "outcome": "reconfirmed",
-  "confirmedEditions": 1,
+  "outcome": "failed",
+  "confirmedEditions": 0,
   "recentRuns": [
+    {
+      "at": "2026-12-05T21:53:36.787896+00:00",
+      "mode": "near",
+      "confirmedEditions": 0,
+      "calls": 0
+    },
     {
       "at": "2026-12-05T13:24:47.620762+00:00",
       "mode": "daily",
@@ -36,12 +42,9 @@
       "calls": 2
     }
   ],
-  "lastMode": "daily",
-  "checkedSeries": [
-    "cvpr",
-    "corl"
-  ],
-  "pendingReviewCount": 1,
+  "lastMode": "near",
+  "checkedSeries": [],
+  "pendingReviewCount": 0,
   "usage": {
     "calls": 0,
     "inputTokens": 0,
@@ -64,13 +67,13 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47524844522",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47573712701",
   "deferredMonthlySeries": [],
   "coverage": {
-    "requested": 2,
-    "processed": 2,
-    "reconfirmed": 1,
-    "reviewRequired": 1,
+    "requested": 0,
+    "processed": 0,
+    "reconfirmed": 0,
+    "reviewRequired": 0,
     "budgetDeferred": 0,
     "failed": 0,
     "allAttempted": true,
