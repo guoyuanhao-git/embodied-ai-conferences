@@ -1,0 +1,25 @@
+"""Select scheduled work and a short-lived, exactly two-round trial."""
+import json,os,re
+from datetime import datetime,timezone
+from pathlib import Path
+from .automation import choose_mode
+
+def plan(event,schedule,mode,series,trial,now):
+    if event=='push':
+        expires=datetime.fromisoformat(trial['expiresAt'])
+        if now>=expires:return {'enabled':'false','mode':'disabled','series':''}
+        mode='trial';series='corl,cvpr'
+    elif event=='schedule':mode=choose_mode(schedule);series=''
+    else:mode=mode or 'daily'
+    if mode not in ['daily','near','weekly','monthly','trial']:raise ValueError('Invalid mode')
+    if mode=='trial':series='corl,cvpr'
+    if series and not re.fullmatch(r'[a-z0-9,-]+',series):raise ValueError('Invalid series selector')
+    return {'enabled':'true','mode':mode,'series':series}
+
+def main():
+    trial=json.loads(Path('config/automation-trial.json').read_text())
+    result=plan(os.getenv('EVENT'),os.getenv('SCHEDULE'),os.getenv('INPUT_MODE'),os.getenv('INPUT_SERIES',''),trial,datetime.now(timezone.utc))
+    with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+        for k,v in result.items():out.write(f'{k}={v}\n')
+    print(json.dumps(result))
+if __name__=='__main__':main()

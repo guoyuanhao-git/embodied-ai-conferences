@@ -9,3 +9,56 @@ The collector emits page IDs, HTTPS URLs, normalized text and hashes, plus indep
 Edition entries use the schema v2 fields and `proofs: [{"field":"edition|rules|abstract|paper|timezone","source":"1","quote":"literal source excerpt"}]`. Rules and both dates require corresponding evidence; precision cannot exceed the source. `pipeline.apply` uses the shared evidence rules before merging. Its output is a review candidate, not an automatic publication. Keep candidate evidence with the change review, and never invent text to make validation pass.
 
 Classification changes require separately checking the cited directory and page. Do not accept new grades from date collectors. Index refreshes must preserve prior papers after fetch errors. Pages only serves public files; source evidence review artifacts expire after 30 days, so long-term approved evidence belongs in edition sourceProofs and Git history.
+
+
+## DeepSeek-backed scheduled checks
+
+`update.yml` reads `DEEPSEEK_API_KEY` only from GitHub Actions Secrets. Optional Actions
+variables `DEEPSEEK_BASE_URL` and `DEEPSEEK_MODEL` default to the official HTTPS endpoint
+and `deepseek-flash`. No model credential is shipped to Pages or stored in artifacts.
+The client keeps TLS verification enabled, rejects redirects, caps calls and tokens,
+and never prints provider response bodies on errors. No unbounded retries occur.
+
+Schedules (UTC; Beijing time in parentheses):
+- Daily date checks at 02:17 (10:17).
+- Extra checks for conferences within seven days of a deadline at 08:17, 14:17, 20:17
+  (16:17, 22:17, 04:17). Combined with the daily check this is every six hours.
+- Official new-edition link discovery and accepted-index change checks every Sunday
+  at 03:37 (11:37). Only allowlisted official links are suggested; new domains require review.
+- Acceptance statistics checked on the first day of each month at 04:47 (12:47),
+  with theme-index checks included. Newly announced statistics can also be checked
+  manually using the monthly workflow mode for one conference.
+
+Initial publication policy: source- and schema-validated facts identical to previously
+verified dates can refresh their audit timestamps. New editions, changed dates, changed
+submission rules, acceptance counts and research themes are review candidates, retained
+as Actions artifacts for 30 days. Review artifacts must be inspected and approved changes
+committed before they become public facts. No CCF/TH classifications are model-writable.
+Do not describe automatic checks as human verification. Original curator notes and last
+manual-check date remain available. Fetch/model failures retain published facts.
+
+`data/automation-status.json` exposes selected-run coverage, actual model usage and the
+Actions run URL. `lastAttemptAt` is not the last successful check. Catalogue revision
+changes only when a proven edition is reconfirmed. Monthly/weekly candidates are not
+claimed as published updates. PDFs and unsupported indexes remain for manual review.
+
+The extractor sees bounded page text and must provide literal quotations. This is a
+conservative validation gate, not proof that a model cannot misinterpret a webpage.
+Cached successful extractions are reused for unchanged pages; failed extraction is retried
+on later runs. Per-run limits are 12 calls and a conservative 240,000-token reservation;
+the connectivity probe has its own 2,000-token cap. These are execution limits, not a
+monthly currency budget. Search/tool charges are not enabled by this implementation.
+
+### Five-minute trial
+
+A push changing `config/automation-trial.json` starts a trial only before its expiry.
+It checks CoRL and CVPR twice, waiting 300 seconds after the first check. Round two forces
+fresh inference; it cannot masquerade as a cached model call. There is no permanent
+five-minute cron. A manual `trial` run has the same two-round bound. Normal schedules
+continue thereafter. Missing/invalid credentials fail the connectivity step before
+published data is modified. Trial evidence is saved as round-1.json / round-2.json.
+
+Actions commits use `GITHUB_TOKEN`, whose pushes do not start another push workflow.
+Therefore this workflow explicitly builds/deploys the committed revision in a dependent
+publish job. Normal human code pushes still use pages.yml. Both share the Pages deployment
+concurrency group; failed pushes never deploy uncommitted candidate data.
