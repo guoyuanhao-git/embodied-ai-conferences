@@ -284,8 +284,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://roboticsconference.org/2026/",
-      "checked": "2026-12-04",
-      "note": "尚未核实与录用论文同口径的投稿总数。",
+      "checked": "2026-12-05",
+      "note": "已检查官网、论文目录及外部统计线索；可见论文数不能证明全部投稿分母，未取得组委会总体录用率。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -293,7 +293,7 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Official site, proceedings and external leads checked. Visible paper counts do not establish a submission denominator; no organizer-wide rate obtained."
     }
   ],
   "iccv": [
@@ -443,36 +443,37 @@
   "icml": [
     {
       "year": 2022,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://icml.cc/Conferences/2022",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
-      "status": "unverified",
+      "rate": 21.94,
+      "submitted": 5630,
+      "accepted": 1235,
+      "source": "https://se-office.ruc.edu.cn/kyjz/8a63c22b6465481a93a5fcf026ab94f1.htm",
+      "checked": "2026-12-05",
+      "note": "人大 2022-05-20 报道列出 1,117 篇 short oral 与 118 篇 long oral，共 1,235 篇；不是会后论文集篇数。组委会原始统计尚待交叉核查。",
+      "status": "reported",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "主会研究论文（录用通知时点）",
+        "en": "Main research papers (decision-time report)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "sourceLabel": "中国人民大学科研报道",
+      "sourceLabelEn": "Renmin University research news",
+      "noteEn": "The university report dated 2022-05-20 lists 1,117 short orals and 118 long orals (1,235 decisions), not the later proceedings count. Organizer cross-check pending."
     },
     {
       "year": 2023,
-      "rate": null,
+      "rate": 27.9,
       "submitted": 6538,
-      "accepted": null,
-      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593569/",
-      "checked": "2026-12-04",
-      "sourceLabel": "会议评审研究原文",
-      "note": "投稿数来自该届评审研究，录用数尚待核实。",
-      "status": "partial",
+      "accepted": 1827,
+      "source": "https://ir.lib.nycu.edu.tw/bitstream/11536/162397/1/infoman-202312-21.pdf",
+      "checked": "2026-12-05",
+      "sourceLabel": "阳明交通大学参会报道",
+      "note": "大学出版的参会报道明确列出 6,538 篇投稿、1,827 篇录用；保留机构报道状态，未升级为主席原始统计。",
+      "status": "reported",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "主会研究论文",
+        "en": "Main research papers"
       },
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "The university conference report explicitly gives 6,538 submissions and 1,827 acceptances. Retained as an institutional report, not organizer-verified statistics.",
+      "sourceLabelEn": "NYCU conference participation report"
     },
     {
       "year": 2024,
@@ -616,51 +617,53 @@
     {
       "year": 2023,
       "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://aaai-23.aaai.org/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
-      "status": "unverified",
+      "submitted": 8777,
+      "accepted": 1721,
+      "source": "https://www.cs.ox.ac.uk/news/2125-full.html",
+      "checked": "2026-12-05",
+      "note": "牛津计算机系 2023-02-10 对本系获奖论文的报道列出这组总数；未取得相同口径的主席原始报告。",
+      "status": "reported",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "主会研究论文（机构报道）",
+        "en": "Main research papers (institution report)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "sourceLabel": "牛津大学计算机系获奖报道",
+      "sourceLabelEn": "Oxford Computer Science award report",
+      "noteEn": "Oxford Computer Science reports these totals in its 2023-02-10 award announcement. The matching organizer report was not obtained."
     },
     {
       "year": 2024,
       "rate": null,
-      "submitted": null,
-      "accepted": 2332,
-      "source": "https://aaai.org/wp-content/uploads/2024/02/AAAI-24_Main_2024-02-01.pdf",
-      "checked": "2026-12-04",
-      "note": "按组委会主轨录用名单中的唯一论文编号统计，共 2,332 篇。",
-      "status": "partial",
+      "submitted": 9862,
+      "accepted": 2342,
+      "source": "https://sail.uark.edu/wen-got-a-paper-accepted-at-aaai-2024/",
+      "checked": "2026-12-05",
+      "note": "报道区分 12,100 篇初始投稿、9,862 篇进入评审、2,342 篇录用；本率分母为送审数。替换先前按公布名单数出的 2,332 篇，避免将不同时点的篇数混算。",
+      "status": "reported",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "主技术赛道：进入评审稿件",
+        "en": "Main Technical Track: reviewed submissions"
       },
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "The report distinguishes 12,100 initial submissions, 9,862 reviewed and 2,342 accepted. The denominator is reviewed papers. Replaces the earlier 2,332 list-count figure to avoid mixing decision-time and list counts.",
+      "sourceLabel": "阿肯色大学 SAIL 实验室报道",
+      "sourceLabelEn": "University of Arkansas SAIL Lab report"
     },
     {
       "year": 2025,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://aaai.org/conference/aaai/aaai-25/review-process/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
-      "status": "unverified",
+      "rate": 23.4,
+      "submitted": 12957,
+      "accepted": 3032,
+      "source": "https://ss.tiangong.edu.cn/2025/0328/c7569a102898/page.htm",
+      "checked": "2026-12-05",
+      "note": "学院 2025-03-20 参会成果报道列出 12,957 篇投稿与 3,032 篇录用；初审拒稿是否计入分母未在该报道说明，仍待与组委会资料交叉核查。",
+      "status": "reported",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "主会研究论文（机构报道）",
+        "en": "Main research papers (institution report)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "sourceLabel": "天津工业大学软件学院报道",
+      "sourceLabelEn": "Tiangong University School of Software report",
+      "noteEn": "The school report dated 2025-03-20 gives 12,957 submissions and 3,032 acceptances. Treatment of desk rejections is not specified; organizer cross-check pending."
     },
     {
       "year": 2026,
@@ -699,8 +702,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://ijcai.org/proceedings/2023/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "checked": "2026-12-05",
+      "note": "已查官方论文目录和 2025 开场报告入口；SlidesLive 原始幻灯片不可读，外部资料的主轨/全部赛道篇数不同，暂不采用。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -708,7 +711,7 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Official proceedings and the 2025 opening-report entry checked. SlidesLive slides were inaccessible; external main/all-track totals differ and are not adopted."
     },
     {
       "year": 2024,
@@ -750,8 +753,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://ijcai.org/proceedings/2026/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "checked": "2026-12-05",
+      "note": "官方新闻公布 858 / 6,342 为主轨、专题、期刊、综述及演示多轨合计；主轨单独分母和录用数仍待核实，不以合计代替。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -759,7 +762,7 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Official press gives 858 / 6,342 across main, special, journal, survey and demo tracks. Main-track totals remain unverified; combined statistics do not replace them."
     }
   ],
   "icra": [
@@ -769,16 +772,16 @@
       "submitted": null,
       "accepted": null,
       "source": "https://staff.aist.go.jp/k.koide/evidence.html?id=icra2022",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "sourceLabel": "组委会通知（公开副本）",
-      "note": "公开通知的录用数含期刊论文，无法与常规投稿数配对。",
+      "note": "已重查公开通知存档入口，但本次访问超时；现有线索混有常规、RA-L 与期刊展示，未取得可确认的配对原文。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
         "en": "Main-conference papers (see source for scope)"
       },
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Public notice archive retried but timed out. Leads mix regular, RA-L and journal presentations; matching original counts were not obtained."
     },
     {
       "year": 2023,
@@ -832,8 +835,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://2026.ieee-icra.org/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "checked": "2026-12-05",
+      "note": "已查官网和公开通知线索；第三方列出 4,947 / 1,882，但本次未能读取所指组委会通知原文，不提升为已核实。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -841,24 +844,26 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Official site and public-notice leads checked. A third party lists 4,947 / 1,882, but the original notice could not be read; not promoted to verified."
     }
   ],
   "iros": [
     {
       "year": 2022,
-      "rate": null,
-      "submitted": 2288,
-      "accepted": null,
-      "source": "https://iros2022.org/",
-      "checked": "2026-12-04",
-      "note": "大会将常规论文和 RA-L 合并公布录用数，未能拆分。",
-      "status": "partial",
+      "rate": 47.9,
+      "submitted": 3579,
+      "accepted": 1716,
+      "source": "https://iros2022.org/cms/wp-content/uploads/2022/10/IROS2022_ConferenceDigest_Web.pdf",
+      "checked": "2026-12-05",
+      "note": "主席致辞列出 2,288 篇常规投稿与 1,291 篇 RA-L 选项投稿，共 3,579 篇，录用 1,716 篇。不含另行转入的期刊展示，不能解释为常规论文单独录用率。",
+      "status": "verified",
       "track": {
-        "zh": "主会论文（具体口径见来源）",
-        "en": "Main-conference papers (see source for scope)"
+        "zh": "常规论文 + RA-L 会议选项（合计）",
+        "en": "Regular papers + RA-L with IROS option (combined)"
       },
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Chairs report 2,288 regular and 1,291 RA-L-with-IROS submissions, totaling 3,579, with 1,716 acceptances. Additional journal presentations are excluded. This is not the regular-paper-only rate.",
+      "sourceLabel": "官方会议手册 · 主席致辞",
+      "sourceLabelEn": "Official conference digest: chairs’ message"
     },
     {
       "year": 2023,
@@ -912,8 +917,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://www.ieee-ras.org/ieee-ras-events-at-iros/",
-      "checked": "2026-12-04",
-      "note": "本轮核查尚未取得可确认的主会总体统计。",
+      "checked": "2026-12-05",
+      "note": "已查 IEEE RAS 入口及公开通知线索；第三方列出 4,348 / 1,585，组委会通知原文未取得，继续待核。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -921,7 +926,7 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "IEEE RAS entry and public-notice leads checked. Third-party 4,348 / 1,585 totals lack an accessible original organizer notice; retained as unverified."
     }
   ],
   "corl": [
@@ -949,15 +954,15 @@
       "submitted": null,
       "accepted": 199,
       "source": "https://www.corl2023.org/papers",
-      "checked": "2026-12-04",
-      "note": "按大会名单的 OpenReview 论文编号去重，口头报告与海报中的同一篇只计一次。确切投稿数待核实。",
+      "checked": "2026-12-05",
+      "note": "已核对 199 篇不同录用论文；检索到 498 篇投稿的第三方线索，但未取得同口径主席统计，不反推录用率。",
       "sourceLabel": "大会论文名单",
       "status": "partial",
       "track": {
         "zh": "主会论文（具体口径见来源）",
         "en": "Main-conference papers (see source for scope)"
       },
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "199 distinct accepted papers were checked. A third-party lead gives 498 submissions, but matching chair statistics were not obtained."
     },
     {
       "year": 2024,
@@ -965,14 +970,14 @@
       "submitted": 671,
       "accepted": null,
       "source": "https://2024.corl.org/home",
-      "checked": "2026-12-04",
-      "note": "官网列出 671 篇投稿。会议日程列有 265 个不同题名，正式论文集收录 264 篇，尚未核实作出录用决定时的总数。",
+      "checked": "2026-12-05",
+      "note": "官网早期给出 671 篇投稿；第三方引用 2025 开场幻灯片给出 693 / 264，但视频无法读取。不同阶段统计未核对，不拼接。",
       "status": "partial",
       "track": {
         "zh": "主会论文（具体口径见来源）",
         "en": "Main-conference papers (see source for scope)"
       },
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "An early homepage gives 671 submissions. A third-party citation of the 2025 opening slides gives 693 / 264, but the video was inaccessible. Counts from different stages are not combined."
     },
     {
       "year": 2025,
@@ -980,8 +985,8 @@
       "submitted": null,
       "accepted": null,
       "source": "https://2025.corl.org/",
-      "checked": "2026-12-04",
-      "note": "组委会公布了逐篇决定，本轮未取得完整清单以核算总数。",
+      "checked": "2026-12-05",
+      "note": "找到官方开场录像线索，外部转录为 737 / 263；网页和浏览器均未成功读取统计幻灯片，暂不将转录视为原始证据。",
       "status": "unverified",
       "track": {
         "zh": "主会论文（具体口径见来源）",
@@ -989,7 +994,7 @@
       },
       "sourceLabel": "核查入口",
       "sourceLabelEn": "Research entry point",
-      "noteEn": "Previously audited record; see the linked source for the precise track and counting rules. Missing values remain unverified."
+      "noteEn": "Located the official opening video, externally transcribed as 737 / 263. The statistics slide could not be read through web or browser access; transcription alone is not adopted."
     },
     {
       "year": 2026,
@@ -1146,20 +1151,20 @@
     },
     {
       "year": 2026,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://aclanthology.org/2026.emnlp-main.0.pdf",
+      "rate": 15.31,
+      "submitted": 17661,
+      "accepted": 2704,
+      "source": "https://aclanthology.org/2026.emnlp-main.0.pdf#page=8",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "最终前言为 2,626 篇长文与 78 篇短文；分母 17,661 包含 2,033 篇撤稿和 1,422 篇初审拒稿。不含 Findings 的 2,478 篇，不采用早期报道的 2,719 / 17,669。",
+      "noteEn": "Final preface: 2,626 long and 78 short papers. The 17,661 denominator includes 2,033 withdrawals and 1,422 desk rejections. Excludes 2,478 Findings papers; supersedes the early 2,719 / 17,669 report.",
+      "status": "verified",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "主会长文 + 短文；主席公布的 ARR 分母",
+        "en": "Main long + short papers; chairs’ ARR denominator"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "ACL Anthology 最终前言 · 第 viii–ix 页",
+      "sourceLabelEn": "ACL Anthology final preface, pp. viii–ix"
     }
   ],
   "naacl": [
@@ -1320,20 +1325,20 @@
   "hri": [
     {
       "year": 2022,
-      "rate": null,
+      "rate": 24.8,
       "submitted": null,
       "accepted": null,
-      "source": "https://humanrobotinteraction.org/2022/",
+      "source": "https://cps-vo.org/sites/cps-vo.org/files/cpsvo_file_nodes/TAILORED_Training_for_Independent_Living_through_Observant_Robots_and_Design_1.pdf",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "UC San Diego 项目报告对 HRI 2022 正式论文标注 24.8%；未公布同口径投稿与录用总数，不反推篇数。该值为项目方报道，非组委会核实记录。",
+      "noteEn": "UC San Diego’s project report labels its HRI 2022 full paper with a 24.8% rate. Matching totals are unavailable and are not inferred. Project-reported, not organizer-verified.",
+      "status": "reported",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Full papers（项目成果报道）",
+        "en": "Full papers (project research report)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "UC San Diego 项目成果报告",
+      "sourceLabelEn": "UC San Diego project research report"
     },
     {
       "year": 2023,
@@ -1352,20 +1357,20 @@
     },
     {
       "year": 2024,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://humanrobotinteraction.org/2024/",
+      "rate": 24.7,
+      "submitted": 352,
+      "accepted": 87,
+      "source": "https://bibbase.org/network/publication/anonymous-hri24companionofthe2024acmieeeinternationalconferenceonhumanrobotinteraction-2024",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "书目记录转载 ACM DOI 10.1145/3610978 的主席欢迎词，明确全文投稿 352 篇、录用 87 篇。虽然载体是 Companion，其所述统计是 full papers；ACM 原始页面暂不可读，保留转述状态。",
+      "noteEn": "The bibliographic record reproduces the chairs’ welcome for ACM DOI 10.1145/3610978: 352 full-paper submissions and 87 acceptances. These are full-paper statistics despite the Companion volume. ACM’s original page was inaccessible; retained as reported.",
+      "status": "reported",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Full papers（不含 Companion 短稿）",
+        "en": "Full papers (excluding Companion contributions)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "论文集前言的书目转载",
+      "sourceLabelEn": "Bibliographic reproduction of proceedings welcome"
     },
     {
       "year": 2025,
@@ -1389,8 +1394,8 @@
       "accepted": null,
       "source": "https://humanrobotinteraction.org/2026/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官网评审指南的约 25% 是一般性说明；ACM 页面标明本届录用率不可用。作者简历中的 129 / 557 尚无组委会原文支持。",
+      "noteEn": "The official reviewer guide gives a typical rate around 25%, not this edition. ACM marks the edition rate unavailable. A CV lead of 129 / 557 lacks organizer evidence.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1419,36 +1424,36 @@
     {
       "year": 2023,
       "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://s2023.siggraph.org/",
+      "submitted": 616,
+      "accepted": 212,
+      "source": "https://cs.utdallas.edu/30947/dr-xiaohu-guo-and-his-collaborators-awarded-the-acm-siggraph-2023-technical-papers-best-paper-award/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "本系获奖报道列出 616 篇投稿，126 篇 Journal 与 86 篇 Conference 录用。采用该报道的完整配对；未与主席前言交叉核查，不采用汇总站不同的分母。",
+      "noteEn": "The department’s award report gives 616 submissions, 126 Journal and 86 Conference acceptances. Uses this report’s paired totals; organizer cross-check pending. A different aggregator denominator is not substituted.",
+      "status": "reported",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Technical Papers：Journal + Conference",
+        "en": "Technical Papers: Journal + Conference"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "UT Dallas 计算机系获奖报道",
+      "sourceLabelEn": "UT Dallas Computer Science award report"
     },
     {
       "year": 2024,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://s2024.siggraph.org/",
+      "rate": 30,
+      "submitted": 844,
+      "accepted": 252,
+      "source": "https://eriszhang.github.io/assets/pdf/3675116.fm.pdf#page=15",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "主席前言：192 篇 journal-only 与 652 篇 dual-track 投稿，录用 118 篇 Journal 与 134 篇 Conference；不含另行展示的 27 篇既有 TOG 论文。",
+      "noteEn": "Chairs’ preface: 192 journal-only and 652 dual-track submissions; 118 Journal and 134 Conference acceptances. Excludes 27 separately presented papers from other TOG issues.",
+      "status": "verified",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Technical Papers：Journal + Conference",
+        "en": "Technical Papers: Journal + Conference"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "ACM TOG 论文集前言 · 第 xiii 页（公开副本）",
+      "sourceLabelEn": "ACM TOG proceedings preface, p. xiii (public copy)"
     },
     {
       "year": 2025,
@@ -1457,8 +1462,8 @@
       "accepted": null,
       "source": "https://s2025.siggraph.org/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官方获奖新闻仅给出超过 970 篇投稿，未给可配对的精确分母；不将下界当作总投稿数计算。",
+      "noteEn": "Official award news gives more than 970 submissions, not an exact matching denominator. A lower bound is not used as the total.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1474,8 +1479,8 @@
       "accepted": null,
       "source": "https://s2026.siggraph.org/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官方获奖新闻仅给出超过 1,120 篇投稿，未取得配对录用总数；不以日程展示数代替。",
+      "noteEn": "Official award news gives more than 1,120 submissions, with no matching acceptance total obtained. Scheduled presentations are not substituted.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1493,8 +1498,8 @@
       "accepted": null,
       "source": "https://colmweb.org/2024/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查首届官网、主席公开贴文及开场资料线索；找到 1,036 / 299 的汇总转述，但未读到主办方发布总数的原文。",
+      "noteEn": "First-edition site, chair posts and opening-material leads checked. Aggregators give 1,036 / 299, but the original organizer totals were not obtained.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1546,8 +1551,8 @@
       "accepted": null,
       "source": "https://mlsys.org/Conferences/2022",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查官网、投稿说明及历史投稿系统入口；未取得含分母的组委会统计。论文集篇数不作为录用率。",
+      "noteEn": "Official site, CFP and historical submission-system entry checked. No organizer statistics with a denominator obtained. Proceedings counts alone are not rates.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1563,8 +1568,8 @@
       "accepted": null,
       "source": "https://mlsys.org/Conferences/2023",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官网与历史投稿系统未取得统计；作者主页/简历出现 45 / 207 和 46 / 207 两种篇数，不能据此确定最终口径。",
+      "noteEn": "No totals obtained from the official site or historical submission system. Author pages/CVs disagree between 45 / 207 and 46 / 207; the final cohort remains unclear.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1580,8 +1585,8 @@
       "accepted": null,
       "source": "https://mlsys.org/Conferences/2024",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查官网与历史投稿系统；218 / 48 仍只找到作者资料线索，未取得可核对的主办方统计。",
+      "noteEn": "Official site and historical submission system checked. 218 / 48 remains an author-material lead without organizer statistics to verify it.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1597,8 +1602,8 @@
       "accepted": null,
       "source": "https://mlsys.org/Conferences/2025",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官方开场页面确认为对应录像；SlidesLive 原始幻灯片无法读取。271 / 61 尚为外部转录，不能声称已核对原件。",
+      "noteEn": "Official opening page confirms the linked recording, but SlidesLive slides were inaccessible. 271 / 61 remains an external transcription, not checked original evidence.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1642,37 +1647,37 @@
     },
     {
       "year": 2023,
-      "rate": null,
+      "rate": 20.1,
       "submitted": null,
       "accepted": null,
-      "source": "https://sigir.org/sigir2023/",
+      "source": "https://ai.ruc.edu.cn/xwgg/xyxw/20230413100.html",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "学院 2023-04-13 录用成果报道公布 20.1%；主席总结确认 822 篇 full-paper 投稿，但未取得同一来源明确的录用总数，因此不反推或拼接篇数。",
+      "noteEn": "The school announcement dated 2023-04-13 reports 20.1%. The chairs’ report confirms 822 full-paper submissions but no matching explicit acceptance total was obtained; counts are not inferred or combined.",
+      "status": "reported",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Full research papers（机构报道）",
+        "en": "Full research papers (institution report)"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "中国人民大学高瓴人工智能学院报道",
+      "sourceLabelEn": "Renmin University Gaoling School research news"
     },
     {
       "year": 2024,
-      "rate": null,
-      "submitted": null,
-      "accepted": null,
-      "source": "https://sigir.org/sigir2024/",
+      "rate": 20,
+      "submitted": 791,
+      "accepted": 160,
+      "source": "https://par.nsf.gov/servlets/purl/10580580#page=3",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
-      "status": "unverified",
+      "note": "前言表 1 明确 Full Papers 为 791 篇有效投稿、160 篇录用，公布值取整为 20%；不混入 short、demo、perspective、resource 或 industry 赛道。",
+      "noteEn": "Preface Table 1 gives 791 valid full-paper submissions and 160 acceptances, rounded to 20% in the source. Short, demo, perspective, resource and industry tracks are excluded.",
+      "status": "verified",
       "track": {
-        "zh": "主会研究论文",
-        "en": "Main-conference research papers"
+        "zh": "Full research papers：有效投稿",
+        "en": "Full research papers: valid submissions"
       },
-      "sourceLabel": "核查入口",
-      "sourceLabelEn": "Research entry point"
+      "sourceLabel": "ACM 论文集主席前言 · 表 1（NSF 存档）",
+      "sourceLabelEn": "ACM proceedings chairs’ welcome, Table 1 (NSF archive)"
     },
     {
       "year": 2025,
@@ -1681,8 +1686,8 @@
       "accepted": null,
       "source": "https://sigir.org/sigir2025/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查主会及主席前言线索；1,071 / 239 仅在汇总和作者资料中出现，未取得同口径的组委会原文。",
+      "noteEn": "Conference and chairs’ preface leads checked. 1,071 / 239 appears in aggregators and author material, but matching organizer evidence was not obtained.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1715,8 +1720,8 @@
       "accepted": null,
       "source": "https://rl-conference.cc/2024/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查首届官网、评审流程与出版入口；约 40% 仅见作者履历，未取得主办方本届统计。",
+      "noteEn": "Inaugural site, review process and publication entry checked. Around 40% appears only in author CVs; no organizer statistics obtained.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1749,8 +1754,8 @@
       "accepted": null,
       "source": "https://rl-conference.cc/2026/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查官网与出版线索；作者资料存在 30% 和 33.9% 等不同版本，不能作为统一的本届录用率。",
+      "noteEn": "Official site and publication leads checked. Author material gives differing versions including 30% and 33.9%; no consistent edition rate is established.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1768,8 +1773,8 @@
       "accepted": null,
       "source": "https://3dvconf.github.io/2021/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "官方总结列出口头与海报展示数量，但未取得投稿总数；不从展示数量反推录用率。",
+      "noteEn": "Official recap lists oral and poster presentations but no submission total was obtained; presentation counts do not establish a rate.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1785,8 +1790,8 @@
       "accepted": null,
       "source": "https://3dvconf.github.io/2022/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已找到 IEEE 主席前言 DOI，但出版社页面要求浏览器验证、PDF 未读到。外部自动摘要的 71 / 194 与 35.5% 本身不一致，未采用。",
+      "noteEn": "Located the IEEE chairs’ message DOI, but publisher verification prevented reading the PDF. An external automated summary gives inconsistent 71 / 194 and 35.5%, so it is not adopted.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1802,8 +1807,8 @@
       "accepted": null,
       "source": "https://3dvconf.github.io/2024/",
       "checked": "2026-12-05",
-      "note": "本轮未取得可核对的同口径统计；来源链接为核查入口，不代表数据已核实。",
-      "noteEn": "Matching submission and acceptance statistics could not be verified in this audit. Link is a research entry point, not evidence of verified numbers.",
+      "note": "已查官网、官方源码附件和论文名单，未取得配对的投稿总数与录用数；投稿说明不能作为统计证据。",
+      "noteEn": "Official website, source attachments and paper list checked; matching submission/acceptance totals were not obtained. CFP material is not statistical evidence.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1819,8 +1824,8 @@
       "accepted": null,
       "source": "https://3dvconf.github.io/2025/",
       "checked": "2026-12-05",
-      "note": "官网链接的 Google Drive 会议手册访问失败；不能据此判断大会未公布统计。",
-      "noteEn": "The Google Drive program booklet linked by the official site could not be retrieved; this does not mean the organizers have not published statistics.",
+      "note": "已定位官方链接的 Google Drive 手册，尝试网页与公开下载均失败；353 / 142 暂仍为外部转述，不升级为核实值。",
+      "noteEn": "Located the officially linked Google Drive booklet. Web and public-download attempts failed; 353 / 142 remains an external report, not verified.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",
@@ -1836,8 +1841,8 @@
       "accepted": null,
       "source": "https://3dvconf.github.io/2026/",
       "checked": "2026-12-05",
-      "note": "官网链接的 Google Drive 会议手册访问失败；不能据此判断大会未公布统计。",
-      "noteEn": "The Google Drive program booklet linked by the official site could not be retrieved; this does not mean the organizers have not published statistics.",
+      "note": "已定位官方链接的 Google Drive 手册，尝试网页与公开下载均失败；404 / 177 暂仍为外部转述，不升级为核实值。",
+      "noteEn": "Located the officially linked Google Drive booklet. Web and public-download attempts failed; 404 / 177 remains an external report, not verified.",
       "status": "unverified",
       "track": {
         "zh": "主会研究论文",

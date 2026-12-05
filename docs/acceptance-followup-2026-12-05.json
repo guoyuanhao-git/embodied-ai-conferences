@@ -1,0 +1,407 @@
+{
+  "checked": "2026-12-05",
+  "startingMissing": 38,
+  "added": 13,
+  "remaining": 25,
+  "entries": [
+    {
+      "series": "3dv",
+      "year": 2021,
+      "result": "pending",
+      "sources": [
+        "https://3dv2021.surrey.ac.uk/2021/12/03/thank-you/"
+      ],
+      "finding": "官方总结列出口头与海报展示数量，但未取得投稿总数；不从展示数量反推录用率。",
+      "findingEn": "Official recap lists oral and poster presentations but no submission total was obtained; presentation counts do not establish a rate."
+    },
+    {
+      "series": "3dv",
+      "year": 2022,
+      "result": "pending",
+      "sources": [
+        "https://doi.org/10.1109/3DV57658.2022.00006",
+        "https://3dvconf.github.io/2022/"
+      ],
+      "finding": "已找到 IEEE 主席前言 DOI，但出版社页面要求浏览器验证、PDF 未读到。外部自动摘要的 71 / 194 与 35.5% 本身不一致，未采用。",
+      "findingEn": "Located the IEEE chairs’ message DOI, but publisher verification prevented reading the PDF. An external automated summary gives inconsistent 71 / 194 and 35.5%, so it is not adopted."
+    },
+    {
+      "series": "3dv",
+      "year": 2024,
+      "result": "pending",
+      "sources": [
+        "https://3dvconf.github.io/2024/accepted-papers/",
+        "https://github.com/3dvconf/3dvconf.github.io/tree/master/2024"
+      ],
+      "finding": "已查官网、官方源码附件和论文名单，未取得配对的投稿总数与录用数；投稿说明不能作为统计证据。",
+      "findingEn": "Official website, source attachments and paper list checked; matching submission/acceptance totals were not obtained. CFP material is not statistical evidence."
+    },
+    {
+      "series": "3dv",
+      "year": 2025,
+      "result": "pending",
+      "sources": [
+        "https://3dvconf.github.io/2025/booklet/",
+        "https://drive.google.com/file/d/1w0PBhB04t7j_AY5epwQhKhatDq259gc-/view"
+      ],
+      "finding": "已定位官方链接的 Google Drive 手册，尝试网页与公开下载均失败；353 / 142 暂仍为外部转述，不升级为核实值。",
+      "findingEn": "Located the officially linked Google Drive booklet. Web and public-download attempts failed; 353 / 142 remains an external report, not verified."
+    },
+    {
+      "series": "3dv",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://3dvconf.github.io/2026/booklet/",
+        "https://drive.google.com/file/d/1z37ck0ZAmVwLq_UjKsci9spdEv_yJ6gp/view"
+      ],
+      "finding": "已定位官方链接的 Google Drive 手册，尝试网页与公开下载均失败；404 / 177 暂仍为外部转述，不升级为核实值。",
+      "findingEn": "Located the officially linked Google Drive booklet. Web and public-download attempts failed; 404 / 177 remains an external report, not verified."
+    },
+    {
+      "series": "aaai",
+      "year": 2023,
+      "result": "added",
+      "sources": [
+        "https://www.cs.ox.ac.uk/news/2125-full.html"
+      ],
+      "finding": "牛津计算机系 2023-02-10 对本系获奖论文的报道列出这组总数；未取得相同口径的主席原始报告。",
+      "findingEn": "Oxford Computer Science reports these totals in its 2023-02-10 award announcement. The matching organizer report was not obtained."
+    },
+    {
+      "series": "aaai",
+      "year": 2024,
+      "result": "added",
+      "sources": [
+        "https://sail.uark.edu/wen-got-a-paper-accepted-at-aaai-2024/"
+      ],
+      "finding": "报道区分 12,100 篇初始投稿、9,862 篇进入评审、2,342 篇录用；本率分母为送审数。替换先前按公布名单数出的 2,332 篇，避免将不同时点的篇数混算。",
+      "findingEn": "The report distinguishes 12,100 initial submissions, 9,862 reviewed and 2,342 accepted. The denominator is reviewed papers. Replaces the earlier 2,332 list-count figure to avoid mixing decision-time and list counts."
+    },
+    {
+      "series": "aaai",
+      "year": 2025,
+      "result": "added",
+      "sources": [
+        "https://ss.tiangong.edu.cn/2025/0328/c7569a102898/page.htm"
+      ],
+      "finding": "学院 2025-03-20 参会成果报道列出 12,957 篇投稿与 3,032 篇录用；初审拒稿是否计入分母未在该报道说明，仍待与组委会资料交叉核查。",
+      "findingEn": "The school report dated 2025-03-20 gives 12,957 submissions and 3,032 acceptances. Treatment of desk rejections is not specified; organizer cross-check pending."
+    },
+    {
+      "series": "colm",
+      "year": 2024,
+      "result": "pending",
+      "sources": [
+        "https://colmweb.org/2024/",
+        "https://bsky.app/profile/yoavartzi.com/post/3l3dhwpir2x2k"
+      ],
+      "finding": "已查首届官网、主席公开贴文及开场资料线索；找到 1,036 / 299 的汇总转述，但未读到主办方发布总数的原文。",
+      "findingEn": "First-edition site, chair posts and opening-material leads checked. Aggregators give 1,036 / 299, but the original organizer totals were not obtained."
+    },
+    {
+      "series": "corl",
+      "year": 2023,
+      "result": "pending",
+      "sources": [
+        "https://proceedings.mlr.press/v229/",
+        "https://research-p.com/column/1561"
+      ],
+      "finding": "已核对 199 篇不同录用论文；检索到 498 篇投稿的第三方线索，但未取得同口径主席统计，不反推录用率。",
+      "findingEn": "199 distinct accepted papers were checked. A third-party lead gives 498 submissions, but matching chair statistics were not obtained."
+    },
+    {
+      "series": "corl",
+      "year": 2024,
+      "result": "pending",
+      "sources": [
+        "https://www.corl.org/",
+        "https://www.youtube.com/watch?v=Use5M-nfFlI&t=9740s"
+      ],
+      "finding": "官网早期给出 671 篇投稿；第三方引用 2025 开场幻灯片给出 693 / 264，但视频无法读取。不同阶段统计未核对，不拼接。",
+      "findingEn": "An early homepage gives 671 submissions. A third-party citation of the 2025 opening slides gives 693 / 264, but the video was inaccessible. Counts from different stages are not combined."
+    },
+    {
+      "series": "corl",
+      "year": 2025,
+      "result": "pending",
+      "sources": [
+        "https://www.youtube.com/watch?v=Use5M-nfFlI&t=9740s"
+      ],
+      "finding": "找到官方开场录像线索，外部转录为 737 / 263；网页和浏览器均未成功读取统计幻灯片，暂不将转录视为原始证据。",
+      "findingEn": "Located the official opening video, externally transcribed as 737 / 263. The statistics slide could not be read through web or browser access; transcription alone is not adopted."
+    },
+    {
+      "series": "emnlp",
+      "year": 2026,
+      "result": "added",
+      "sources": [
+        "https://aclanthology.org/2026.emnlp-main.0.pdf#page=8"
+      ],
+      "finding": "最终前言为 2,626 篇长文与 78 篇短文；分母 17,661 包含 2,033 篇撤稿和 1,422 篇初审拒稿。不含 Findings 的 2,478 篇，不采用早期报道的 2,719 / 17,669。",
+      "findingEn": "Final preface: 2,626 long and 78 short papers. The 17,661 denominator includes 2,033 withdrawals and 1,422 desk rejections. Excludes 2,478 Findings papers; supersedes the early 2,719 / 17,669 report."
+    },
+    {
+      "series": "hri",
+      "year": 2022,
+      "result": "added",
+      "sources": [
+        "https://cps-vo.org/sites/cps-vo.org/files/cpsvo_file_nodes/TAILORED_Training_for_Independent_Living_through_Observant_Robots_and_Design_1.pdf"
+      ],
+      "finding": "UC San Diego 项目报告对 HRI 2022 正式论文标注 24.8%；未公布同口径投稿与录用总数，不反推篇数。该值为项目方报道，非组委会核实记录。",
+      "findingEn": "UC San Diego’s project report labels its HRI 2022 full paper with a 24.8% rate. Matching totals are unavailable and are not inferred. Project-reported, not organizer-verified."
+    },
+    {
+      "series": "hri",
+      "year": 2024,
+      "result": "added",
+      "sources": [
+        "https://bibbase.org/network/publication/anonymous-hri24companionofthe2024acmieeeinternationalconferenceonhumanrobotinteraction-2024"
+      ],
+      "finding": "书目记录转载 ACM DOI 10.1145/3610978 的主席欢迎词，明确全文投稿 352 篇、录用 87 篇。虽然载体是 Companion，其所述统计是 full papers；ACM 原始页面暂不可读，保留转述状态。",
+      "findingEn": "The bibliographic record reproduces the chairs’ welcome for ACM DOI 10.1145/3610978: 352 full-paper submissions and 87 acceptances. These are full-paper statistics despite the Companion volume. ACM’s original page was inaccessible; retained as reported."
+    },
+    {
+      "series": "hri",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://humanrobotinteraction.org/2026/full-paper-reviewer-guidelines/",
+        "https://doi.org/10.1145/3757279.3785628"
+      ],
+      "finding": "官网评审指南的约 25% 是一般性说明；ACM 页面标明本届录用率不可用。作者简历中的 129 / 557 尚无组委会原文支持。",
+      "findingEn": "The official reviewer guide gives a typical rate around 25%, not this edition. ACM marks the edition rate unavailable. A CV lead of 129 / 557 lacks organizer evidence."
+    },
+    {
+      "series": "icml",
+      "year": 2022,
+      "result": "added",
+      "sources": [
+        "https://se-office.ruc.edu.cn/kyjz/8a63c22b6465481a93a5fcf026ab94f1.htm"
+      ],
+      "finding": "人大 2022-05-20 报道列出 1,117 篇 short oral 与 118 篇 long oral，共 1,235 篇；不是会后论文集篇数。组委会原始统计尚待交叉核查。",
+      "findingEn": "The university report dated 2022-05-20 lists 1,117 short orals and 118 long orals (1,235 decisions), not the later proceedings count. Organizer cross-check pending."
+    },
+    {
+      "series": "icml",
+      "year": 2023,
+      "result": "added",
+      "sources": [
+        "https://ir.lib.nycu.edu.tw/bitstream/11536/162397/1/infoman-202312-21.pdf"
+      ],
+      "finding": "大学出版的参会报道明确列出 6,538 篇投稿、1,827 篇录用；保留机构报道状态，未升级为主席原始统计。",
+      "findingEn": "The university conference report explicitly gives 6,538 submissions and 1,827 acceptances. Retained as an institutional report, not organizer-verified statistics."
+    },
+    {
+      "series": "icra",
+      "year": 2022,
+      "result": "pending",
+      "sources": [
+        "https://staff.aist.go.jp/k.koide/evidence.html?id=icra2022"
+      ],
+      "finding": "已重查公开通知存档入口，但本次访问超时；现有线索混有常规、RA-L 与期刊展示，未取得可确认的配对原文。",
+      "findingEn": "Public notice archive retried but timed out. Leads mix regular, RA-L and journal presentations; matching original counts were not obtained."
+    },
+    {
+      "series": "icra",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://2026.ieee-icra.org/",
+        "https://staff.aist.go.jp/k.koide/evidence.html?id=icra2026"
+      ],
+      "finding": "已查官网和公开通知线索；第三方列出 4,947 / 1,882，但本次未能读取所指组委会通知原文，不提升为已核实。",
+      "findingEn": "Official site and public-notice leads checked. A third party lists 4,947 / 1,882, but the original notice could not be read; not promoted to verified."
+    },
+    {
+      "series": "ijcai",
+      "year": 2023,
+      "result": "pending",
+      "sources": [
+        "https://ijcai.org/proceedings/2023/",
+        "https://2025.ijcai.org/video-recording/?id=1"
+      ],
+      "finding": "已查官方论文目录和 2025 开场报告入口；SlidesLive 原始幻灯片不可读，外部资料的主轨/全部赛道篇数不同，暂不采用。",
+      "findingEn": "Official proceedings and the 2025 opening-report entry checked. SlidesLive slides were inaccessible; external main/all-track totals differ and are not adopted."
+    },
+    {
+      "series": "ijcai",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://2026.ijcai.org/press/",
+        "https://ijcai.org/proceedings/2026/"
+      ],
+      "finding": "官方新闻公布 858 / 6,342 为主轨、专题、期刊、综述及演示多轨合计；主轨单独分母和录用数仍待核实，不以合计代替。",
+      "findingEn": "Official press gives 858 / 6,342 across main, special, journal, survey and demo tracks. Main-track totals remain unverified; combined statistics do not replace them."
+    },
+    {
+      "series": "iros",
+      "year": 2022,
+      "result": "added",
+      "sources": [
+        "https://iros2022.org/cms/wp-content/uploads/2022/10/IROS2022_ConferenceDigest_Web.pdf"
+      ],
+      "finding": "主席致辞列出 2,288 篇常规投稿与 1,291 篇 RA-L 选项投稿，共 3,579 篇，录用 1,716 篇。不含另行转入的期刊展示，不能解释为常规论文单独录用率。",
+      "findingEn": "Chairs report 2,288 regular and 1,291 RA-L-with-IROS submissions, totaling 3,579, with 1,716 acceptances. Additional journal presentations are excluded. This is not the regular-paper-only rate."
+    },
+    {
+      "series": "iros",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://www.ieee-ras.org/ieee-ras-events-at-iros/",
+        "https://staff.aist.go.jp/k.koide/evidence.html?id=iros2026"
+      ],
+      "finding": "已查 IEEE RAS 入口及公开通知线索；第三方列出 4,348 / 1,585，组委会通知原文未取得，继续待核。",
+      "findingEn": "IEEE RAS entry and public-notice leads checked. Third-party 4,348 / 1,585 totals lack an accessible original organizer notice; retained as unverified."
+    },
+    {
+      "series": "mlsys",
+      "year": 2022,
+      "result": "pending",
+      "sources": [
+        "https://mlsys.org/Conferences/2022/CallForPapers",
+        "https://mlsys22.hotcrp.com/"
+      ],
+      "finding": "已查官网、投稿说明及历史投稿系统入口；未取得含分母的组委会统计。论文集篇数不作为录用率。",
+      "findingEn": "Official site, CFP and historical submission-system entry checked. No organizer statistics with a denominator obtained. Proceedings counts alone are not rates."
+    },
+    {
+      "series": "mlsys",
+      "year": 2023,
+      "result": "pending",
+      "sources": [
+        "https://mlsys.org/Conferences/2023",
+        "https://mlsys23.hotcrp.com/"
+      ],
+      "finding": "官网与历史投稿系统未取得统计；作者主页/简历出现 45 / 207 和 46 / 207 两种篇数，不能据此确定最终口径。",
+      "findingEn": "No totals obtained from the official site or historical submission system. Author pages/CVs disagree between 45 / 207 and 46 / 207; the final cohort remains unclear."
+    },
+    {
+      "series": "mlsys",
+      "year": 2024,
+      "result": "pending",
+      "sources": [
+        "https://mlsys.org/Conferences/2024",
+        "https://mlsys24.hotcrp.com/"
+      ],
+      "finding": "已查官网与历史投稿系统；218 / 48 仍只找到作者资料线索，未取得可核对的主办方统计。",
+      "findingEn": "Official site and historical submission system checked. 218 / 48 remains an author-material lead without organizer statistics to verify it."
+    },
+    {
+      "series": "mlsys",
+      "year": 2025,
+      "result": "pending",
+      "sources": [
+        "https://mlsys.org/virtual/2025/remarks/3137",
+        "https://slideslive.com/39042971/opening-remarks"
+      ],
+      "finding": "官方开场页面确认为对应录像；SlidesLive 原始幻灯片无法读取。271 / 61 尚为外部转录，不能声称已核对原件。",
+      "findingEn": "Official opening page confirms the linked recording, but SlidesLive slides were inaccessible. 271 / 61 remains an external transcription, not checked original evidence."
+    },
+    {
+      "series": "rlc",
+      "year": 2024,
+      "result": "pending",
+      "sources": [
+        "https://rl-conference.cc/2024/",
+        "https://rl-conference.cc/2024/review_process.html"
+      ],
+      "finding": "已查首届官网、评审流程与出版入口；约 40% 仅见作者履历，未取得主办方本届统计。",
+      "findingEn": "Inaugural site, review process and publication entry checked. Around 40% appears only in author CVs; no organizer statistics obtained."
+    },
+    {
+      "series": "rlc",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://rl-conference.cc/2026/callforpapers.html"
+      ],
+      "finding": "已查官网与出版线索；作者资料存在 30% 和 33.9% 等不同版本，不能作为统一的本届录用率。",
+      "findingEn": "Official site and publication leads checked. Author material gives differing versions including 30% and 33.9%; no consistent edition rate is established."
+    },
+    {
+      "series": "rss",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://roboticsconference.org/",
+        "https://www.roboticsproceedings.org/"
+      ],
+      "finding": "已检查官网、论文目录及外部统计线索；可见论文数不能证明全部投稿分母，未取得组委会总体录用率。",
+      "findingEn": "Official site, proceedings and external leads checked. Visible paper counts do not establish a submission denominator; no organizer-wide rate obtained."
+    },
+    {
+      "series": "siggraph",
+      "year": 2023,
+      "result": "added",
+      "sources": [
+        "https://cs.utdallas.edu/30947/dr-xiaohu-guo-and-his-collaborators-awarded-the-acm-siggraph-2023-technical-papers-best-paper-award/"
+      ],
+      "finding": "本系获奖报道列出 616 篇投稿，126 篇 Journal 与 86 篇 Conference 录用。采用该报道的完整配对；未与主席前言交叉核查，不采用汇总站不同的分母。",
+      "findingEn": "The department’s award report gives 616 submissions, 126 Journal and 86 Conference acceptances. Uses this report’s paired totals; organizer cross-check pending. A different aggregator denominator is not substituted."
+    },
+    {
+      "series": "siggraph",
+      "year": 2024,
+      "result": "added",
+      "sources": [
+        "https://eriszhang.github.io/assets/pdf/3675116.fm.pdf#page=15"
+      ],
+      "finding": "主席前言：192 篇 journal-only 与 652 篇 dual-track 投稿，录用 118 篇 Journal 与 134 篇 Conference；不含另行展示的 27 篇既有 TOG 论文。",
+      "findingEn": "Chairs’ preface: 192 journal-only and 652 dual-track submissions; 118 Journal and 134 Conference acceptances. Excludes 27 separately presented papers from other TOG issues."
+    },
+    {
+      "series": "siggraph",
+      "year": 2025,
+      "result": "pending",
+      "sources": [
+        "https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/"
+      ],
+      "finding": "官方获奖新闻仅给出超过 970 篇投稿，未给可配对的精确分母；不将下界当作总投稿数计算。",
+      "findingEn": "Official award news gives more than 970 submissions, not an exact matching denominator. A lower bound is not used as the total."
+    },
+    {
+      "series": "siggraph",
+      "year": 2026,
+      "result": "pending",
+      "sources": [
+        "https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/"
+      ],
+      "finding": "官方获奖新闻仅给出超过 1,120 篇投稿，未取得配对录用总数；不以日程展示数代替。",
+      "findingEn": "Official award news gives more than 1,120 submissions, with no matching acceptance total obtained. Scheduled presentations are not substituted."
+    },
+    {
+      "series": "sigir",
+      "year": 2023,
+      "result": "added",
+      "sources": [
+        "https://ai.ruc.edu.cn/xwgg/xyxw/20230413100.html"
+      ],
+      "finding": "学院 2023-04-13 录用成果报道公布 20.1%；主席总结确认 822 篇 full-paper 投稿，但未取得同一来源明确的录用总数，因此不反推或拼接篇数。",
+      "findingEn": "The school announcement dated 2023-04-13 reports 20.1%. The chairs’ report confirms 822 full-paper submissions but no matching explicit acceptance total was obtained; counts are not inferred or combined."
+    },
+    {
+      "series": "sigir",
+      "year": 2024,
+      "result": "added",
+      "sources": [
+        "https://par.nsf.gov/servlets/purl/10580580#page=3"
+      ],
+      "finding": "前言表 1 明确 Full Papers 为 791 篇有效投稿、160 篇录用，公布值取整为 20%；不混入 short、demo、perspective、resource 或 industry 赛道。",
+      "findingEn": "Preface Table 1 gives 791 valid full-paper submissions and 160 acceptances, rounded to 20% in the source. Short, demo, perspective, resource and industry tracks are excluded."
+    },
+    {
+      "series": "sigir",
+      "year": 2025,
+      "result": "pending",
+      "sources": [
+        "https://sigir2025.dei.unipd.it/",
+        "https://doi.org/10.1145/3726302"
+      ],
+      "finding": "已查主会及主席前言线索；1,071 / 239 仅在汇总和作者资料中出现，未取得同口径的组委会原文。",
+      "findingEn": "Conference and chairs’ preface leads checked. 1,071 / 239 appears in aggregators and author material, but matching organizer evidence was not obtained."
+    }
+  ]
+}
