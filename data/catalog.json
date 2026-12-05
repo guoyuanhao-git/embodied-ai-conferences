@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
-  "updatedAt": "2026-12-05T06:58:42.913364+00:00",
-  "lastRunAt": "2026-12-05T06:58:42.913364+00:00",
+  "revision": 3,
+  "updatedAt": "2026-12-05T07:32:58.378416+00:00",
+  "lastRunAt": "2026-12-05T07:32:58.378416+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -51,7 +51,29 @@
           "note": "",
           "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "vision"
+      ],
+      "topicTags": [
+        "video",
+        "benchmark",
+        "spatial",
+        "world-model"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://cvpr.thecvf.com/",
+          "https://cvpr.thecvf.com/Conferences/2027/Dates",
+          "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "icml",
@@ -105,7 +127,29 @@
           "note": "",
           "evidenceEn": "A complete title, author list and abstract are required first. The suggested account-creation date is not the submission deadline."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "benchmark",
+        "world-model",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://icml.cc/",
+          "https://icml.cc/Conferences/FutureMeetings",
+          "https://icml.cc/Conferences/2027/CallForPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "neurips",
@@ -140,7 +184,28 @@
           "evidenceEn": "Future Meetings lists Europe for 2027 while the homepage remains on 2026. No 2027 main-paper deadline evidence was obtained.",
           "location": "Europe"
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "benchmark",
+        "world-model",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://neurips.cc/",
+          "https://neurips.cc/Conferences/FutureMeetings"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "iclr",
@@ -189,7 +254,28 @@
           "note": "",
           "evidenceEn": "The CFP gives abstract and paper dates in AoE without an explicit clock time in the retrieved table; dates remain day precision."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "benchmark",
+        "world-model",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://iclr.cc/",
+          "https://iclr.cc/Conferences/2027/CallForPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "aaai",
@@ -243,7 +329,30 @@
           "note": "",
           "evidenceEn": "Main Technical Track abstract and paper deadlines are verified and past. Camera-ready and other tracks are not new main-track opportunities."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning",
+        "agents"
+      ],
+      "topicTags": [
+        "rl",
+        "agent",
+        "benchmark",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://aaai.org/",
+          "https://aaai.org/conference/aaai/aaai-27/",
+          "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "iccv",
@@ -277,7 +386,28 @@
           "note": "",
           "evidenceEn": "The retrieved pages contain meeting, workshop and demo information, but no main-paper deadline evidence. Conflicting meeting ranges are not resolved by inference."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "vision"
+      ],
+      "topicTags": [
+        "video",
+        "benchmark",
+        "spatial",
+        "world-model"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://iccv.thecvf.com/",
+          "https://iccv.thecvf.com/Conferences/2027/Dates"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "mm",
@@ -313,7 +443,26 @@
           "meetingDates": "2027-11-08 – 2027-11-12",
           "location": "Hong Kong SAR, China"
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "vision"
+      ],
+      "topicTags": [
+        "video",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://www.acmmm.org/",
+          "https://2027.acmmm.org/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "rss",
@@ -371,7 +520,27 @@
             "en": "Extended abstract"
           }
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied"
+      ],
+      "categories": [
+        "robotics",
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "simulation",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://roboticsconference.org/",
+          "https://roboticsconference.org/information/cfp/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "ijcai",
@@ -425,7 +594,30 @@
           "note": "",
           "evidenceEn": "Main-track abstract submission is mandatory; the January 11 full-paper stage is for registered submissions."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning",
+        "agents"
+      ],
+      "topicTags": [
+        "rl",
+        "agent",
+        "benchmark",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://2027.ijcai.org/",
+          "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+          "https://2027.ijcai.org/ijcai-2027-submission-process/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "corl",
@@ -469,7 +661,29 @@
           "note": "",
           "evidenceEn": "Author instructions confirm May 28 EOD for papers and require prior abstracts. The retrieved pages lack the abstract date and an explicit time zone; the first-entry cutoff remains unverified."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied"
+      ],
+      "categories": [
+        "robotics",
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "simulation",
+        "benchmark",
+        "world-model"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://www.corl.org/",
+          "https://www.corl.org/contributions/instruction-for-authors",
+          "https://www.corl.org/contributions/call-for-papers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "icra",
@@ -518,7 +732,27 @@
           "note": "",
           "evidenceEn": "The main-paper deadline was extended to September 16. PST is recorded literally as UTC−8; December journal transfers are not new main-track submissions."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied"
+      ],
+      "categories": [
+        "robotics"
+      ],
+      "topicTags": [
+        "rl",
+        "simulation",
+        "benchmark",
+        "spatial"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://2027.ieee-icra.org/",
+          "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "iros",
@@ -562,7 +796,27 @@
           "note": "",
           "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied"
+      ],
+      "categories": [
+        "robotics"
+      ],
+      "topicTags": [
+        "rl",
+        "simulation",
+        "benchmark",
+        "spatial"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://www.ieee-ras.org/",
+          "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     },
     {
       "id": "eccv",
@@ -616,10 +870,933 @@
           "note": "",
           "evidenceEn": "Registration and paper deadlines were matched to the official CFP columns. Later profile-completion extensions do not extend paper registration."
         }
-      ]
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "vision"
+      ],
+      "topicTags": [
+        "video",
+        "benchmark",
+        "spatial",
+        "world-model"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://eccv.ecva.net/",
+          "https://eccv.ecva.net/Conferences/2026/CallForPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "acl",
+      "name": "ACL",
+      "rank": "A",
+      "group": "自然语言处理",
+      "topics": "语言模型 · 推理与评测",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://2027.aclweb.org/calls/main/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
+          "paperAudience": "all",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": "2027-01-04T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://2027.aclweb.org/calls/main/",
+              "field": "edition",
+              "quote": "ACL 2027"
+            },
+            {
+              "url": "https://2027.aclweb.org/calls/main/",
+              "field": "paper",
+              "quote": "Jan 4, 2027"
+            },
+            {
+              "url": "https://2027.aclweb.org/calls/main/",
+              "field": "rules",
+              "quote": "Authors submit articles to ARR"
+            },
+            {
+              "url": "https://2027.aclweb.org/calls/main/",
+              "field": "timezone",
+              "quote": "11:59PM UTC-12:00"
+            }
+          ],
+          "evidence": "首次送审最迟为 2027 年 1 月 ARR 轮次；已有 ARR 评审和 meta-review 的论文再办理 commitment，其日期尚未取得。",
+          "evidenceEn": "New papers must reach ARR by the January 2027 cycle. Commitment is a later step for reviewed papers; its date has not been obtained.",
+          "note": "",
+          "submissionProcess": "arr",
+          "paperLabel": {
+            "zh": "ARR 全文送审",
+            "en": "ARR paper submission"
+          }
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "nlp",
+        "agents"
+      ],
+      "topicTags": [
+        "nlp",
+        "agent",
+        "benchmark",
+        "rag"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://2027.aclweb.org/calls/main/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "naacl",
+      "name": "NAACL",
+      "rank": "B",
+      "group": "自然语言处理",
+      "topics": "语言模型 · 智能体通信",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://2027.naacl.org/calls/main_conference_papers/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
+          "paperAudience": "all",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": "2026-10-12T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://2027.naacl.org/calls/main_conference_papers/",
+              "field": "edition",
+              "quote": "NAACL 2027"
+            },
+            {
+              "url": "https://2027.naacl.org/calls/main_conference_papers/",
+              "field": "paper",
+              "quote": "October 12, 2026"
+            },
+            {
+              "url": "https://2027.naacl.org/calls/main_conference_papers/",
+              "field": "commitment",
+              "quote": "December 23, 2026"
+            },
+            {
+              "url": "https://2027.naacl.org/calls/main_conference_papers/",
+              "field": "rules",
+              "quote": "Authors submit articles to ARR"
+            },
+            {
+              "url": "https://2027.naacl.org/calls/main_conference_papers/",
+              "field": "timezone",
+              "quote": "11:59 p.m. UTC -12h"
+            }
+          ],
+          "evidence": "首次 ARR 送审已截止；12 月 23 日 commitment 仅面向已获得 ARR 评审及 meta-review 的论文，不是新的送审机会。",
+          "evidenceEn": "The ARR first-submission cutoff has passed. December 23 commitment is only for papers with ARR reviews and a meta-review.",
+          "note": "",
+          "submissionProcess": "arr",
+          "paperLabel": {
+            "zh": "ARR 全文送审",
+            "en": "ARR paper submission"
+          },
+          "commitment": "2026-12-23T23:59:00-12:00"
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "nlp",
+        "agents"
+      ],
+      "topicTags": [
+        "nlp",
+        "agent",
+        "benchmark",
+        "rag"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://2027.naacl.org/calls/main_conference_papers/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "emnlp",
+      "name": "EMNLP",
+      "rank": "B",
+      "group": "自然语言处理",
+      "topics": "语言模型 · 对齐与评测",
+      "editions": [
+        {
+          "year": 2026,
+          "source": "https://2026.emnlp.org/calls/main_conference_papers/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
+          "paperAudience": "all",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": "2026-05-25T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+              "field": "edition",
+              "quote": "EMNLP 2026"
+            },
+            {
+              "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+              "field": "paper",
+              "quote": "May 25, 2026"
+            },
+            {
+              "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+              "field": "commitment",
+              "quote": "August 2, 2026"
+            },
+            {
+              "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+              "field": "rules",
+              "quote": "Authors submit articles to ARR"
+            },
+            {
+              "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+              "field": "timezone",
+              "quote": "11:59PM UTC-12:00"
+            }
+          ],
+          "evidence": "保留已核实的 2026 届 ARR 与 commitment 日期。2027 入口本次无法读取，不推算下一届截止。",
+          "evidenceEn": "Verified 2026 ARR and commitment dates are retained. The 2027 entry could not be fetched; no next-edition deadline is inferred.",
+          "note": "",
+          "submissionProcess": "arr",
+          "paperLabel": {
+            "zh": "ARR 全文送审",
+            "en": "ARR paper submission"
+          },
+          "commitment": "2026-08-02T23:59:00-12:00"
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "nlp",
+        "agents"
+      ],
+      "topicTags": [
+        "nlp",
+        "agent",
+        "benchmark",
+        "rag"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://2026.emnlp.org/calls/main_conference_papers/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "colm",
+      "name": "COLM",
+      "rank": "N",
+      "group": "自然语言处理",
+      "topics": "语言建模 · 后训练与评测",
+      "editions": [
+        {
+          "year": 2026,
+          "source": "https://colm.cc/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2026-03-26T23:59:00-12:00",
+          "paper": "2026-03-31T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://colm.cc/",
+              "field": "edition",
+              "quote": "COLM 2026"
+            },
+            {
+              "url": "https://colm.cc/Conferences/2026/CallForPapers",
+              "field": "abstract",
+              "quote": "March 26, 2026"
+            },
+            {
+              "url": "https://colm.cc/Conferences/2026/CallForPapers",
+              "field": "paper",
+              "quote": "March 31, 2026"
+            },
+            {
+              "url": "https://colm.cc/Conferences/2026/CallForPapers",
+              "field": "rules",
+              "quote": "must submit paper abstracts"
+            },
+            {
+              "url": "https://colm.cc/Conferences/2026/CallForPapers",
+              "field": "timezone",
+              "quote": "23:59 AoE"
+            }
+          ],
+          "evidence": "当前官网仍为 2026 届；按 CFP 核实强制摘要与全文截止。下一届日期未取得，不沿用往年日期。",
+          "evidenceEn": "The current website remains on 2026. Mandatory abstract and paper deadlines are verified; no next-edition dates are extrapolated.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "nlp",
+        "learning",
+        "agents"
+      ],
+      "topicTags": [
+        "nlp",
+        "rl",
+        "agent",
+        "simulation",
+        "benchmark",
+        "efficiency"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://colm.cc/",
+          "https://colm.cc/Conferences/2026/CallForPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "aamas",
+      "name": "AAMAS",
+      "rank": "B",
+      "group": "智能体与多智能体",
+      "topics": "智能体协作 · 多智能体学习",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": "2026-10-01",
+          "paperDay": "2026-10-08",
+          "sourceProofs": [
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+              "field": "edition",
+              "quote": "AAMAS 2027"
+            },
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+              "field": "abstract",
+              "quote": "1 Oct 2026"
+            },
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+              "field": "paper",
+              "quote": "8 Oct 2026"
+            },
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+              "field": "rules",
+              "quote": "Abstract submission"
+            }
+          ],
+          "evidence": "主技术赛道先交摘要、再交全文；官方以 AoE 当日结束表述，保留日期精度，不把账号注册或其他赛道当作首次主会投稿。",
+          "evidenceEn": "The main track requires an abstract before the paper. The call specifies end-of-day AoE; day precision is retained. Account registration and other tracks are excluded.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "agents",
+        "learning"
+      ],
+      "topicTags": [
+        "agent",
+        "rl",
+        "simulation",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "rlc",
+      "name": "RLC",
+      "rank": "N",
+      "group": "学习与决策",
+      "topics": "强化学习 · 决策与评测",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://rl-conference.cc/2027/index.html",
+          "announcement": "meeting",
+          "verification": "notlisted",
+          "checked": "2026-12-05",
+          "entryKey": null,
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://rl-conference.cc/2027/index.html",
+              "field": "edition",
+              "quote": "RLC 2027"
+            },
+            {
+              "url": "https://rl-conference.cc/2027/index.html",
+              "field": "rules",
+              "quote": "on a rolling basis"
+            },
+            {
+              "url": "https://rl-conference.cc/2027/index.html",
+              "field": "rules",
+              "quote": "accepted to RLJ by May 1st"
+            }
+          ],
+          "evidence": "2027 年不另设 RLC 征稿，先向 RLJ 滚动投稿；须在 5 月 1 日前获 RLJ 录用才可参会报告。该日期是录用资格节点，不是投稿截止。",
+          "evidenceEn": "RLC 2027 has no separate paper call. Submit to RLJ on a rolling basis; acceptance by May 1 is needed to present. This is an eligibility date, not a submission deadline.",
+          "note": "",
+          "submissionProcess": "rolling-journal"
+        }
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "learning"
+      ],
+      "topicTags": [
+        "rl",
+        "simulation",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://rl-conference.cc/2027/index.html"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "mlsys",
+      "name": "MLSys",
+      "rank": "N",
+      "group": "训练与推理系统",
+      "topics": "大模型训练 · 推理与部署",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "paper",
+          "paperAudience": "all",
+          "zone": "UTC",
+          "zoneLabel": "UTC",
+          "abstract": null,
+          "paper": "2026-10-30T21:00:00+00:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+              "field": "edition",
+              "quote": "MLSys 2027"
+            },
+            {
+              "url": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+              "field": "paper",
+              "quote": "Oct 30, 2026"
+            },
+            {
+              "url": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+              "field": "rules",
+              "quote": "Paper submission deadline"
+            },
+            {
+              "url": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+              "field": "timezone",
+              "quote": "21:00 UTC"
+            }
+          ],
+          "evidence": "研究赛道全文截止按 CFP 的 UTC 时间核实；账号提前准备建议不是另一个论文截止。",
+          "evidenceEn": "The research-track paper deadline follows the CFP UTC time. Suggested early account preparation is not another submission deadline.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "systems"
+      ],
+      "topicTags": [
+        "efficiency",
+        "benchmark",
+        "nlp"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://mlsys.org/Conferences/2027/CallForResearchPapers"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "hri",
+      "name": "HRI",
+      "rank": "N",
+      "group": "机器人",
+      "topics": "人机协作 · 交互与评估",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://humanrobotinteraction.org/2027/full-papers/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2026-09-11T23:59:00-12:00",
+          "paper": "2026-09-18T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://humanrobotinteraction.org/2027/full-papers/",
+              "field": "edition",
+              "quote": "HRI 2027"
+            },
+            {
+              "url": "https://humanrobotinteraction.org/2027/full-papers/",
+              "field": "abstract",
+              "quote": "September 11, 2026"
+            },
+            {
+              "url": "https://humanrobotinteraction.org/2027/full-papers/",
+              "field": "paper",
+              "quote": "September 18, 2026"
+            },
+            {
+              "url": "https://humanrobotinteraction.org/2027/full-papers/",
+              "field": "rules",
+              "quote": "required for all full papers"
+            },
+            {
+              "url": "https://humanrobotinteraction.org/2027/full-papers/",
+              "field": "timezone",
+              "quote": "23:59 AoE"
+            }
+          ],
+          "evidence": "主会 Full Papers 必须先交摘要；Late Breaking Reports、demo 和终稿不混作主会全文首次投稿机会。",
+          "evidenceEn": "Full Papers require an abstract first. Late Breaking Reports, demos and camera-ready deadlines are separate from first full-paper submissions.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "embodied"
+      ],
+      "categories": [
+        "robotics",
+        "agents"
+      ],
+      "topicTags": [
+        "agent",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://humanrobotinteraction.org/2027/full-papers/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "siggraph",
+      "name": "SIGGRAPH",
+      "rank": "A",
+      "group": "仿真与图形",
+      "topics": "物理仿真 · 动画与生成",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://s2027.siggraph.org/program/technical-papers/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "UTC",
+          "zoneLabel": "UTC",
+          "abstract": "2027-01-21T22:00:00+00:00",
+          "paper": "2027-01-28T22:00:00+00:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://s2027.siggraph.org/program/technical-papers/",
+              "field": "edition",
+              "quote": "SIGGRAPH 2027"
+            },
+            {
+              "url": "https://s2027.siggraph.org/program/technical-papers/",
+              "field": "abstract",
+              "quote": "21 January 2027"
+            },
+            {
+              "url": "https://s2027.siggraph.org/program/technical-papers/",
+              "field": "paper",
+              "quote": "28 January 2027"
+            },
+            {
+              "url": "https://s2027.siggraph.org/program/technical-papers/",
+              "field": "rules",
+              "quote": "Submission form deadline"
+            },
+            {
+              "url": "https://s2027.siggraph.org/program/technical-papers/",
+              "field": "timezone",
+              "quote": "22:00 UTC/GMT"
+            }
+          ],
+          "evidence": "Technical Papers 先登记题名、摘要与完整作者，再提交论文或 MD5。1 月 29 日只补传与已交 MD5 一致的文件，不是新的投稿机会。",
+          "evidenceEn": "Technical Papers require registration before the paper or MD5 deadline. January 29 uploads must match existing MD5 checksums; that date is not a new submission opportunity.",
+          "note": "",
+          "abstractLabel": {
+            "zh": "论文登记",
+            "en": "Paper registration"
+          }
+        }
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "simulation",
+        "vision"
+      ],
+      "topicTags": [
+        "simulation",
+        "video",
+        "spatial",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://s2027.siggraph.org/program/technical-papers/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "3dv",
+      "name": "3DV",
+      "rank": "C",
+      "group": "视觉与多模态",
+      "topics": "三维重建 · 神经渲染",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://3dvconf.github.io/2027/call-for-papers/",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": "2026-08-28T23:59:00-12:00",
+          "paper": "2026-08-28T23:59:00-12:00",
+          "abstractDay": null,
+          "paperDay": null,
+          "sourceProofs": [
+            {
+              "url": "https://3dvconf.github.io/2027/call-for-papers/",
+              "field": "edition",
+              "quote": "(3DV) 2027"
+            },
+            {
+              "url": "https://3dvconf.github.io/2027/dates/",
+              "field": "abstract",
+              "quote": "Aug 28, 2026"
+            },
+            {
+              "url": "https://3dvconf.github.io/2027/dates/",
+              "field": "paper",
+              "quote": "Aug 28, 2026"
+            },
+            {
+              "url": "https://3dvconf.github.io/2027/dates/",
+              "field": "rules",
+              "quote": "Abstract Registration"
+            },
+            {
+              "url": "https://3dvconf.github.io/2027/dates/",
+              "field": "timezone",
+              "quote": "23:59 Anywhere on Earth"
+            }
+          ],
+          "evidence": "2027 届摘要登记与全文在同日截止；AoE 时间已核实，补充材料日期不作为新的论文截止。",
+          "evidenceEn": "The 2027 abstract registration and paper share a deadline. AoE is verified; supplementary materials are not a new paper opportunity.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "embodied",
+        "foundation"
+      ],
+      "categories": [
+        "vision",
+        "simulation"
+      ],
+      "topicTags": [
+        "spatial",
+        "simulation",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://3dvconf.github.io/2027/call-for-papers/",
+          "https://3dvconf.github.io/2027/dates/"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
+    },
+    {
+      "id": "sigir",
+      "name": "SIGIR",
+      "rank": "A",
+      "group": "检索与知识增强",
+      "topics": "信息检索 · RAG 与智能体",
+      "editions": [
+        {
+          "year": 2027,
+          "source": "https://sigir2027.org/pages/submit-full.html",
+          "announcement": "cfp",
+          "verification": "verified",
+          "checked": "2026-12-05",
+          "entryKey": "abstract",
+          "paperAudience": "registered",
+          "zone": "Etc/GMT+12",
+          "zoneLabel": "AoE",
+          "abstract": null,
+          "paper": null,
+          "abstractDay": "2027-01-14",
+          "paperDay": "2027-01-21",
+          "sourceProofs": [
+            {
+              "url": "https://sigir2027.org/pages/submit-full.html",
+              "field": "edition",
+              "quote": "SIGIR 2027"
+            },
+            {
+              "url": "https://sigir2027.org/pages/submit-full.html",
+              "field": "abstract",
+              "quote": "January 14, 2027"
+            },
+            {
+              "url": "https://sigir2027.org/pages/submit-full.html",
+              "field": "paper",
+              "quote": "January 21, 2027"
+            },
+            {
+              "url": "https://sigir2027.org/pages/submit-full.html",
+              "field": "rules",
+              "quote": "previously submitted abstract"
+            }
+          ],
+          "evidence": "Full Papers 需要预先提交摘要；日期表标注 AoE 但本次未取得具体钟点，因此不显示精确倒计时。",
+          "evidenceEn": "Full Papers require a prior abstract. The date table specifies AoE but no clock time was obtained, so no precise countdown is shown.",
+          "note": ""
+        }
+      ],
+      "researchDomains": [
+        "foundation"
+      ],
+      "categories": [
+        "retrieval",
+        "nlp",
+        "agents"
+      ],
+      "topicTags": [
+        "rag",
+        "agent",
+        "nlp",
+        "benchmark"
+      ],
+      "taxonomyReview": {
+        "checked": "2026-12-05",
+        "sources": [
+          "https://sigir2027.org/pages/submit-full.html"
+        ],
+        "basis": "Editorial scope mapping; categories may overlap and do not imply acceptance of every topic in every edition."
+      }
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-05T07:32:58.378416+00:00",
+      "kind": "scope-expansion",
+      "summary": "新增 11 场会议与两级研究分类；核实 10 场投稿日程及 RLC 滚动投稿机制。",
+      "summaryEn": "Added 11 conferences and two-level research filters; verified 10 submission schedules and the RLC rolling-journal process.",
+      "checks": [
+        {
+          "id": "acl",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "首次送审最迟为 2027 年 1 月 ARR 轮次；已有 ARR 评审和 meta-review 的论文再办理 commitment，其日期尚未取得。",
+          "summaryEn": "New papers must reach ARR by the January 2027 cycle. Commitment is a later step for reviewed papers; its date has not been obtained."
+        },
+        {
+          "id": "naacl",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "首次 ARR 送审已截止；12 月 23 日 commitment 仅面向已获得 ARR 评审及 meta-review 的论文，不是新的送审机会。",
+          "summaryEn": "The ARR first-submission cutoff has passed. December 23 commitment is only for papers with ARR reviews and a meta-review."
+        },
+        {
+          "id": "emnlp",
+          "year": 2026,
+          "outcome": "verified",
+          "summary": "保留已核实的 2026 届 ARR 与 commitment 日期。2027 入口本次无法读取，不推算下一届截止。",
+          "summaryEn": "Verified 2026 ARR and commitment dates are retained. The 2027 entry could not be fetched; no next-edition deadline is inferred."
+        },
+        {
+          "id": "colm",
+          "year": 2026,
+          "outcome": "verified",
+          "summary": "当前官网仍为 2026 届；按 CFP 核实强制摘要与全文截止。下一届日期未取得，不沿用往年日期。",
+          "summaryEn": "The current website remains on 2026. Mandatory abstract and paper deadlines are verified; no next-edition dates are extrapolated."
+        },
+        {
+          "id": "aamas",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "主技术赛道先交摘要、再交全文；官方以 AoE 当日结束表述，保留日期精度，不把账号注册或其他赛道当作首次主会投稿。",
+          "summaryEn": "The main track requires an abstract before the paper. The call specifies end-of-day AoE; day precision is retained. Account registration and other tracks are excluded."
+        },
+        {
+          "id": "rlc",
+          "year": 2027,
+          "outcome": "notlisted",
+          "summary": "2027 年不另设 RLC 征稿，先向 RLJ 滚动投稿；须在 5 月 1 日前获 RLJ 录用才可参会报告。该日期是录用资格节点，不是投稿截止。",
+          "summaryEn": "RLC 2027 has no separate paper call. Submit to RLJ on a rolling basis; acceptance by May 1 is needed to present. This is an eligibility date, not a submission deadline."
+        },
+        {
+          "id": "mlsys",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "研究赛道全文截止按 CFP 的 UTC 时间核实；账号提前准备建议不是另一个论文截止。",
+          "summaryEn": "The research-track paper deadline follows the CFP UTC time. Suggested early account preparation is not another submission deadline."
+        },
+        {
+          "id": "hri",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "主会 Full Papers 必须先交摘要；Late Breaking Reports、demo 和终稿不混作主会全文首次投稿机会。",
+          "summaryEn": "Full Papers require an abstract first. Late Breaking Reports, demos and camera-ready deadlines are separate from first full-paper submissions."
+        },
+        {
+          "id": "siggraph",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "Technical Papers 先登记题名、摘要与完整作者，再提交论文或 MD5。1 月 29 日只补传与已交 MD5 一致的文件，不是新的投稿机会。",
+          "summaryEn": "Technical Papers require registration before the paper or MD5 deadline. January 29 uploads must match existing MD5 checksums; that date is not a new submission opportunity."
+        },
+        {
+          "id": "3dv",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "2027 届摘要登记与全文在同日截止；AoE 时间已核实，补充材料日期不作为新的论文截止。",
+          "summaryEn": "The 2027 abstract registration and paper share a deadline. AoE is verified; supplementary materials are not a new paper opportunity."
+        },
+        {
+          "id": "sigir",
+          "year": 2027,
+          "outcome": "verified",
+          "summary": "Full Papers 需要预先提交摘要；日期表标注 AoE 但本次未取得具体钟点，因此不显示精确倒计时。",
+          "summaryEn": "Full Papers require a prior abstract. The date table specifies AoE but no clock time was obtained, so no precise countdown is shown."
+        },
+        {
+          "id": "emnlp",
+          "year": 2027,
+          "outcome": "failed",
+          "source": "https://2027.emnlp.org/",
+          "summary": "2027 官网入口本次无法读取；保留已核实的 2026 届记录，不推算新日期。",
+          "summaryEn": "The 2027 website could not be fetched; verified 2026 records remain intact without extrapolation."
+        }
+      ]
+    },
     {
       "at": "2026-12-05T06:58:42.913364+00:00",
       "kind": "reviewed-check",

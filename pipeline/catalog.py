@@ -55,7 +55,9 @@ def validate(value, previous=None):
                 elif e['announcement'] != 'unverified':
                     raise ValueError('缺少核查日期')
                 ZoneInfo(e['zone'])
-                for key in ('abstract', 'paper'):
+                if (e.get('commitment') or e.get('commitmentDay')) and (e.get('submissionProcess') != 'arr' or e.get('entryKey') != 'paper'):
+                    raise ValueError('Commitment 不能作为首次投稿入口')
+                for key in ('abstract', 'paper', 'commitment'):
                     if e.get(key):
                         if datetime.fromisoformat(e[key].replace('Z', '+00:00')).tzinfo is None:
                             raise ValueError('缺少时区')
@@ -63,6 +65,8 @@ def validate(value, previous=None):
                         date.fromisoformat(e[key + 'Day'])
                     if e.get(key) and e.get(key + 'Day'):
                         raise ValueError('日期重复')
+                if e.get('paper') and e.get('commitment') and datetime.fromisoformat(e['commitment'].replace('Z','+00:00')) < datetime.fromisoformat(e['paper'].replace('Z','+00:00')):
+                    raise ValueError('Commitment 早于 ARR 送审')
                 if e.get('entryKey') and (e['announcement'] != 'cfp' or not (e.get(e['entryKey']) or e.get(e['entryKey'] + 'Day'))):
                     raise ValueError('缺少首次投稿日期')
             except (ValueError, KeyError, TypeError) as exc:
@@ -80,7 +84,7 @@ def validate(value, previous=None):
                 updated = next((e for e in new['editions'] if e['year'] == edition['year']), None)
                 if not updated:
                     raise ValueError('不能丢失历届记录')
-                for k in ('abstract', 'paper', 'abstractDay', 'paperDay'):
+                for k in ('abstract', 'paper', 'abstractDay', 'paperDay', 'commitment', 'commitmentDay'):
                     if edition.get(k) and not updated.get(k) and not (k.endswith('Day') and updated.get(k[:-3])):
                         raise ValueError('不能清空已确认日期')
     return value

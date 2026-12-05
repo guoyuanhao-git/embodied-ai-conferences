@@ -1,5 +1,5 @@
 {
-  "provenance": "PaperPilot 已核对目录快照，本阶段未重新核查原 PDF",
+  "provenance": "原有 13 场保留 PaperPilot 已核对快照；新增 11 场于 2026-12-05 核对相同版本 PDF，未自动升级目录版本。",
   "directories": {
     "ccf": {
       "label": "CCF",
@@ -150,6 +150,203 @@
         "grade": "N",
         "page": null
       }
+    },
+    "acl": {
+      "ccf": {
+        "grade": "A",
+        "page": 57,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "A",
+        "page": 11,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
+    },
+    "naacl": {
+      "ccf": {
+        "grade": "B",
+        "page": 58,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "B",
+        "page": 12,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
+    },
+    "emnlp": {
+      "ccf": {
+        "grade": "B",
+        "page": 58,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "A",
+        "page": 11,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
+    },
+    "colm": {
+      "ccf": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      },
+      "th": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      }
+    },
+    "aamas": {
+      "ccf": {
+        "grade": "B",
+        "page": 58,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "B",
+        "page": 12,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
+    },
+    "rlc": {
+      "ccf": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      },
+      "th": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      }
+    },
+    "mlsys": {
+      "ccf": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      },
+      "th": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      }
+    },
+    "hri": {
+      "ccf": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      },
+      "th": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      }
+    },
+    "siggraph": {
+      "ccf": {
+        "grade": "A",
+        "page": 47,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "A",
+        "page": 13,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
+    },
+    "3dv": {
+      "ccf": {
+        "grade": "C",
+        "page": 49,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "N",
+        "page": null,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "Full-directory acronym and full-name search; no conference entry found"
+      }
+    },
+    "sigir": {
+      "ccf": {
+        "grade": "A",
+        "page": 35,
+        "checked": "2026-12-05",
+        "source": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+        "method": "PDF page review"
+      },
+      "th": {
+        "grade": "A",
+        "page": 10,
+        "checked": "2026-12-05",
+        "source": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+        "method": "PDF page review"
+      }
     }
-  }
+  },
+  "reviews": [
+    {
+      "checked": "2026-12-05",
+      "ids": [
+        "acl",
+        "emnlp",
+        "naacl",
+        "colm",
+        "aamas",
+        "rlc",
+        "mlsys",
+        "hri",
+        "siggraph",
+        "3dv",
+        "sigir"
+      ],
+      "method": "Full PDF text search and relevant page render review; conference entries distinguished from journals.",
+      "ccfDocument": "https://dengpingfan.github.io/papers/CCF-Recommend-2026.pdf",
+      "thDocument": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf"
+    }
+  ]
 }

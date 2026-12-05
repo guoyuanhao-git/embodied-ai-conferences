@@ -13,6 +13,19 @@
     ],
     "domains": [
       "cvpr.thecvf.com"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "vision"
+    ],
+    "topicTags": [
+      "video",
+      "benchmark",
+      "spatial",
+      "world-model"
     ]
   },
   {
@@ -29,6 +42,19 @@
     ],
     "domains": [
       "icml.cc"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "benchmark",
+      "world-model",
+      "nlp"
     ]
   },
   {
@@ -44,6 +70,19 @@
     ],
     "domains": [
       "neurips.cc"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "benchmark",
+      "world-model",
+      "nlp"
     ]
   },
   {
@@ -59,6 +98,19 @@
     ],
     "domains": [
       "iclr.cc"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "benchmark",
+      "world-model",
+      "nlp"
     ]
   },
   {
@@ -75,6 +127,20 @@
     ],
     "domains": [
       "aaai.org"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning",
+      "agents"
+    ],
+    "topicTags": [
+      "rl",
+      "agent",
+      "benchmark",
+      "nlp"
     ]
   },
   {
@@ -90,6 +156,19 @@
     ],
     "domains": [
       "iccv.thecvf.com"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "vision"
+    ],
+    "topicTags": [
+      "video",
+      "benchmark",
+      "spatial",
+      "world-model"
     ]
   },
   {
@@ -105,6 +184,17 @@
     ],
     "domains": [
       "acmmm.org"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "vision"
+    ],
+    "topicTags": [
+      "video",
+      "benchmark"
     ]
   },
   {
@@ -120,6 +210,18 @@
     ],
     "domains": [
       "roboticsconference.org"
+    ],
+    "researchDomains": [
+      "embodied"
+    ],
+    "categories": [
+      "robotics",
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "simulation",
+      "benchmark"
     ]
   },
   {
@@ -136,6 +238,20 @@
     ],
     "domains": [
       "ijcai.org"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning",
+      "agents"
+    ],
+    "topicTags": [
+      "rl",
+      "agent",
+      "benchmark",
+      "nlp"
     ]
   },
   {
@@ -152,6 +268,19 @@
     ],
     "domains": [
       "corl.org"
+    ],
+    "researchDomains": [
+      "embodied"
+    ],
+    "categories": [
+      "robotics",
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "simulation",
+      "benchmark",
+      "world-model"
     ]
   },
   {
@@ -167,6 +296,18 @@
     ],
     "domains": [
       "ieee-icra.org"
+    ],
+    "researchDomains": [
+      "embodied"
+    ],
+    "categories": [
+      "robotics"
+    ],
+    "topicTags": [
+      "rl",
+      "simulation",
+      "benchmark",
+      "spatial"
     ]
   },
   {
@@ -182,6 +323,18 @@
     ],
     "domains": [
       "ieee-ras.org"
+    ],
+    "researchDomains": [
+      "embodied"
+    ],
+    "categories": [
+      "robotics"
+    ],
+    "topicTags": [
+      "rl",
+      "simulation",
+      "benchmark",
+      "spatial"
     ]
   },
   {
@@ -197,6 +350,320 @@
     ],
     "domains": [
       "eccv.ecva.net"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "vision"
+    ],
+    "topicTags": [
+      "video",
+      "benchmark",
+      "spatial",
+      "world-model"
+    ]
+  },
+  {
+    "id": "acl",
+    "name": "ACL",
+    "group": "自然语言处理",
+    "topics": "语言模型 · 推理与评测",
+    "rank": "A",
+    "start_year": 2027,
+    "sources": [
+      "https://2027.aclweb.org/calls/main/"
+    ],
+    "domains": [
+      "2027.aclweb.org"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "nlp",
+      "agents"
+    ],
+    "topicTags": [
+      "nlp",
+      "agent",
+      "benchmark",
+      "rag"
+    ]
+  },
+  {
+    "id": "naacl",
+    "name": "NAACL",
+    "group": "自然语言处理",
+    "topics": "语言模型 · 智能体通信",
+    "rank": "B",
+    "start_year": 2027,
+    "sources": [
+      "https://2027.naacl.org/calls/main_conference_papers/"
+    ],
+    "domains": [
+      "2027.naacl.org"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "nlp",
+      "agents"
+    ],
+    "topicTags": [
+      "nlp",
+      "agent",
+      "benchmark",
+      "rag"
+    ]
+  },
+  {
+    "id": "emnlp",
+    "name": "EMNLP",
+    "group": "自然语言处理",
+    "topics": "语言模型 · 对齐与评测",
+    "rank": "B",
+    "start_year": 2026,
+    "sources": [
+      "https://2026.emnlp.org/calls/main_conference_papers/",
+      "https://2027.emnlp.org/"
+    ],
+    "domains": [
+      "emnlp.org"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "nlp",
+      "agents"
+    ],
+    "topicTags": [
+      "nlp",
+      "agent",
+      "benchmark",
+      "rag"
+    ]
+  },
+  {
+    "id": "colm",
+    "name": "COLM",
+    "group": "自然语言处理",
+    "topics": "语言建模 · 后训练与评测",
+    "rank": "N",
+    "start_year": 2026,
+    "sources": [
+      "https://colm.cc/",
+      "https://colm.cc/Conferences/2026/CallForPapers"
+    ],
+    "domains": [
+      "colm.cc"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "nlp",
+      "learning",
+      "agents"
+    ],
+    "topicTags": [
+      "nlp",
+      "rl",
+      "agent",
+      "simulation",
+      "benchmark",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "aamas",
+    "name": "AAMAS",
+    "group": "智能体与多智能体",
+    "topics": "智能体协作 · 多智能体学习",
+    "rank": "B",
+    "start_year": 2027,
+    "sources": [
+      "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
+    ],
+    "domains": [
+      "warwick.ac.uk"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "agents",
+      "learning"
+    ],
+    "topicTags": [
+      "agent",
+      "rl",
+      "simulation",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "rlc",
+    "name": "RLC",
+    "group": "学习与决策",
+    "topics": "强化学习 · 决策与评测",
+    "rank": "N",
+    "start_year": 2027,
+    "sources": [
+      "https://rl-conference.cc/2027/index.html"
+    ],
+    "domains": [
+      "rl-conference.cc"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "learning"
+    ],
+    "topicTags": [
+      "rl",
+      "simulation",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "mlsys",
+    "name": "MLSys",
+    "group": "训练与推理系统",
+    "topics": "大模型训练 · 推理与部署",
+    "rank": "N",
+    "start_year": 2027,
+    "sources": [
+      "https://mlsys.org/Conferences/2027/CallForResearchPapers"
+    ],
+    "domains": [
+      "mlsys.org"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "systems"
+    ],
+    "topicTags": [
+      "efficiency",
+      "benchmark",
+      "nlp"
+    ]
+  },
+  {
+    "id": "hri",
+    "name": "HRI",
+    "group": "机器人",
+    "topics": "人机协作 · 交互与评估",
+    "rank": "N",
+    "start_year": 2027,
+    "sources": [
+      "https://humanrobotinteraction.org/2027/full-papers/"
+    ],
+    "domains": [
+      "humanrobotinteraction.org"
+    ],
+    "researchDomains": [
+      "embodied"
+    ],
+    "categories": [
+      "robotics",
+      "agents"
+    ],
+    "topicTags": [
+      "agent",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "siggraph",
+    "name": "SIGGRAPH",
+    "group": "仿真与图形",
+    "topics": "物理仿真 · 动画与生成",
+    "rank": "A",
+    "start_year": 2027,
+    "sources": [
+      "https://s2027.siggraph.org/program/technical-papers/"
+    ],
+    "domains": [
+      "s2027.siggraph.org"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "simulation",
+      "vision"
+    ],
+    "topicTags": [
+      "simulation",
+      "video",
+      "spatial",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "3dv",
+    "name": "3DV",
+    "group": "视觉与多模态",
+    "topics": "三维重建 · 神经渲染",
+    "rank": "C",
+    "start_year": 2027,
+    "sources": [
+      "https://3dvconf.github.io/2027/call-for-papers/",
+      "https://3dvconf.github.io/2027/dates/"
+    ],
+    "domains": [
+      "3dvconf.github.io"
+    ],
+    "researchDomains": [
+      "embodied",
+      "foundation"
+    ],
+    "categories": [
+      "vision",
+      "simulation"
+    ],
+    "topicTags": [
+      "spatial",
+      "simulation",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "sigir",
+    "name": "SIGIR",
+    "group": "检索与知识增强",
+    "topics": "信息检索 · RAG 与智能体",
+    "rank": "A",
+    "start_year": 2027,
+    "sources": [
+      "https://sigir2027.org/pages/submit-full.html"
+    ],
+    "domains": [
+      "sigir2027.org"
+    ],
+    "researchDomains": [
+      "foundation"
+    ],
+    "categories": [
+      "retrieval",
+      "nlp",
+      "agents"
+    ],
+    "topicTags": [
+      "rag",
+      "agent",
+      "nlp",
+      "benchmark"
     ]
   }
 ]

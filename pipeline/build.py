@@ -2,9 +2,11 @@
 import json,shutil
 from pathlib import Path
 from .catalog import validate
+from .taxonomy import validate_taxonomy
 
 def main():
-    validate(json.loads(Path('data/catalog.json').read_text()))
+    catalog=validate(json.loads(Path('data/catalog.json').read_text()))
+    validate_taxonomy(catalog,json.loads(Path('data/taxonomy.json').read_text()))
     out=Path('dist');shutil.rmtree(out,ignore_errors=True);out.mkdir()
     for name in ['index.html','conference.html','research.html']:
         shutil.copyfile(name,out/name)

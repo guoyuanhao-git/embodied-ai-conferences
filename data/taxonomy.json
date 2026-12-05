@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-05",
+  "domains": {
+    "embodied": {
+      "label": {
+        "zh": "具身智能",
+        "en": "Embodied AI"
+      },
+      "description": {
+        "zh": "以感知、决策、行动闭环为核心，覆盖机器人、空间理解与仿真。",
+        "en": "Perception, decision and action loops, including robotics, spatial understanding and simulation."
+      },
+      "categories": [
+        "robotics",
+        "vision",
+        "learning",
+        "agents",
+        "simulation"
+      ]
+    },
+    "foundation": {
+      "label": {
+        "zh": "大模型",
+        "en": "Foundation models"
+      },
+      "description": {
+        "zh": "以语言与多模态建模、生成、推理、训练与应用系统为核心。",
+        "en": "Language and multimodal modeling, generation, reasoning, training and applied systems."
+      },
+      "categories": [
+        "vision",
+        "learning",
+        "agents",
+        "nlp",
+        "systems",
+        "simulation",
+        "retrieval"
+      ]
+    }
+  },
+  "categories": {
+    "robotics": {
+      "label": {
+        "zh": "机器人",
+        "en": "Robotics"
+      }
+    },
+    "vision": {
+      "label": {
+        "zh": "视觉与多模态",
+        "en": "Vision & multimodal"
+      }
+    },
+    "learning": {
+      "label": {
+        "zh": "学习与决策",
+        "en": "Learning & decision"
+      }
+    },
+    "agents": {
+      "label": {
+        "zh": "智能体与多智能体",
+        "en": "Agents & multi-agent"
+      }
+    },
+    "nlp": {
+      "label": {
+        "zh": "自然语言处理",
+        "en": "NLP"
+      }
+    },
+    "systems": {
+      "label": {
+        "zh": "训练与推理系统",
+        "en": "Training & inference systems"
+      }
+    },
+    "simulation": {
+      "label": {
+        "zh": "仿真与图形",
+        "en": "Simulation & graphics"
+      }
+    },
+    "retrieval": {
+      "label": {
+        "zh": "检索与知识增强",
+        "en": "Retrieval & knowledge"
+      }
+    }
+  },
+  "topics": {
+    "rl": {
+      "label": {
+        "zh": "强化学习",
+        "en": "Reinforcement learning"
+      },
+      "aliases": [
+        "RL",
+        "RLHF",
+        "policy optimization"
+      ]
+    },
+    "agent": {
+      "label": {
+        "zh": "智能体",
+        "en": "Agents"
+      },
+      "aliases": [
+        "agent",
+        "multi-agent",
+        "多智能体",
+        "工具使用"
+      ]
+    },
+    "simulation": {
+      "label": {
+        "zh": "仿真",
+        "en": "Simulation"
+      },
+      "aliases": [
+        "sim",
+        "simulator",
+        "sim-to-real",
+        "sim2real",
+        "digital twin",
+        "仿真benchmark"
+      ]
+    },
+    "benchmark": {
+      "label": {
+        "zh": "基准与评测",
+        "en": "Benchmarks & evaluation"
+      },
+      "aliases": [
+        "benchmark",
+        "evaluation",
+        "dataset",
+        "数据集",
+        "评测"
+      ]
+    },
+    "video": {
+      "label": {
+        "zh": "视频生成",
+        "en": "Video generation"
+      },
+      "aliases": [
+        "video generation",
+        "text-to-video",
+        "视频生成模型"
+      ]
+    },
+    "nlp": {
+      "label": {
+        "zh": "自然语言处理",
+        "en": "NLP"
+      },
+      "aliases": [
+        "NLP",
+        "LLM",
+        "language model",
+        "语言模型"
+      ]
+    },
+    "world-model": {
+      "label": {
+        "zh": "世界模型",
+        "en": "World models"
+      },
+      "aliases": [
+        "world model"
+      ]
+    },
+    "spatial": {
+      "label": {
+        "zh": "三维与空间",
+        "en": "3D & spatial"
+      },
+      "aliases": [
+        "3D",
+        "spatial",
+        "geometry"
+      ]
+    },
+    "rag": {
+      "label": {
+        "zh": "检索增强",
+        "en": "Retrieval augmentation"
+      },
+      "aliases": [
+        "RAG",
+        "retrieval"
+      ]
+    },
+    "efficiency": {
+      "label": {
+        "zh": "训练与推理效率",
+        "en": "Training & inference efficiency"
+      },
+      "aliases": [
+        "inference",
+        "training",
+        "efficiency",
+        "serving"
+      ]
+    }
+  },
+  "policy": {
+    "zh": "按会议的长期研究范围组织，可跨两个大分类；筛选表示相关性，不保证本届所有方向均征稿。仿真、benchmark、视频生成作为跨类方向标签。",
+    "en": "Categories describe sustained research scope and may overlap. Relevance does not guarantee a current call for every topic. Simulation, benchmarks and video generation are cross-cutting topic tags."
+  }
+}

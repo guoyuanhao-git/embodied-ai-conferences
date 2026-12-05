@@ -24,6 +24,7 @@ def date_in_quote(value, quote):
                 re.search(rf'\b{day.year}[-/.]0?{day.month}[-/.]0?{day.day}\b', text))
 
 def time_in_quote(stamp, text):
+    text = re.sub(r'\b([ap])\.\s*m\.', r'\1m', text, flags=re.I)
     clocks = set()
     for hour, minute, period in re.findall(r'(?<!\d)(\d{1,2}):(\d{2})(?::\d{2})?\s*(am|pm)?', text, re.I):
         hour = int(hour)
@@ -71,7 +72,7 @@ def validated_editions(value, pages, series, today):
             raise ValueError('获邀全文不能作为首次投稿入口')
         if row.get('entryKey') == 'abstract' and row.get('paperAudience') == 'all':
             raise ValueError('强制摘要注册与全文受众不一致')
-        for key in ('abstract', 'paper'):
+        for key in ('abstract', 'paper', 'commitment'):
             value_date = row.get(key) or row.get(key + 'Day')
             quotes = ' '.join(proof_by_field.get(key, []))
             if value_date and not date_in_quote(value_date, quotes):
@@ -93,6 +94,8 @@ def validated_editions(value, pages, series, today):
                     raise ValueError('日期偏移与官方时区不一致')
                 if re.search(r'AoE|Anywhere on Earth', timing, re.I) and stamp.utcoffset().total_seconds() != -43200:
                     raise ValueError('AoE 必须按 UTC-12 记录')
+        if (row.get('commitment') or row.get('commitmentDay')) and (row.get('submissionProcess') != 'arr' or row.get('entryKey') != 'paper'):
+            raise ValueError('Commitment 仅作为 ARR 送审后的阶段')
         if row.get('abstract') and row.get('paper') and datetime.fromisoformat(row['abstract'].replace('Z','+00:00')) > datetime.fromisoformat(row['paper'].replace('Z','+00:00')):
             raise ValueError('摘要截止晚于全文截止')
         if row.get('entryKey') and not (row.get(row['entryKey']) or row.get(row['entryKey']+'Day')):
