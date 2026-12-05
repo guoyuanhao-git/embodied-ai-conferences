@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-05T12:30:44.444922+00:00",
-  "lastSuccessfulCheckAt": null,
+  "lastAttemptAt": "2026-12-05T12:53:14.857714+00:00",
+  "lastSuccessfulCheckAt": "2026-12-05T12:53:14.857714+00:00",
   "outcome": "partial",
-  "confirmedEditions": 0,
+  "confirmedEditions": 4,
   "recentRuns": [
+    {
+      "at": "2026-12-05T12:53:14.857714+00:00",
+      "mode": "daily",
+      "confirmedEditions": 4,
+      "calls": 40
+    },
     {
       "at": "2026-12-05T12:30:44.444922+00:00",
       "mode": "daily",
@@ -26,25 +32,47 @@
   ],
   "lastMode": "daily",
   "checkedSeries": [
+    "icml",
+    "neurips",
+    "iclr",
+    "aaai",
+    "iccv",
+    "mm",
+    "rss",
+    "ijcai",
+    "icra",
+    "iros",
+    "eccv",
+    "acl",
+    "naacl",
+    "emnlp",
+    "colm",
+    "aamas",
+    "rlc",
+    "mlsys",
+    "hri",
+    "siggraph",
+    "3dv",
+    "sigir",
     "cvpr",
     "corl"
   ],
-  "pendingReviewCount": 1,
+  "pendingReviewCount": 3,
   "usage": {
-    "calls": 3,
-    "inputTokens": 11442,
-    "outputTokens": 812,
-    "reservedTokenBudget": 71684,
+    "calls": 40,
+    "inputTokens": 155372,
+    "outputTokens": 9686,
+    "reservedTokenBudget": 979694,
     "requestedModel": "deepseek-flash",
     "returnedModel": "deepseek-flash",
-    "reportedUsageCalls": 3,
-    "cacheHitTokens": 3712,
+    "reportedUsageCalls": 40,
+    "cacheHitTokens": 79232,
     "cacheBreakdownComplete": true,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.01105224,
-      "maximum": 0.02210448,
+      "minimum": 0.11646864,
+      "maximum": 0.23293728,
       "priceCheckedAt": "2026-12-05",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -52,6 +80,16 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/guoyuanhao-git/embodied-ai-conferences/actions/runs/47520021732",
-  "deferredMonthlySeries": []
+  "reviewRun": "https://github.com/guoyuanhao-git/embodied-ai-conferences/actions/runs/47522010156",
+  "deferredMonthlySeries": [],
+  "coverage": {
+    "requested": 24,
+    "processed": 24,
+    "reconfirmed": 4,
+    "reviewRequired": 3,
+    "budgetDeferred": 0,
+    "failed": 17,
+    "allAttempted": true,
+    "allVerified": false
+  }
 }

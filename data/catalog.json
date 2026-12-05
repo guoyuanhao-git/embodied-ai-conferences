@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 3,
-  "updatedAt": "2026-12-05T07:32:58.378416+00:00",
-  "lastRunAt": "2026-12-05T07:32:58.378416+00:00",
+  "revision": 4,
+  "updatedAt": "2026-12-05T12:53:14.857714+00:00",
+  "lastRunAt": "2026-12-05T12:53:14.857714+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -33,23 +33,46 @@
             },
             {
               "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-              "field": "abstract",
-              "quote": "Paper Enrollment Deadline* Nov 10, 2026"
-            },
-            {
-              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-              "field": "paper",
-              "quote": "Submission Deadline* Nov 16, 2026"
+              "field": "rules",
+              "quote": "An up-to-date OpenReview profile for all co-authors is required to submit a paper."
             },
             {
               "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
               "field": "rules",
-              "quote": "Paper Enrollment Deadline* Nov 10, 2026"
+              "quote": "The submission deadline is November 16th, 2026 Anywhere on Earth (UTC-12) and will not be changed."
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "abstract",
+              "quote": "Paper Enrollment Deadline* Nov 10, 2026 AOE"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+              "field": "abstract",
+              "quote": "Paper Registration Deadline Nov 10 '26 (Anywhere on Earth)"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "paper",
+              "quote": "Submission Deadline* Nov 16, 2026 AOE"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+              "field": "paper",
+              "quote": "Submission Deadline Nov 16 '26 (Anywhere on Earth)"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "timezone",
+              "quote": "The submission deadline is November 16th, 2026 Anywhere on Earth (UTC-12)"
             }
           ],
           "evidence": "重新读取官方 CFP，注册与全文日期与已保存记录一致；未明确截止钟点，继续保留日期精度。",
           "note": "",
-          "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained."
+          "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained.",
+          "lastManualChecked": "2026-12-05",
+          "lastAutoCheckedAt": "2026-12-05T12:53:14.857714+00:00",
+          "verificationMethod": "automated-source-check"
         }
       ],
       "researchDomains": [
@@ -779,7 +802,7 @@
             {
               "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
               "field": "edition",
-              "quote": "IROS: 2027"
+              "quote": "Deadlines – Paper submission deadline: IROS: 2027 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) March 1, 2027"
             },
             {
               "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
@@ -789,12 +812,15 @@
             {
               "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
               "field": "rules",
-              "quote": "Paper submission deadline"
+              "quote": "Submit your research papers and proposals for 2027 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)."
             }
           ],
           "evidence": "IEEE RAS 官方日历列明主会论文截止为 3 月 1 日；未给出截止钟点和时区。详情链接此次返回空正文，保留日历来源与日期精度。",
           "note": "",
-          "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source."
+          "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source.",
+          "lastManualChecked": "2026-12-05",
+          "lastAutoCheckedAt": "2026-12-05T12:53:14.857714+00:00",
+          "verificationMethod": "automated-source-check"
         }
       ],
       "researchDomains": [
@@ -1230,27 +1256,35 @@
             {
               "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
               "field": "edition",
-              "quote": "AAMAS 2027"
+              "quote": "AAMAS 2027 - Call for Main Track Call for Papers The 26th International Conference on Autonomous Agents and Multiagent Systems"
             },
             {
               "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
               "field": "abstract",
-              "quote": "1 Oct 2026"
+              "quote": "Abstract submission: 1 Oct 2026"
             },
             {
               "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
               "field": "paper",
-              "quote": "8 Oct 2026"
+              "quote": "Paper submission: 8 Oct 2026"
+            },
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+              "field": "timezone",
+              "quote": "All deadlines are at the end of the specified day, Anywhere on Earth (UTC-12)."
             },
             {
               "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
               "field": "rules",
-              "quote": "Abstract submission"
+              "quote": "Author registration on OpenReview: 17 Sep 2026 Abstract submission: 1 Oct 2026 Paper submission: 8 Oct 2026"
             }
           ],
           "evidence": "主技术赛道先交摘要、再交全文；官方以 AoE 当日结束表述，保留日期精度，不把账号注册或其他赛道当作首次主会投稿。",
           "evidenceEn": "The main track requires an abstract before the paper. The call specifies end-of-day AoE; day precision is retained. Account registration and other tracks are excluded.",
-          "note": ""
+          "note": "",
+          "lastManualChecked": "2026-12-05",
+          "lastAutoCheckedAt": "2026-12-05T12:53:14.857714+00:00",
+          "verificationMethod": "automated-source-check"
         }
       ],
       "researchDomains": [
@@ -1657,27 +1691,35 @@
             {
               "url": "https://sigir2027.org/pages/submit-full.html",
               "field": "edition",
-              "quote": "SIGIR 2027"
+              "quote": "The 50th ACM SIGIR conference will be run as an in-person conference in July 2027 in San Jose, California."
+            },
+            {
+              "url": "https://sigir2027.org/pages/submit-full.html",
+              "field": "timezone",
+              "quote": "Important Dates (AoE)"
             },
             {
               "url": "https://sigir2027.org/pages/submit-full.html",
               "field": "abstract",
-              "quote": "January 14, 2027"
+              "quote": "Full paper abstract submission: January 14, 2027"
             },
             {
               "url": "https://sigir2027.org/pages/submit-full.html",
               "field": "paper",
-              "quote": "January 21, 2027"
+              "quote": "Full paper submission: January 21, 2027"
             },
             {
               "url": "https://sigir2027.org/pages/submit-full.html",
               "field": "rules",
-              "quote": "previously submitted abstract"
+              "quote": "Full paper submission is not possible without a previously submitted abstract."
             }
           ],
           "evidence": "Full Papers 需要预先提交摘要；日期表标注 AoE 但本次未取得具体钟点，因此不显示精确倒计时。",
           "evidenceEn": "Full Papers require a prior abstract. The date table specifies AoE but no clock time was obtained, so no precise countdown is shown.",
-          "note": ""
+          "note": "",
+          "lastManualChecked": "2026-12-05",
+          "lastAutoCheckedAt": "2026-12-05T12:53:14.857714+00:00",
+          "verificationMethod": "automated-source-check"
         }
       ],
       "researchDomains": [
@@ -1704,6 +1746,46 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-05T12:53:14.857714+00:00",
+      "kind": "automated-source-check",
+      "summary": "自动核查已保存的官方日期；变更项待复核。",
+      "summaryEn": "Automatically rechecked stored official dates; changes await review.",
+      "checks": [
+        {
+          "id": "iros",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "dd6ffac78c092614bc33780ebc8424b8656af1b7531ce570b5e6c2bead7298c1"
+        },
+        {
+          "id": "aamas",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "09d0d4abf962dd169f674b008b50ffad1f6a5d105db7a025463b7b38329eee1a"
+        },
+        {
+          "id": "sigir",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "53c70ead41b5f4de849f603e71f9d1b7cbbf95486fa33a3a2b092c9c57621fb6"
+        },
+        {
+          "id": "cvpr",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "4809f83f63db8c0c4e83bd817f2895bda7b10d6467ecf82eca2c77356f16c4f4"
+        }
+      ]
+    },
     {
       "at": "2026-12-05T07:32:58.378416+00:00",
       "kind": "scope-expansion",
