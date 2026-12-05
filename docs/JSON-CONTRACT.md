@@ -44,3 +44,10 @@ Before importing into a populated PaperPilot account, explicitly reconcile sourc
 Status values: `verified` (source checked in this audit), `snapshot` (previous public-source record retained), `reported` (attributed institution/project report or reproduced publisher welcome, organizer cross-check pending), `preliminary` (not a final decision), `conflicting` (source figures disagree), `partial` (some counts only), `unverified` (no rate verified). `checked` records an attempt, not proof of verification. A link on an unverified row is a research entry point.
 
 `data/acceptance-coverage.json` records the audit date and the actual edition years for each series. Never synthesize five consecutive years: ICCV/ECCV are biennial, NAACL and 3DV have gaps, and COLM/RLC have only three editions through 2026. The site renders at most five rows per series. Build-time validation prevents missing conferences, duplicate editions, invalid counts and mislabeled preliminary results. See [audit coverage](ACCEPTANCE-AUDIT.md).
+
+
+## Research themes (schemaVersion 1)
+
+`data/preferences.json` is an additive read-only feed. `series[id]` contains the three most recent actual editions, independent of the selected submission year. Each row has `year`, `status` (`derived` or `pending`), and `topics` (keys in the bilingual `topics` dictionary). Derived rows include `source`, `sampleSize`, `sourceSha256`, `scope`, `basis`, `checked` and `complete:false`. `sampleSize` counts parsed unique titles, **not** accepted submissions or a rate denominator. Pending rows have no themes.
+
+`method.zh/en` describes the title-keyword method and its limits. These themes are not reviewer preferences, a prediction of acceptance, or a comparable year-on-year distribution. Consumers must retain source scope and pending states. See `docs/RESEARCH-THEMES.md` and the audit file for collection details. Existing catalog, acceptance and research-index schemas are unchanged.

@@ -18,35 +18,22 @@ test('CoRL keeps verified 2026 over unverified placeholder 2027',()=>assert.equa
 test('all dates elapsed means no automatic hero, focus still works',()=>{const list=seed.series.map(s=>R.selected(s,Date.parse('2030-01-01')));assert.equal(R.hero(list,null,Date.parse('2030-01-01')),null);assert.equal(R.hero(list,'icra',Date.parse('2030-01-01')).id,'icra')});
 
 import {trendHTML} from '../assets/acceptance.mjs';
-const annual=[2022,2023,2024,2025,2026], biennial=[2018,2020,2022,2024,2026];
-test('recent acceptance trends keep edition gaps, link points and avoid inferring missing rates', () => {
- const row = {year:2022, submitted:100, accepted:24, rate:null, source:'https://example.org/stats'};
- const rows = [row,{...row, year:2026}];
- const chart = trendHTML('eccv',rows,2022,biennial);
- assert.doesNotMatch(chart,/<line /);
- assert.match(chart,/2022 · 24%/);
- assert.match(chart,/按篇数计算/);
- assert.match(trendHTML('eccv',[row,{...row,year:2024}],2024,biennial),/<line /);
- assert.doesNotMatch(trendHTML('rss',[row],null,annual),/<svg/);
- assert.match(trendHTML('rss',[],null,annual),/暂无已核实/);
+const chart=(id,records)=>trendHTML({id,records,href:`conference.html?id=${id}#acceptance`,lang:'zh'});
+test('recent acceptance trends retain gaps in actual biennial editions', () => {
+ const rows=[{year:2018},{year:2020},{year:2022,submitted:100,accepted:24},{year:2024},{year:2026,rate:24}];
+ const html=chart('eccv',rows);
+ assert.doesNotMatch(html,/<line /);assert.match(html,/2022: 24%/);
+ assert.match(chart('eccv',[{year:2022,rate:24},{year:2024,rate:25}]),/<line /);
+ assert.match(chart('rss',[{year:2022,rate:24}]),/<circle /);
 });
-
-test('year detail prefers exact counts and exposes discrepancies without inventing missing counts', () => {
- const rows = [{year:2025,submitted:594,accepted:163,rate:28.4,source:'https://roboticsfoundation.org/conferences/'},
-               {year:2026,submitted:600,accepted:null,rate:null}];
- const chart = trendHTML('rss',rows,2025,annual);
- for (const expected of ['2025 · 27.4%', '投稿 594 篇', '录用 163 篇', '官方公布 28.4%', 'data-refresh-rates="rss"']) assert.ok(chart.includes(expected));
- assert.equal((chart.match(/data-stat-year=/g)||[]).length,5);
- const partial = trendHTML('rss',rows,2026,annual);
- assert.match(partial,/2026 · 录用率待核实/);
- assert.match(partial,/投稿 600 篇 · 录用 未核实/);
- assert.match(trendHTML('rss',rows,2023,annual),/投稿 未核实 · 录用 未核实/);
+test('card trends prefer exact counts and link to full statistics', () => {
+ const rows=[{year:2025,submitted:594,accepted:163,rate:28.4},{year:2026,submitted:600,accepted:null,rate:null}];
+ const html=chart('rss',rows);
+ assert.match(html,/2025: 27.4%/);assert.match(html,/2026: 待核实/);
+ assert.match(html,/conference.html\?id=rss#acceptance/);assert.doesNotMatch(html,/28.4%/);
 });
-
-test('bulk update stays available when any edition is selected', () => {
- const historical = trendHTML('corl',[],2023,annual,false,'已读取 1 个来源 <test>');
- assert.match(historical,/data-refresh-rates="corl">更新近五届/);
- assert.match(historical,/aria-label="查看并更新 2023 届/);
- assert.match(historical,/role="status">已读取 1 个来源 &lt;test&gt;/);
- assert.match(trendHTML('corl',[],2023,annual,true),/data-refresh-rates="corl" disabled/);
+test('public trend is read-only and does not expose personal refresh controls', () => {
+ const html=chart('corl',[{year:2024,rate:30}]);
+ assert.doesNotMatch(html,/data-refresh|data-focus|<button/);
+ assert.match(html,/role="img"/);assert.match(html,/aria-label=/);
 });

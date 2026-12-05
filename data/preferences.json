@@ -1,0 +1,1322 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-05",
+  "method": {
+    "zh": "从官方录用目录的题名按固定主题词归并较常见方向；一篇可涉及多个主题。仅供选题参考，不推断审稿偏好、录用概率或年度增减；目录完整性和各赛道口径未统一，不作会议之间的排名。",
+    "en": "Common themes are grouped from official accepted-paper titles using fixed keywords; a paper may span several themes. This supports topic exploration, not claims about reviewer preferences, acceptance chances or year-to-year changes. Index coverage and track scope differ, so venues are not ranked."
+  },
+  "topics": {
+    "language": {
+      "zh": "语言模型与推理",
+      "en": "Language models & reasoning"
+    },
+    "multimodal": {
+      "zh": "视觉语言与多模态",
+      "en": "Vision-language & multimodal"
+    },
+    "generation": {
+      "zh": "生成与扩散模型",
+      "en": "Generative & diffusion models"
+    },
+    "geometry": {
+      "zh": "三维重建与场景表示",
+      "en": "3D reconstruction & scenes"
+    },
+    "video": {
+      "zh": "视频理解与生成",
+      "en": "Video understanding & generation"
+    },
+    "perception": {
+      "zh": "检测、分割与感知",
+      "en": "Detection, segmentation & perception"
+    },
+    "manipulation": {
+      "zh": "操作与灵巧技能",
+      "en": "Manipulation & dexterity"
+    },
+    "navigation": {
+      "zh": "导航与运动控制",
+      "en": "Navigation & locomotion"
+    },
+    "robot-learning": {
+      "zh": "策略学习与模仿",
+      "en": "Policy learning & imitation"
+    },
+    "rl": {
+      "zh": "强化学习与决策",
+      "en": "Reinforcement learning & decisions"
+    },
+    "agents": {
+      "zh": "智能体与协作",
+      "en": "Agents & coordination"
+    },
+    "simulation": {
+      "zh": "物理仿真与世界模型",
+      "en": "Physics simulation & world models"
+    },
+    "evaluation": {
+      "zh": "评测与数据集",
+      "en": "Evaluation & datasets"
+    },
+    "optimization": {
+      "zh": "优化与学习理论",
+      "en": "Optimization & learning theory"
+    },
+    "efficiency": {
+      "zh": "高效训练与推理",
+      "en": "Efficient training & inference"
+    },
+    "trust": {
+      "zh": "可靠性、安全与解释",
+      "en": "Reliability, safety & interpretation"
+    },
+    "retrieval": {
+      "zh": "检索与知识增强",
+      "en": "Retrieval & knowledge augmentation"
+    },
+    "recommendation": {
+      "zh": "推荐与个性化",
+      "en": "Recommendation & personalization"
+    },
+    "linguistics": {
+      "zh": "多语言与语言分析",
+      "en": "Multilingual & linguistic analysis"
+    },
+    "interaction": {
+      "zh": "人机交互与协作",
+      "en": "Human-robot interaction"
+    },
+    "graphics": {
+      "zh": "渲染、几何与动画",
+      "en": "Rendering, geometry & animation"
+    },
+    "planning": {
+      "zh": "规划、博弈与推理",
+      "en": "Planning, games & inference"
+    }
+  },
+  "series": {
+    "cvpr": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "generation",
+          "geometry",
+          "multimodal",
+          "video"
+        ],
+        "source": "https://openaccess.thecvf.com/CVPR2026?day=all",
+        "sampleSize": 4042,
+        "sourceSha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "generation",
+          "geometry",
+          "video",
+          "multimodal"
+        ],
+        "source": "https://openaccess.thecvf.com/CVPR2025?day=all",
+        "sampleSize": 2849,
+        "sourceSha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "generation",
+          "perception",
+          "video"
+        ],
+        "source": "https://openaccess.thecvf.com/CVPR2024?day=all",
+        "sampleSize": 2692,
+        "sourceSha256": "720265923ad5cc65224d2ce1cd9cea868c6e4589ae51c05d1493f1f9d9aea03c",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "icml": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "efficiency",
+          "generation",
+          "trust"
+        ],
+        "source": "https://icml.cc/virtual/2026/papers.html",
+        "sampleSize": 6609,
+        "sourceSha256": "b951aba2a18178ae2f2fe7d5297dae4c18587b5c8d1f24fbc41963ac7cf7ffff",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "efficiency",
+          "trust",
+          "optimization"
+        ],
+        "source": "https://icml.cc/virtual/2025/papers.html",
+        "sampleSize": 3330,
+        "sourceSha256": "11c5b737dbe93a4b3a15246c6ba6866ad6be166a790a76f29a9312d5b2baf194",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "optimization",
+          "efficiency",
+          "language",
+          "trust"
+        ],
+        "source": "https://icml.cc/virtual/2024/papers.html",
+        "sampleSize": 2623,
+        "sourceSha256": "a55e5fa26e027e5008a309d53b3202c1f65af2e7ac0a17c7540a479082585c43",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "neurips": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "generation",
+          "efficiency",
+          "trust"
+        ],
+        "source": "https://neurips.cc/virtual/2026/loc/sydney/papers.html",
+        "sampleSize": 9083,
+        "sourceSha256": "bf507d618bc7dae7ea35f661d84717fe3247cf2ee5daf722dec763d72570df50",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "generation",
+          "efficiency",
+          "trust"
+        ],
+        "source": "https://neurips.cc/virtual/2025/loc/san-diego/papers.html",
+        "sampleSize": 5839,
+        "sourceSha256": "630e2285935aaf4d73691140ebdf75d808202d0e16e5c656f49b2975571b1761",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "generation",
+          "efficiency",
+          "optimization"
+        ],
+        "source": "https://neurips.cc/virtual/2024/papers.html",
+        "sampleSize": 4506,
+        "sourceSha256": "607cd2325362df49a12d2baf64ffc1d41baa11de2f88e8bf5e346639e7031539",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "iclr": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "generation",
+          "efficiency",
+          "trust"
+        ],
+        "source": "https://iclr.cc/virtual/2026/papers.html",
+        "sampleSize": 5443,
+        "sourceSha256": "82f13a426d87ddb64756ec485a8b19f399249d1d6b2a33247847c32dc5d583b0",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "generation",
+          "efficiency",
+          "trust"
+        ],
+        "source": "https://iclr.cc/virtual/2025/papers.html",
+        "sampleSize": 3809,
+        "sourceSha256": "e2c06dcdfad194350d721e91726c414894405e378f780dbe12d9f72c70fe0908",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "efficiency",
+          "generation",
+          "trust"
+        ],
+        "source": "https://iclr.cc/virtual/2024/papers.html",
+        "sampleSize": 2280,
+        "sourceSha256": "48259ed6a7c91fa2ab5cd6be8d08c19e9591f031d0e1bf0206d832f9e768c924",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "aaai": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "iccv": [
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "generation",
+          "geometry",
+          "video",
+          "perception"
+        ],
+        "source": "https://openaccess.thecvf.com/ICCV2025?day=all",
+        "sampleSize": 2677,
+        "sourceSha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2023,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "perception",
+          "generation",
+          "video"
+        ],
+        "source": "https://openaccess.thecvf.com/ICCV2023?day=all",
+        "sampleSize": 2130,
+        "sourceSha256": "ba112ee3d3bc0111322a32faa874aa9d9b74f7a074de99994cfb6a335f1c58ed",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2021,
+        "status": "derived",
+        "topics": [
+          "perception",
+          "geometry",
+          "video",
+          "trust"
+        ],
+        "source": "https://openaccess.thecvf.com/ICCV2021?day=all",
+        "sampleSize": 1592,
+        "sourceSha256": "ecc3b67bf222cdcb1f97598f41e3f0ec32b0e67b2a2e0391223a905a9de3e20b",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "mm": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "rss": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "robot-learning",
+          "manipulation",
+          "navigation",
+          "trust"
+        ],
+        "source": "https://roboticsproceedings.org/rss22/index.html",
+        "sampleSize": 210,
+        "sourceSha256": "e12629c63d2d6eac2fbcc063b0f063140d2869a6dbd76330251454cc2b4b1999",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "manipulation",
+          "navigation",
+          "robot-learning",
+          "trust"
+        ],
+        "source": "https://roboticsproceedings.org/rss21/index.html",
+        "sampleSize": 162,
+        "sourceSha256": "5d8e530b5ce7184795c14a7dca615f9c1a8b0b189661e0e6e795167b68b8516d",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "manipulation",
+          "navigation",
+          "robot-learning",
+          "planning"
+        ],
+        "source": "https://roboticsproceedings.org/rss20/index.html",
+        "sampleSize": 132,
+        "sourceSha256": "3cdbe134023fbc8b9b6ee0755afbf670f17052c56ba57e8394539258b911a954",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "ijcai": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "trust",
+          "efficiency",
+          "generation"
+        ],
+        "source": "https://ijcai.org/proceedings/2026/",
+        "sampleSize": 973,
+        "sourceSha256": "9594a757bd7c568fc388437f4e2ca54f95a6e210a2552c1a8d3372f237e70c93",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "trust",
+          "generation",
+          "efficiency"
+        ],
+        "source": "https://ijcai.org/proceedings/2025/",
+        "sampleSize": 1272,
+        "sourceSha256": "58ed00935b18ec715dc51fbf96a326b5af7404ee7ac0375901b5b6a1ef3dc1a8",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "trust",
+          "efficiency",
+          "language",
+          "generation"
+        ],
+        "source": "https://ijcai.org/proceedings/2024/",
+        "sampleSize": 1044,
+        "sourceSha256": "d598c98f0f08244b6049c0d30ef8a3a6e9cd4a428e7619cb95e1e2d0e3d1688c",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文目录，可能包含专题赛道；不与主会录用率分母混用",
+          "en": "Official paper index, potentially including special tracks; separate from the acceptance-rate denominator"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "corl": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "manipulation",
+          "robot-learning",
+          "navigation",
+          "generation"
+        ],
+        "source": "https://www.corl.org/program/accepted-papers",
+        "sampleSize": 687,
+        "sourceSha256": "72689f451812f695dfe6afc991b03bf4b99a680426eeeba7819c98fa6f8a3eea",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "manipulation",
+          "robot-learning",
+          "navigation",
+          "generation"
+        ],
+        "source": "https://proceedings.mlr.press/v305/",
+        "sampleSize": 263,
+        "sourceSha256": "6d006392265f4eec3a40cb44a89cf1c9b75d9b2cb393acdf711e91bda0d60e80",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "manipulation",
+          "robot-learning",
+          "navigation",
+          "generation"
+        ],
+        "source": "https://proceedings.mlr.press/v270/",
+        "sampleSize": 264,
+        "sourceSha256": "9bf9b3c63c131f8779ee3af7e9ffb3950be4e8eed0dd88d5dd75c7e956764bae",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "icra": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "iros": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "eccv": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "generation",
+          "geometry",
+          "video",
+          "multimodal"
+        ],
+        "source": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
+        "sampleSize": 2834,
+        "sourceSha256": "56ce5c0471a12cd9a3d50cc96ad9c886ee8feb9a9086aa174701b7b9b89beb34",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "generation",
+          "perception",
+          "efficiency"
+        ],
+        "source": "https://www.ecva.net/papers.php",
+        "sampleSize": 2363,
+        "sourceSha256": "bd1d0d3897a5f57f767b43c1bfdb874028adb14be06fde09ad299866663c1406",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2022,
+        "status": "derived",
+        "topics": [
+          "perception",
+          "geometry",
+          "video",
+          "efficiency"
+        ],
+        "source": "https://www.ecva.net/papers.php",
+        "sampleSize": 1634,
+        "sourceSha256": "bd1d0d3897a5f57f767b43c1bfdb874028adb14be06fde09ad299866663c1406",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "acl": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "efficiency"
+        ],
+        "source": "https://aclanthology.org/volumes/2026.acl-long/",
+        "sampleSize": 2221,
+        "sourceSha256": "bf18334820b10f0ac96836eb8063228c15af758bdd942f8e39d3f3a7c38d5aa9",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会长文目录",
+          "en": "Main-conference long papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "generation"
+        ],
+        "source": "https://aclanthology.org/volumes/2025.acl-long/",
+        "sampleSize": 1600,
+        "sourceSha256": "ea2b10da98e2372fc111b74bd7afde8d5a4b3d1f54148dcf4758b37514203323",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会长文目录",
+          "en": "Main-conference long papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "linguistics"
+        ],
+        "source": "https://aclanthology.org/volumes/2024.acl-long/",
+        "sampleSize": 864,
+        "sourceSha256": "d47d6d070f396ac05dfab088aa681d70fc6519f563171d82438179cb729c883f",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会长文目录",
+          "en": "Main-conference long papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "naacl": [
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "linguistics"
+        ],
+        "source": "https://aclanthology.org/volumes/2025.naacl-long/",
+        "sampleSize": 637,
+        "sourceSha256": "35d410751badc5883aeec1e3d254b0ac4ae3e0755f38d50a9a20dc5738a91818",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会长文目录",
+          "en": "Main-conference long papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "linguistics",
+          "trust"
+        ],
+        "source": "https://aclanthology.org/volumes/2024.naacl-long/",
+        "sampleSize": 487,
+        "sourceSha256": "73653c5ad5ad04b9f1eb2412cacb15933eb58eca711f00333f48c6b8535c033d",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会长文目录",
+          "en": "Main-conference long papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2022,
+        "status": "derived",
+        "topics": [
+          "linguistics",
+          "language",
+          "evaluation",
+          "generation"
+        ],
+        "source": "https://aclanthology.org/volumes/2022.naacl-main/",
+        "sampleSize": 442,
+        "sourceSha256": "538cde5ab48dd5938bd26f41976eb5cf1f8fbead85eb97768d56a1a1b7c764d6",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会论文目录",
+          "en": "Main-conference papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "emnlp": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "agents"
+        ],
+        "source": "https://aclanthology.org/volumes/2026.emnlp-main/",
+        "sampleSize": 2704,
+        "sourceSha256": "ac9f29e2cdbcd6b06161a64360cc02d6ebd6c22e63a8d59a6dc2e85a490d0d85",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会论文目录",
+          "en": "Main-conference papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "retrieval"
+        ],
+        "source": "https://aclanthology.org/volumes/2025.emnlp-main/",
+        "sampleSize": 1808,
+        "sourceSha256": "e835f667e4542c22ee57024336eff08c4ff3c391020a48bb274df36b31629165",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会论文目录",
+          "en": "Main-conference papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "trust",
+          "retrieval"
+        ],
+        "source": "https://aclanthology.org/volumes/2024.emnlp-main/",
+        "sampleSize": 1268,
+        "sourceSha256": "040ee31802956e3d169f9115d991bb263e2c67dd16ca64024e830b3fd2ab3ddf",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "主会论文目录",
+          "en": "Main-conference papers"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "colm": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "agents",
+          "efficiency"
+        ],
+        "source": "https://colm.eventhosts.cc/Conferences/2026/AcceptedPapers",
+        "sampleSize": 856,
+        "sourceSha256": "6931e1c4f8db7a734e78cd27ee493e954cde26f059c751cc4b03d4cecd4ee800",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "efficiency",
+          "trust"
+        ],
+        "source": "https://colmweb.org/2025/AcceptedPapers.html",
+        "sampleSize": 418,
+        "sourceSha256": "898c2b2797737207b56a9574405e57a83809a7be927ed8c0c447a13dd30e135f",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "language",
+          "evaluation",
+          "generation",
+          "trust"
+        ],
+        "source": "https://colmweb.org/2024/AcceptedPapers.html",
+        "sampleSize": 299,
+        "sourceSha256": "f879b4bc6f8a4ab24be5b0a18472a060f1f640ac8dfeefcbcb151d50e866f5b7",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "aamas": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "agents",
+          "rl",
+          "language",
+          "trust"
+        ],
+        "source": "https://www.ifaamas.org/Proceedings/aamas2026/forms/contents.htm",
+        "sampleSize": 640,
+        "sourceSha256": "ce2bc7fc5da340930343901506a9ce37c0334d4068f07546431c9deee3f13de9",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文集目录，含完整论文与扩展摘要等类别",
+          "en": "Official proceedings, including full papers and extended abstracts"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "agents",
+          "rl",
+          "trust",
+          "planning"
+        ],
+        "source": "https://www.ifaamas.org/Proceedings/aamas2025/forms/contents.htm",
+        "sampleSize": 478,
+        "sourceSha256": "732847b51972f34c721a49d8bd963a80a029a48f3ec08022c9a0d5ddc2945549",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文集目录，含完整论文与扩展摘要等类别",
+          "en": "Official proceedings, including full papers and extended abstracts"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "agents",
+          "rl",
+          "trust",
+          "planning"
+        ],
+        "source": "https://www.ifaamas.org/Proceedings/aamas2024/forms/contents.htm",
+        "sampleSize": 460,
+        "sourceSha256": "0cc7bfbd736f46dfd1ee463e1aabe1c2890a76620df2612d664f11e9ca9f58be",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文集目录，含完整论文与扩展摘要等类别",
+          "en": "Official proceedings, including full papers and extended abstracts"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "rlc": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "rl",
+          "robot-learning",
+          "agents",
+          "optimization"
+        ],
+        "source": "https://rl-conference.cc/2026/paper_schedule.html",
+        "sampleSize": 148,
+        "sourceSha256": "3aeb3244d76e62f5361793f9527e805a6335ce9b6ed33bfcd42fc439a8314b9f",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方会议论文报告日程；不等同于 RLJ 全年录用内容",
+          "en": "Official conference paper schedule; not the entire RLJ annual publication set"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "rl",
+          "robot-learning",
+          "optimization",
+          "efficiency"
+        ],
+        "source": "https://rl-conference.cc/2024/papers.html",
+        "sampleSize": 113,
+        "sourceSha256": "5837263e2132283a15386b5445ba6e728706b33d00960ffc700938b2b382626d",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方会议论文报告日程；不等同于 RLJ 全年录用内容",
+          "en": "Official conference paper schedule; not the entire RLJ annual publication set"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "mlsys": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "efficiency",
+          "language",
+          "optimization",
+          "generation"
+        ],
+        "source": "https://mlsys.org/virtual/2026/papers.html",
+        "sampleSize": 170,
+        "sourceSha256": "8924ed75dd539caec832554b61d6d276255a48c30bca198549401a416cae1191",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "efficiency",
+          "language",
+          "optimization",
+          "agents"
+        ],
+        "source": "https://mlsys.org/virtual/2025/papers.html",
+        "sampleSize": 61,
+        "sourceSha256": "77aac9ea2c29bc62d1f0a343ae0be5f73a545ee4460f244b3615a398e141f10f",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "efficiency",
+          "language",
+          "optimization",
+          "generation"
+        ],
+        "source": "https://mlsys.org/virtual/2024/papers.html",
+        "sampleSize": 37,
+        "sourceSha256": "8cf8d1ca97427b8b989ae2f2a0b26aa2983543eeed4836d12429bb24e43bd48c",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "hri": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "interaction",
+          "trust",
+          "multimodal",
+          "navigation"
+        ],
+        "source": "https://humanrobotinteraction.org/2026/schedule/",
+        "sampleSize": 417,
+        "sourceSha256": "88d25a05a46eab9321c0724030a1c7b61f89bbea1a9d5c67c176a400eabcec30",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方论文报告日程，含不同报告类型",
+          "en": "Official paper presentation schedule, including different contribution types"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "siggraph": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2024,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      }
+    ],
+    "3dv": [
+      {
+        "year": 2026,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "generation",
+          "graphics",
+          "perception"
+        ],
+        "source": "https://3dvconf.github.io/2026/accepted-papers/",
+        "sampleSize": 177,
+        "sourceSha256": "b5fa626bc32d4fe704159565ce1c715bfd6d4dde4d27b022cda0fe201c964800",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "graphics",
+          "generation",
+          "perception"
+        ],
+        "source": "https://3dvconf.github.io/2025/accepted-papers/",
+        "sampleSize": 142,
+        "sourceSha256": "de09821eb2b8b48a8497ed185329c7261a6ebac377f027beaaedb0d6ae8786c6",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "geometry",
+          "perception",
+          "graphics",
+          "generation"
+        ],
+        "source": "https://3dvconf.github.io/2024/accepted-papers/",
+        "sampleSize": 154,
+        "sourceSha256": "0574043755f9ff507746108f7915380263df39499224fc5d5d4431cee86c9285",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方主会论文目录；已解析题名，不保证完整覆盖",
+          "en": "Official main-conference index; parsed titles, not guaranteed complete"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ],
+    "sigir": [
+      {
+        "year": 2026,
+        "status": "pending",
+        "topics": [],
+        "source": null
+      },
+      {
+        "year": 2025,
+        "status": "derived",
+        "topics": [
+          "retrieval",
+          "recommendation",
+          "language",
+          "generation"
+        ],
+        "source": "https://sigir2025.dei.unipd.it/accepted-papers.html",
+        "sampleSize": 524,
+        "sourceSha256": "222fbf267f7bc132401a7e8252139cdf98b6072b0b2ce1c77312f3081395c56f",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方录用目录，含长文、短文等类别",
+          "en": "Official accepted-paper index, including full and short papers and other tracks"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      },
+      {
+        "year": 2024,
+        "status": "derived",
+        "topics": [
+          "retrieval",
+          "recommendation",
+          "language",
+          "evaluation"
+        ],
+        "source": "https://sigir-2024.github.io/program_papers.html",
+        "sampleSize": 391,
+        "sourceSha256": "2ba66c211d70142dc12597b460c7d4663f20bfd027c3c6ca1fe1f2abda922e87",
+        "basis": "accepted-title-keywords-v1",
+        "scope": {
+          "zh": "官方录用目录，含长文、短文及其他论文类别",
+          "en": "Official accepted-paper index, including full and short papers and other tracks"
+        },
+        "checked": "2026-12-05",
+        "complete": false
+      }
+    ]
+  }
+}
