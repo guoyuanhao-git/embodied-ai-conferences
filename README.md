@@ -1,6 +1,6 @@
 # 具身智能会议日程 · Embodied AI Conferences
 
-独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 尚未启用，发布前由项目负责人确认。
+独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 发布已获负责人确认，部署工作流正在启用。
 
 ## 本地运行
 
@@ -10,11 +10,11 @@
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-打开 `http://127.0.0.1:4173/`。会议详情为 `conference.html?id=corl`，论文检索为 `research.html`。支持 `lang=zh/en`，会议筛选与论文筛选状态保存在 URL，重点关注和主题仅存当前浏览器。
+打开 `http://127.0.0.1:4173/`。会议详情为 `conference.html?id=corl`，论文检索为 `research.html`。支持 `lang=zh/en`，会议筛选与论文筛选状态保存在 URL，语言、时区和主题仅存当前浏览器；公共站不提供个人关注。
 
 ## 已实现
 
-- 13 个会议系列：首页筛选、唯一关注、按首次投稿截止排序、时区转换、未知日期与日期精度提示。
+- 13 个会议系列：首页筛选、最近截稿自动展示、按首次投稿截止排序、时区转换、未知日期与日期精度提示。
 - 独立详情页：届次选择、官方证据、投稿阶段、近五届主会录用统计。
 - CoRL / CVPR 近届题名索引：会议、年份、方向、关键词组合检索和分页；来源、标签方法与覆盖边界明确标示。
 - 中英文界面、明暗主题、手机布局、键盘焦点、可分享 URL。
@@ -52,7 +52,7 @@ python3 -m pipeline.apply work/reviewed.json
 
 ## 发布与迁移
 
-`docs/pages-workflow.yml.example` 是未启用的发布工作流。确认后再移入 `.github/workflows/` 并设置 Pages 来源为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
+`docs/pages-workflow.yml.example` 是未启用的发布工作流。已启用 `.github/workflows/pages.yml`；Pages 来源设为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
 
 ## 来源与贡献
 
