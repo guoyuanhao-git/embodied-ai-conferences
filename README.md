@@ -1,6 +1,6 @@
 # 具身智能会议日程 · Embodied AI Conferences
 
-独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 发布已获负责人确认，部署工作流正在启用。
+独立的 iPPLab 会议日程开发项目。当前公开仓库用于协作；GitHub Pages 已发布：[查看网站](https://guoyuanhao-git.github.io/embodied-ai-conferences/?lang=zh)。
 
 ## 本地运行
 
@@ -52,7 +52,7 @@ python3 -m pipeline.apply work/reviewed.json
 
 ## 发布与迁移
 
-`docs/pages-workflow.yml.example` 是未启用的发布工作流。已启用 `.github/workflows/pages.yml`；Pages 来源设为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
+`docs/pages-workflow.yml.example` 保留早期发布模板。已启用 `.github/workflows/pages.yml`；Pages 来源设为 GitHub Actions。静态资源均使用相对路径。向 iPPLab 转移后更新 GitHub 导航地址与 PaperPilot 订阅地址；旧 Pages 地址不会自动重定向。详见 `docs/JSON-CONTRACT.md`。
 
 ## 来源与贡献
 
