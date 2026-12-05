@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPSHandler, HTTPRedirectHandler
 from urllib.error import HTTPError, URLError
+from .costs import estimate
 
 class ModelError(RuntimeError): pass
 class BudgetExceeded(ModelError): pass
@@ -22,7 +23,7 @@ class Client:
             raise ModelError('API base URL must be HTTPS without credentials or query parameters')
         self.model=os.environ.get('DEEPSEEK_MODEL','deepseek-flash')
         self.max_calls=max_calls; self.max_tokens=max_tokens; self.calls=0; self.reserved=0
-        self.input_tokens=0; self.output_tokens=0; self.returned_model=None
+        self.input_tokens=0; self.output_tokens=0; self.returned_model=None; self.reported_calls=0; self.cache_hit=0; self.cache_complete=True
         ctx=ssl.create_default_context()
         if Path('/etc/ssl/cert.pem').exists(): ctx.load_verify_locations('/etc/ssl/cert.pem')
         self.opener=opener or build_opener(HTTPSHandler(context=ctx),NoRedirect())
@@ -50,6 +51,10 @@ class Client:
         except (URLError,TimeoutError,OSError,json.JSONDecodeError):
             raise ModelError('API network, TLS, timeout or JSON response error') from None
         usage=result.get('usage',{})
+        if 'prompt_tokens' in usage and 'completion_tokens' in usage:self.reported_calls+=1
+        cached=usage.get('prompt_cache_hit_tokens',usage.get('prompt_tokens_details',{}).get('cached_tokens'))
+        if cached is None:self.cache_complete=False
+        else:self.cache_hit+=cached
         self.input_tokens+=usage.get('prompt_tokens',0); self.output_tokens+=usage.get('completion_tokens',0)
         self.returned_model=result.get('model')
         try:
@@ -62,14 +67,20 @@ class Client:
             raise ModelError('API returned an invalid JSON object') from None
 
     def usage(self):
-        return {'calls':self.calls,'inputTokens':self.input_tokens,'outputTokens':self.output_tokens,
-                'reservedTokenBudget':self.reserved,'requestedModel':self.model,'returnedModel':self.returned_model}
+        value={'calls':self.calls,'inputTokens':self.input_tokens,'outputTokens':self.output_tokens,
+                'reservedTokenBudget':self.reserved,'requestedModel':self.model,'returnedModel':self.returned_model,'reportedUsageCalls':self.reported_calls,
+                'cacheHitTokens':self.cache_hit,'cacheBreakdownComplete':self.cache_complete}
+        value['estimatedCost']=estimate(value,official=urlsplit(self.base).hostname=='api.deepseek.com')
+        return value
 
 def main():
     client=Client(max_calls=1,max_tokens=2000)
     value=client.ask('Return JSON only.',{'task':'Return {"ok":true}.'},output_tokens=64)
     if value.get('ok') is not True: raise ModelError('Unexpected connectivity response')
-    print(json.dumps({'connectivity':'passed',**client.usage()}))
+    result={'connectivity':'passed',**client.usage()}
+    Path('work').mkdir(exist_ok=True)
+    Path('work/api-probe.json').write_text(json.dumps(result)+'\n')
+    print(json.dumps(result))
 
 if __name__=='__main__':
     try: main()

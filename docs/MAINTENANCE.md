@@ -17,7 +17,8 @@ Classification changes require separately checking the cited directory and page.
 variables `DEEPSEEK_BASE_URL` and `DEEPSEEK_MODEL` default to the official HTTPS endpoint
 and `deepseek-flash`. No model credential is shipped to Pages or stored in artifacts.
 The client keeps TLS verification enabled, rejects redirects, caps calls and tokens,
-and never prints provider response bodies on errors. No unbounded retries occur.
+and never prints provider response bodies on errors. No unbounded retries occur. Invalid date extraction receives at most one evidence-only
+repair request, charged against the same per-run budget.
 
 Schedules (UTC; Beijing time in parentheses):
 - Daily date checks at 02:17 (10:17).
@@ -45,15 +46,16 @@ claimed as published updates. PDFs and unsupported indexes remain for manual rev
 The extractor sees bounded page text and must provide literal quotations. This is a
 conservative validation gate, not proof that a model cannot misinterpret a webpage.
 Cached successful extractions are reused for unchanged pages; failed extraction is retried
-on later runs. Per-run limits are 12 calls and a conservative 240,000-token reservation;
+on later runs. Monthly work deferred by the budget is retained in the cache and resumed
+by subsequent daily checks, without marking it complete. Per-run limits are 12 calls and a conservative 240,000-token reservation;
 the connectivity probe has its own 2,000-token cap. These are execution limits, not a
 monthly currency budget. Search/tool charges are not enabled by this implementation.
 
 ### Five-minute trial
 
 A push changing `config/automation-trial.json` starts a trial only before its expiry.
-It checks CoRL and CVPR twice, waiting 300 seconds after the first check. Round two forces
-fresh inference; it cannot masquerade as a cached model call. There is no permanent
+Its default mode checks CoRL and CVPR twice, waiting 300 seconds after the first check. Round two forces
+fresh inference; it cannot masquerade as a cached model call. A config mode of `check` runs a single CoRL/CVPR post-fix check. There is no permanent
 five-minute cron. A manual `trial` run has the same two-round bound. Normal schedules
 continue thereafter. Missing/invalid credentials fail the connectivity step before
 published data is modified. Trial evidence is saved as round-1.json / round-2.json.
@@ -62,3 +64,18 @@ Actions commits use `GITHUB_TOKEN`, whose pushes do not start another push workf
 Therefore this workflow explicitly builds/deploys the committed revision in a dependent
 publish job. Normal human code pushes still use pages.yml. Both share the Pages deployment
 concurrency group; failed pushes never deploy uncommitted candidate data.
+
+
+### Actual usage and the next full-query cost
+
+`data/automation-costs.json` records each run's actual API-reported input, output and
+cache-hit tokens, plus the separately recorded connectivity probe. `nextFullQuery`
+retains the next daily run requesting all catalogue conferences, with scope and incomplete
+checks; a partial/budget-limited attempt must not be described as a complete successful
+verification. Individual five-minute trial rounds remain separately identifiable.
+Estimates use the DeepSeek official CNY price table checked on 2026-12-05, reporting a
+peak/off-peak range. Missing cache breakdown widens the range; missing usage is flagged.
+This is not an account invoice or balance read. The model name/provider and pricing date
+are stored so a model switch or future price change cannot silently reuse a false price.
+Update the versioned price table after checking official prices. Failed requests without
+usage are excluded and make the estimate incomplete. No automatic exchange-rate guesses.

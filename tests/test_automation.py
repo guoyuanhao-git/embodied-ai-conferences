@@ -3,7 +3,7 @@ from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
-from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates)
+from pipeline.automation import (run,near,choose_mode,normalize_editions,recheck,stats_candidates,extract_dates)
 from pipeline.model import Client,ModelError,BudgetExceeded
 from pipeline.plan import plan
 
@@ -29,6 +29,12 @@ class AutomationTests(unittest.TestCase):
   self.assertFalse(near({'editions':[{'paper':'2026-12-01T23:59:00-12:00'}]},NOW))
   # AoE date-only deadline can still be open during the next UTC date.
   self.assertTrue(near({'editions':[{'paperDay':'2026-12-05'}]},NOW))
+ def test_missing_rules_get_one_bounded_evidence_repair(self):
+  good=copy.deepcopy(self.row);bad=copy.deepcopy(good);bad['proofs']=[p for p in bad['proofs'] if p['field']!='rules']
+  class Sequence(FakeClient):
+   def ask(self,*a,**k):self.calls+=1;return {'editions':[bad if self.calls==1 else good]}
+  model=Sequence({});rows=extract_dates(model,[self.page],self.series,'2026-12-05')
+  self.assertEqual(model.calls,2);self.assertEqual(rows[0]['entryKey'],'abstract')
  def test_trial_expires_and_is_limited(self):
   config={'expiresAt':(NOW+timedelta(hours=1)).isoformat()}
   self.assertEqual(plan('push','','','',config,NOW)['series'],'corl,cvpr')
@@ -68,6 +74,18 @@ class AutomationTests(unittest.TestCase):
   root=self.root();original=(root/'data/catalog.json').read_bytes()
   run('trial',series_ids=['cvpr'],model=FakeClient({'editions':[{'year':2099}]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW)
   self.assertEqual((root/'data/catalog.json').read_bytes(),original)
+ def test_monthly_budget_deferral_resumes_on_daily_check(self):
+  root=self.root();(root/'data/preferences.json').write_text(json.dumps({'series':{'cvpr':[]}}))
+  (root/'data/acceptance.json').write_text(json.dumps({'cvpr':[{'year':2026,'source':self.old['source']}]}))
+  class Exhausted(FakeClient):
+   def ask(self,*args,**kwargs):raise BudgetExceeded('budget')
+  report=run('monthly',series_ids=['cvpr'],model=Exhausted({}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW)
+  self.assertEqual(report['deferredMonthlySeries'],['cvpr'])
+  self.assertIn('budget-deferred',[x['outcome'] for x in report['checks']])
+  with patch('pipeline.automation.refresh_research',return_value=True) as refresh:
+   report=run('daily',series_ids=['cvpr'],model=FakeClient({'editions':[self.row]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW+timedelta(days=1))
+   self.assertEqual(refresh.call_args.kwargs['monthly'],True)
+  self.assertEqual(report['deferredMonthlySeries'],[])
  def test_statistics_require_literal_counts(self):
   page={'id':'1','url':'https://cvpr.thecvf.com/','text':'CVPR 2025 received 100 submissions and accepted 25 papers.'}
   row={'year':2025,'submitted':100,'accepted':25,'rate':None,'proofs':[{'source':'1','quote':page['text']}]}

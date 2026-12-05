@@ -1,10 +1,11 @@
 {
-  "purpose": "User-authorized two real checks, five minutes apart",
-  "expiresAt": "2026-12-05T15:15:23.496441+00:00",
+  "purpose": "One real post-fix check of CoRL and CVPR; the five-minute two-round trial is complete",
+  "expiresAt": "2026-12-05T15:29:04.241898+00:00",
   "series": [
     "corl",
     "cvpr"
   ],
-  "rounds": 2,
-  "intervalSeconds": 300
+  "rounds": 1,
+  "intervalSeconds": 300,
+  "mode": "check"
 }

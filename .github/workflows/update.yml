@@ -84,7 +84,7 @@ jobs:
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
           AUTOMATION_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          python3 -m pipeline.automation --mode trial --series corl,cvpr --force --max-calls 2 --max-tokens 240000
+          python3 -m pipeline.automation --mode trial --series corl,cvpr --force --max-calls 4 --max-tokens 240000
           cp work/automation-review.json work/round-2.json
       - name: Preserve source evidence and review candidates
         if: always() && steps.plan.outputs.enabled == 'true'
@@ -94,6 +94,7 @@ jobs:
           path: |
             work/automation-review.json
             work/round-*.json
+            work/api-probe.json
           if-no-files-found: warn
           retention-days: 30
       - name: Validate before publication
@@ -108,7 +109,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/catalog.json data/automation-status.json
+          git add data/catalog.json data/automation-status.json data/automation-costs.json
           if git diff --cached --quiet; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else

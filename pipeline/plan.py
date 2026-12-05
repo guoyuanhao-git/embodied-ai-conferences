@@ -8,7 +8,7 @@ def plan(event,schedule,mode,series,trial,now):
     if event=='push':
         expires=datetime.fromisoformat(trial['expiresAt'])
         if now>=expires:return {'enabled':'false','mode':'disabled','series':''}
-        mode='trial';series='corl,cvpr'
+        mode='daily' if trial.get('mode')=='check' else 'trial';series='corl,cvpr'
     elif event=='schedule':mode=choose_mode(schedule);series=''
     else:mode=mode or 'daily'
     if mode not in ['daily','near','weekly','monthly','trial']:raise ValueError('Invalid mode')
