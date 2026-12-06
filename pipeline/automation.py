@@ -276,7 +276,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     # This status describes this selected run, never claims all conferences were verified.
     status={**previous,'schemaVersion':1,'lastAttemptAt':stamp(now),'lastMode':mode,
             'lastSuccessfulCheckAt':stamp(now) if confirmed else previous.get('lastSuccessfulCheckAt'),
-            'outcome':'partial' if any_failed and (confirmed or report['candidates']) else 'reconfirmed' if confirmed else 'review-required' if report['candidates'] else 'checked' if mode=='monthly' and not monthly_pending and not any_failed else 'failed',
+            'outcome':'no-op' if mode=='near' and not selected else 'partial' if any_failed and (confirmed or report['candidates']) else 'reconfirmed' if confirmed else 'review-required' if report['candidates'] else 'checked' if mode=='monthly' and not monthly_pending and not any_failed else 'failed',
             'checkedSeries':[r['id'] for r in selected],'confirmedEditions':confirmed,'coverage':report['coverage'],
             'pendingReviewCount':len(report['candidates']),'deferredMonthlySeries':sorted(monthly_pending), 'usage':report['usage'],
             'reviewRun':os.environ.get('AUTOMATION_RUN_URL'),

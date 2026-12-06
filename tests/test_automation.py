@@ -86,6 +86,19 @@ class AutomationTests(unittest.TestCase):
   run('trial',series_ids=['cvpr'],model=FakeClient({}),fetcher=fail,root=root,now=NOW)
   self.assertEqual((root/'data/catalog.json').read_bytes(),original)
   status=json.loads((root/'data/automation-status.json').read_text());self.assertEqual(status['lastSuccessfulCheckAt'],'2026-12-01T00:00:00+00:00');self.assertEqual(status['outcome'],'failed')
+ def test_empty_near_check_is_noop_and_preserves_catalog_and_last_success(self):
+  root=self.root();original=(root/'data/catalog.json').read_bytes()
+  previous='2026-12-01T00:00:00+00:00'
+  (root/'data/automation-status.json').write_text(json.dumps({'lastSuccessfulCheckAt':previous}))
+  def unexpected(*args,**kwargs):raise AssertionError('Empty selection must not fetch')
+  client=FakeClient({})
+  with patch('pipeline.automation.near',return_value=False):
+   run('near',model=client,fetcher=unexpected,root=root,now=NOW)
+  status=json.loads((root/'data/automation-status.json').read_text())
+  self.assertEqual(status['outcome'],'no-op');self.assertEqual(status['coverage']['requested'],0)
+  self.assertEqual(status['lastSuccessfulCheckAt'],previous)
+  self.assertEqual((root/'data/catalog.json').read_bytes(),original)
+  self.assertEqual(client.calls,0)
  def test_invalid_model_output_preserves_catalog(self):
   root=self.root();original=(root/'data/catalog.json').read_bytes()
   run('trial',series_ids=['cvpr'],model=FakeClient({'editions':[{'year':2099}]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW)
