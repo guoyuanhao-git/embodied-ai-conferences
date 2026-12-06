@@ -1,7 +1,7 @@
 {
-  "purpose": "Verify bounded missed-run recovery after deployment",
+  "purpose": "Catch-up verification completed; periodic heartbeat remains active",
   "mode": "catchup",
-  "enabled": true,
+  "enabled": false,
   "expiresAt": "2026-12-06T07:42:15.905917+00:00",
   "rounds": 1
 }
