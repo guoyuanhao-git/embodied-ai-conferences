@@ -1,11 +1,7 @@
 {
-  "purpose": "Post-transfer API and refresh check completed; normal schedules remain in update.yml",
-  "expiresAt": "2026-12-05T14:52:10.142485+00:00",
-  "mode": "check",
-  "series": [
-    "corl",
-    "cvpr"
-  ],
-  "rounds": 1,
-  "enabled": false
+  "purpose": "Verify bounded missed-run recovery after deployment",
+  "mode": "catchup",
+  "enabled": true,
+  "expiresAt": "2026-12-06T07:42:15.905917+00:00",
+  "rounds": 1
 }

@@ -46,6 +46,7 @@ class AutomationTests(unittest.TestCase):
   for cron in ['17 2 * * *','17 8,14,20 * * *','37 3 * * 0']:
    p=plan('schedule',cron,'','',config,NOW)
    self.assertEqual(p['enabled'],'true');self.assertEqual(p['maxCalls'],'48');self.assertEqual(p['maxTokens'],'2000000');self.assertEqual(p['fullScan'],'false')
+  self.assertEqual(plan('schedule','17,47 * * * *','','',config,NOW)['mode'],'catchup')
   self.assertEqual(budget_limits('monthly'),(12,240000));self.assertEqual(budget_limits('trial'),(4,240000))
  def test_coverage_distinguishes_complete_attempt_from_verified_data(self):
   c=coverage(['a','b','c'],[{'id':'a','outcome':'reconfirmed'},{'id':'b','outcome':'review-required'},{'id':'c','outcome':'model-or-evidence-failed'}])

@@ -1,10 +1,7 @@
 name: Refresh official conference data
 on:
   schedule:
-    - cron: '17 2 * * *'
-    - cron: '17 8,14,20 * * *'
-    - cron: '37 3 * * 0'
-    - cron: '47 4 1 * *'
+    - cron: '17,47 * * * *'
   push:
     branches: [main]
     paths: ['config/automation-trial.json']
@@ -12,8 +9,8 @@ on:
     inputs:
       mode:
         type: choice
-        options: [daily, near, weekly, monthly, trial]
-        default: daily
+        options: [catchup, daily, near, weekly, monthly, trial]
+        default: catchup
       series:
         description: 'Conference IDs separated by commas; blank checks all'
         type: string
@@ -35,20 +32,31 @@ jobs:
       sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Select schedule or bounded five-minute trial
+      - name: Select due work or manual check
         id: plan
         env:
+          AUTOMATION_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
           EVENT: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ inputs.mode }}
           INPUT_SERIES: ${{ inputs.series }}
         run: python3 -m pipeline.plan
+      - name: Persist task claim before any paid request
+        if: steps.plan.outputs.enabled == 'true' && steps.plan.outputs.mode == 'catchup'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/scheduler-status.json
+          git commit -m 'Record scheduler heartbeat and bounded task claim'
+          git push origin HEAD:main
       - uses: actions/cache@v4
         if: steps.plan.outputs.enabled == 'true'
         with:
@@ -56,13 +64,15 @@ jobs:
           key: official-refresh-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: official-refresh-v1-
       - name: Verify real API connectivity
-        if: steps.plan.outputs.enabled == 'true'
+        if: steps.plan.outputs.enabled == 'true' && steps.plan.outputs.mode != 'catchup'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL || 'https://api.deepseek.com' }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
         run: python3 -m pipeline.model
       - name: First evidence check
+        id: evidence
+        continue-on-error: true
         if: steps.plan.outputs.enabled == 'true'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -75,12 +85,14 @@ jobs:
           MAX_TOKENS: ${{ steps.plan.outputs.maxTokens }}
           AUTOMATION_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          if [ "$FULL_SCAN" = true ]; then
+          if [ "$MODE" = catchup ]; then
+            python3 -u -m pipeline.scheduler
+          elif [ "$FULL_SCAN" = true ]; then
             python3 -u -m pipeline.automation --mode daily --full-scan --force --max-calls "$MAX_CALLS" --max-tokens "$MAX_TOKENS"
           else
             python3 -u -m pipeline.automation --mode "$MODE" --series "$SERIES" --max-calls "$MAX_CALLS" --max-tokens "$MAX_TOKENS"
           fi
-          cp work/automation-review.json work/round-1.json
+          if [ -f work/automation-review.json ]; then cp work/automation-review.json work/round-1.json; fi
       - name: Wait five minutes for the second trial round
         if: steps.plan.outputs.mode == 'trial'
         run: sleep 300
@@ -103,6 +115,9 @@ jobs:
             work/automation-review.json
             work/round-*.json
             work/api-probe.json
+            work/scheduled-*.json
+            work/scheduler-plan.json
+            data/scheduler-status.json
           if-no-files-found: warn
           retention-days: 30
       - name: Validate before publication
@@ -118,17 +133,21 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/catalog.json data/automation-status.json data/automation-costs.json
+          if [ -f data/scheduler-status.json ]; then git add data/scheduler-status.json; fi
           if git diff --cached --quiet; then
-            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            echo 'changed=${{ steps.plan.outputs.mode == 'catchup' }}' >> "$GITHUB_OUTPUT"
           else
             git commit -m 'Refresh official-source verification status'
             git push origin HEAD:main
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Report incomplete scheduled execution
+        if: steps.evidence.outcome == 'failure'
+        run: exit 1
   publish:
     needs: refresh
-    if: needs.refresh.outputs.changed == 'true'
+    if: always() && needs.refresh.outputs.changed == 'true'
     runs-on: ubuntu-latest
     concurrency:
       group: pages

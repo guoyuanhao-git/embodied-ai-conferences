@@ -124,3 +124,30 @@ Current quality boundary: the first full scan attempted 24/24 conferences; four 
 were reconfirmed, three results require review, and 17 did not pass evidence validation.
 Automated extraction must not be advertised as fully verified. Public dates remain
 source-backed curator data with conservative automatic reconfirmation, plus review artifacts.
+
+## Missed-run recovery
+
+The workflow wakes at minutes 17 and 47 of every hour. These are lightweight heartbeats;
+the original UTC due times above remain the task schedule. At each heartbeat, the latest
+due daily, weekly, monthly and near-deadline periods are checked against
+`data/scheduler-status.json`. One task is claimed per run (daily, weekly, monthly, near,
+in that order). Missed older periods collapse into the latest period rather than replaying
+every missed invocation. A completed daily check covers earlier near-deadline work.
+
+The claim is committed before API calls, and all update runs share one concurrency group
+and check out current main. Completed periods are not repeated. Interrupted executions
+or infrastructure/budget failures are retried after one hour, at most twice per period.
+Evidence failures and pending editorial review are not treated as missed scheduling;
+an attempted scan does not mean every result was verified. Successful extraction caches
+and the existing per-mode model budgets remain in effect. An idle heartbeat makes no API
+request. Claim and completion records include the run URL; the website highlights overdue
+tasks and stale heartbeats. A failed execution still publishes its scheduling status.
+
+Use the workflow's manual `catchup` mode to drain the next due task. Normal manual daily
+or selected-conference runs remain available and do not settle scheduled receipts.
+`AUTO_UPDATE_ENABLED=false` pauses scheduled heartbeats. One-time push trials remain
+disabled except during an explicitly requested test.
+
+This recovers missed jobs when GitHub delivers a later heartbeat. It does not create an
+independent clock: if GitHub stops delivering all events, an external scheduler or manual
+workflow dispatch is required. No independent external scheduler is configured.
