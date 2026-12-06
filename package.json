@@ -6,7 +6,7 @@
     "test": "node --test tests/*.test.mjs",
     "check": "node --check assets/app.mjs",
     "build": "python3 -m pipeline.build",
-    "test:browser": "node tests/browser.cjs && node tests/stages-browser.cjs"
+    "test:browser": "node tests/browser.cjs && node tests/stages-browser.cjs && node tests/decision-browser.cjs"
   },
   "engines": {
     "node": ">=20"

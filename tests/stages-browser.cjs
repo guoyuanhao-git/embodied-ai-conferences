@@ -9,7 +9,7 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
  await p.goto(base);await p.locator('.upcoming-card').first().waitFor();
  const ids=()=>p.locator('[data-upcoming]').evaluateAll(ns=>ns.map(n=>n.dataset.upcoming));
  assert.deepEqual(await ids(),['cvpr','acl']);assert.equal(await p.locator('#hero [data-deadline=abstract]').count(),2);assert.equal(await p.locator('#hero [data-deadline=paper]').count(),2);
- await p.locator('#hide-past').check();
+ await p.locator('#submission-filter').selectOption('active');
  for(const [h,expected] of [[1,['acl','cvpr']],[2,['cvpr','acl']],[3,['acl']],[4,[]]]){
   await p.evaluate(time=>window.__stageNow=time,origin+h*3600000);await p.locator('#zone').selectOption(h%2?'UTC':'Asia/Shanghai');assert.deepEqual(await ids(),expected);
   assert.equal(await p.locator('#cards .card').count(),h<3?2:h===3?1:0);
