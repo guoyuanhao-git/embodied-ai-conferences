@@ -8,6 +8,8 @@ Submission deadlines, acceptance trends, and research themes for embodied AI and
 
 - **Find relevant conferences:** filter by field and subfield, or search topics such as robotics, reinforcement learning, agents, multimodal learning, and NLP.
 - **Plan submissions:** see the next two upcoming conferences, with abstract and full-paper deadlines shown together and follow-up eligibility clearly marked.
+- **Find open submission opportunities:** choose “First submissions only” to show verified entry deadlines that are still open, excluding follow-up stages for registered or invited authors.
+- **Compare your shortlist:** select 2–3 conferences to compare eligibility, deadlines, CCF and TH classifications, the latest available acceptance rate with its edition and scope, and research directions. Share the comparison with a link.
 - **Explore conference history:** compare acceptance rates across the last five editions, inspect submission and acceptance counts, and browse research themes from the last three editions.
 - **Browse your way:** English and Chinese, light and dark themes, time-zone switching, mobile layouts, and shareable filters.
 
@@ -15,9 +17,13 @@ Includes CoRL, RSS, ICRA, IROS, CVPR, NeurIPS, ICML, ICLR, ACL, and more, with C
 
 ## A quick look
 
-**Conference overview** — upcoming deadlines, research filters, and acceptance-rate trends. This example shows the robotics filter.
+**Conference overview** — upcoming deadlines, research filters, and acceptance-rate trends. This example shows “First submissions only”.
 
-[![Conference overview with upcoming deadlines, robotics filters, and acceptance-rate charts](docs/images/overview-en.jpg)](https://ipplab.github.io/embodied-ai-conferences/?lang=en&domain=embodied&category=robotics)
+[![Conference overview filtered to verified first-submission opportunities](docs/images/overview-en.jpg)](https://ipplab.github.io/embodied-ai-conferences/?lang=en&status=first)
+
+**Conference comparison** — review 2–3 submission targets side by side, with eligibility and statistical caveats kept visible.
+
+[![CVPR, RSS, and IROS compared by eligibility, deadlines, classifications, acceptance statistics, and research directions](docs/images/comparison-en.jpg)](https://ipplab.github.io/embodied-ai-conferences/?lang=en&compare=cvpr,rss,iros&view=compare)
 
 **Conference details** — submission stages, recent research themes, and historical statistics with sources.
 
